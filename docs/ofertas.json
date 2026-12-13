@@ -1,5 +1,5 @@
 {
- "ultimo_numero": 115,
+ "ultimo_numero": 116,
  "ofertas": [
   {
    "numero": 1,
@@ -1952,9 +1952,24 @@
    "link": "https://s.shopee.com.br/9AQwQuN1mM",
    "instagram": false,
    "natal": false
+  },
+  {
+   "numero": 116,
+   "data": "2026-12-13T16:08-03:00",
+   "loja": "Shopee",
+   "titulo": "KIT 10-30 Relógio De Led M4 Atacado Revenda Festa Lembrancinha Presente À Prova D'água",
+   "preco": 41.9,
+   "preco_antigo": 89.15,
+   "desconto": 53,
+   "nota": 4.9,
+   "vendas": 431,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-ma30h4y1s9bt78",
+   "link": "https://s.shopee.com.br/9KkMhYW2iU",
+   "instagram": false,
+   "natal": true
   }
  ],
- "atualizado": "13/12/2026 15:05",
+ "atualizado": "13/12/2026 16:08",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
