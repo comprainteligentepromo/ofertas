@@ -1,5 +1,5 @@
 {
- "ultimo_numero": 126,
+ "ultimo_numero": 127,
  "ofertas": [
   {
    "numero": 1,
@@ -2141,9 +2141,24 @@
    "link": "https://s.shopee.com.br/9AQwli7pk8",
    "instagram": false,
    "natal": true
+  },
+  {
+   "numero": 127,
+   "data": "2026-12-13T20:09-03:00",
+   "loja": "Shopee",
+   "titulo": "Cordão de Luzes LED Solar 10m/20m para Uso Externo, 8 Funções, Prova d'Água, Decoração de Natal",
+   "preco": 49.99,
+   "preco_antigo": 166.63,
+   "desconto": 70,
+   "nota": 4.8,
+   "vendas": 6362,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82589-mgew8ukw0b2kba",
+   "link": "https://s.shopee.com.br/A003hDUqxZ",
+   "instagram": false,
+   "natal": true
   }
  ],
- "atualizado": "13/12/2026 20:08",
+ "atualizado": "13/12/2026 20:09",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
