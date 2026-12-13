@@ -1,5 +1,5 @@
 {
- "ultimo_numero": 104,
+ "ultimo_numero": 106,
  "ofertas": [
   {
    "numero": 1,
@@ -1766,9 +1766,39 @@
    "ig_em": "2026-12-13T08:08-03:00",
    "ig_id": "18113730572247804",
    "ig_tipo": "story"
+  },
+  {
+   "numero": 105,
+   "data": "2026-12-13T10:08-03:00",
+   "loja": "Shopee",
+   "titulo": "Kit Canetas Marcadores Coloridos Fofas Galaxia Desenho Lettering Kit Marcador Cor.",
+   "preco": 15.59,
+   "preco_antigo": 119.92,
+   "desconto": 87,
+   "nota": 4.9,
+   "vendas": 474,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mut5z9duby80d7",
+   "link": "https://s.shopee.com.br/4LLgLcSNDd",
+   "instagram": false,
+   "natal": false
+  },
+  {
+   "numero": 106,
+   "data": "2026-12-13T10:08-03:00",
+   "loja": "Shopee",
+   "titulo": "4/5 Andares Sapateira Multiuso Desmontável Organizadora de Sapatos e Tênis 8/10 Pares Para Livros e Brinquedos",
+   "preco": 18.99,
+   "preco_antigo": 99.95,
+   "desconto": 81,
+   "nota": 4.7,
+   "vendas": 4780,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mnwwivd10veo89",
+   "link": "https://s.shopee.com.br/2LabxwejNd",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "13/12/2026 09:05",
+ "atualizado": "13/12/2026 10:08",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
