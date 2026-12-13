@@ -1,5 +1,5 @@
 {
- "ultimo_numero": 106,
+ "ultimo_numero": 108,
  "ofertas": [
   {
    "numero": 1,
@@ -1799,9 +1799,39 @@
    "link": "https://s.shopee.com.br/2LabxwejNd",
    "instagram": false,
    "natal": false
+  },
+  {
+   "numero": 107,
+   "data": "2026-12-13T11:08-03:00",
+   "loja": "Shopee",
+   "titulo": "XIUSUZAKI Cílios yy 3D 4D 5D 6D 7D 8D W Floração Automática Premade Volume Brasileiro Naturais Para Extensão De Cílios",
+   "preco": 9.97,
+   "preco_antigo": 124.63,
+   "desconto": 92,
+   "nota": 4.7,
+   "vendas": 6588,
+   "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mu2znzzjxa14e5",
+   "link": "https://s.shopee.com.br/AKctYmPj4Y",
+   "instagram": false,
+   "natal": false
+  },
+  {
+   "numero": 108,
+   "data": "2026-12-13T11:08-03:00",
+   "loja": "Shopee",
+   "titulo": "3d Hydra Lipgloss Kiko Milano",
+   "preco": 20.88,
+   "preco_antigo": 149.14,
+   "desconto": 86,
+   "nota": 4.9,
+   "vendas": 8198,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m5fu59n5bpe8b4",
+   "link": "https://s.shopee.com.br/8AYOyncRY7",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "13/12/2026 10:08",
+ "atualizado": "13/12/2026 11:08",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
