@@ -1,5 +1,5 @@
 {
- "ultimo_numero": 116,
+ "ultimo_numero": 118,
  "ofertas": [
   {
    "numero": 1,
@@ -1970,9 +1970,39 @@
    "link": "https://s.shopee.com.br/9KkMhYW2iU",
    "instagram": false,
    "natal": true
+  },
+  {
+   "numero": 117,
+   "data": "2026-12-13T17:08-03:00",
+   "loja": "Shopee",
+   "titulo": "Kit Hidratantes Labiais WNPL Sabor Frutas - Lip Balm Reparador Lábios Secos - Presente Perfeito",
+   "preco": 18.0,
+   "preco_antigo": 32.73,
+   "desconto": 45,
+   "nota": 4.9,
+   "vendas": 103,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mo1mcc2qkjya0e",
+   "link": "https://s.shopee.com.br/8VBFm7ccKb",
+   "instagram": false,
+   "natal": true
+  },
+  {
+   "numero": 118,
+   "data": "2026-12-13T17:08-03:00",
+   "loja": "Shopee",
+   "titulo": "Kit Skincare Limpeza E Hidratação Rosa Mosqueta Completo Presente Especial Na Caixa Mdf Flork",
+   "preco": 98.54,
+   "preco_antigo": 169.9,
+   "desconto": 42,
+   "nota": 5.0,
+   "vendas": 323,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mqxic8ez4yrrdf",
+   "link": "https://s.shopee.com.br/3B9hUwH8DL",
+   "instagram": false,
+   "natal": true
   }
  ],
- "atualizado": "13/12/2026 16:08",
+ "atualizado": "13/12/2026 17:08",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
