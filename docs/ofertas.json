@@ -1950,8 +1950,11 @@
    "vendas": 7223,
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-moeclyshz4sm99",
    "link": "https://s.shopee.com.br/9AQwQuN1mM",
-   "instagram": false,
-   "natal": false
+   "instagram": true,
+   "natal": false,
+   "ig_em": "2026-12-13T16:08-03:00",
+   "ig_id": "18012462320785619",
+   "ig_tipo": "story"
   },
   {
    "numero": 116,
@@ -2072,7 +2075,7 @@
    "ig_id": "17918714496282069"
   }
  },
- "ultima_rodada": "2026-12-13T15:05-03:00",
+ "ultima_rodada": "2026-12-13T16:08-03:00",
  "resumos": {
   "2026-12-09": true,
   "2026-12-10": true,
