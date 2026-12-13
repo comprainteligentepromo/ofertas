@@ -1,5 +1,5 @@
 {
- "ultimo_numero": 113,
+ "ultimo_numero": 114,
  "ofertas": [
   {
    "numero": 1,
@@ -1919,9 +1919,24 @@
    "link": "https://s.shopee.com.br/gSOBF5hPE",
    "instagram": false,
    "natal": true
+  },
+  {
+   "numero": 114,
+   "data": "2026-12-13T14:08-03:00",
+   "loja": "Shopee",
+   "titulo": "Mangueira Fita LED Neon Flex 1m a 10metros Branco Quente / Branco Frio110v/220V",
+   "preco": 36.75,
+   "preco_antigo": 204.17,
+   "desconto": 82,
+   "nota": 4.8,
+   "vendas": 2868,
+   "imagem": "https://cf.shopee.com.br/file/br-11134201-820m2-mr8plomk3n5zca",
+   "link": "https://s.shopee.com.br/2Vu2QjsAjR",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "13/12/2026 13:08",
+ "atualizado": "13/12/2026 14:08",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
