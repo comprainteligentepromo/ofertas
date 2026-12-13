@@ -1,5 +1,5 @@
 {
- "ultimo_numero": 103,
+ "ultimo_numero": 104,
  "ofertas": [
   {
    "numero": 1,
@@ -1748,9 +1748,24 @@
    "link": "https://s.shopee.com.br/6q2zrg79wt",
    "instagram": false,
    "natal": true
+  },
+  {
+   "numero": 104,
+   "data": "2026-12-13T08:08-03:00",
+   "loja": "Shopee",
+   "titulo": "Escova Secadora Alisador Elétrica Quente Cabelo Com 3 Em1 Hair Styler  marisa APENAS 110V",
+   "preco": 39.99,
+   "preco_antigo": 307.62,
+   "desconto": 87,
+   "nota": 4.8,
+   "vendas": 2641,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbo6363agfa195",
+   "link": "https://s.shopee.com.br/BW7FjLsOG",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "12/12/2026 22:08",
+ "atualizado": "13/12/2026 08:08",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
