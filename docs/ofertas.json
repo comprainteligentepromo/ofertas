@@ -1,5 +1,5 @@
 {
- "ultimo_numero": 127,
+ "ultimo_numero": 128,
  "ofertas": [
   {
    "numero": 1,
@@ -2159,9 +2159,24 @@
    "ig_em": "2026-12-13T20:10-03:00",
    "ig_id": "18144777115542404",
    "ig_tipo": "story"
+  },
+  {
+   "numero": 128,
+   "data": "2026-12-14T08:08-03:00",
+   "loja": "Shopee",
+   "titulo": "Kit Corrente Masculina Grumet 1x1 + Pulseira + Pingente Cruz + Embalagem Presente (Banho Prata 925)",
+   "preco": 31.9,
+   "preco_antigo": 54.07,
+   "desconto": 41,
+   "nota": 4.9,
+   "vendas": 329,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ly-mljwx9wahfrb8d",
+   "link": "https://s.shopee.com.br/7KzJNmucSd",
+   "instagram": false,
+   "natal": true
   }
  ],
- "atualizado": "13/12/2026 22:07",
+ "atualizado": "14/12/2026 08:08",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
