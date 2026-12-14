@@ -9,12 +9,13 @@ API = f"https://api.telegram.org/bot{TOKEN}"
 
 BOAS_VINDAS = (
     "🛒 Bem-vindo ao Compra Inteligente | Pedidos!\n\n"
-    "Aqui você pede e a gente acha a promoção pra você.\n\n"
+    "Aqui você pede e eu acho a promoção pra você.\n\n"
     "🔎 Como pedir: comece a mensagem com \"procuro\"\n"
     "• procuro air fryer mondial 4 litros\n"
     "• procuro fone jbl sem fio\n"
     "• procuro presente de natal até 100 reais\n\n"
-    "Em até 1 minuto o robô responde com as 3 melhores ofertas da Shopee, com nota, preço e link.\n\n"
+    "Em até 1 minuto eu te respondo com as 3 melhores ofertas da Shopee, com nota, preço e link. "
+    "(As respostas são automáticas, 24h por dia.)\n\n"
     "📌 Regras: respeito sempre, sem spam e sem divulgação de outros grupos.\n"
     "Links de afiliado. Confira preço, estoque e prazo de entrega na loja antes de comprar."
 )
@@ -23,8 +24,8 @@ POST_CANAL = (
     "🔎 NOVIDADE: você pede, a gente acha!\n\n"
     "Procurando um produto específico? Toque em \"Comentar\" aqui embaixo e escreva "
     "\"procuro\" + o produto (ex.: \"procuro mixer walita\").\n\n"
-    "O robô responde em até 1 minuto com as 3 melhores ofertas da Shopee. 🛒\n\n"
-    "Também funciona no privado: é só mandar o nome do produto pro nosso robô."
+    "Em até 1 minuto eu te respondo com as 3 melhores ofertas da Shopee. 🛒\n\n"
+    "Também funciona no privado: é só me mandar o nome do produto."
 )
 
 
@@ -49,12 +50,15 @@ def main():
     if status != "administrator":
         print("ATENÇÃO: o bot precisa ser administrador do grupo")
         return
+    if membro.get("can_pin_messages"):
+        api("unpinAllChatMessages", chat_id=grupo_id)
     msg = api("sendMessage", chat_id=grupo_id, text=BOAS_VINDAS)
     if msg and membro.get("can_pin_messages"):
         api("pinChatMessage", chat_id=grupo_id, message_id=msg["message_id"], disable_notification="true")
         print("boas-vindas fixada")
-    post = api("sendMessage", chat_id=CANAL, text=POST_CANAL)
-    print("post no canal:", bool(post))
+    if os.environ.get("POSTAR_NO_CANAL", "1") == "1":
+        post = api("sendMessage", chat_id=CANAL, text=POST_CANAL)
+        print("post no canal:", bool(post))
 
 
 if __name__ == "__main__":

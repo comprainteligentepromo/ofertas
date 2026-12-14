@@ -98,10 +98,11 @@ async function tg(env, metodo, dados) {
   if (!r.ok) console.log("telegram", metodo, r.status, (await r.text()).slice(0, 200));
 }
 
-const BOAS_VINDAS = "Oi! 😊 Eu sou o robô do Compra Inteligente.\n\n" +
-  "Me diga o produto que você procura (ex.: \"air fryer mondial 4 litros\") e eu busco na hora as 3 melhores ofertas da Shopee pra você.\n\n" +
-  "No grupo, comece a mensagem com \"procuro\" (ex.: \"procuro fone jbl\").\n" +
-  "Ofertas do dia: https://t.me/comprainteligentepromo";
+const BOAS_VINDAS = "Oi! 😊 Aqui é o Compra Inteligente.\n\n" +
+  "Me diga o produto que você procura (ex.: \"air fryer mondial 4 litros\") que eu busco na hora as 3 melhores ofertas da Shopee pra você.\n\n" +
+  "No grupo de pedidos, é só começar a mensagem com \"procuro\" (ex.: \"procuro fone jbl\").\n" +
+  "Ofertas do dia: https://t.me/comprainteligentepromo\n\n" +
+  "(Respostas automáticas, 24h por dia.)";
 
 async function tratarTelegram(upd, env) {
   const m = upd.message;
