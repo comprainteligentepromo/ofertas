@@ -1,5 +1,5 @@
 {
- "ultimo_numero": 129,
+ "ultimo_numero": 130,
  "ofertas": [
   {
    "numero": 1,
@@ -2195,9 +2195,24 @@
    "ig_em": "2026-12-14T09:08-03:00",
    "ig_id": "17960482707285487",
    "ig_tipo": "story"
+  },
+  {
+   "numero": 130,
+   "data": "2026-12-14T10:08-03:00",
+   "loja": "Shopee",
+   "titulo": "128/158 Blocos Bastões Magnéticos Peças Construção de Montar 3D Imã Brinquedo Infantil Educativo-cili",
+   "preco": 54.5,
+   "preco_antigo": 247.73,
+   "desconto": 78,
+   "nota": 4.9,
+   "vendas": 724,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgsk702b03cw61",
+   "link": "https://s.shopee.com.br/6L6mKBqTfU",
+   "instagram": false,
+   "natal": true
   }
  ],
- "atualizado": "14/12/2026 09:08",
+ "atualizado": "14/12/2026 10:08",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
