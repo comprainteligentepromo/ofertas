@@ -25,6 +25,20 @@ jobs:
             TELEGRAM_TOKEN
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+      - name: Enviar chaves extras para o robô (se existirem)
+        if: ${{ env.CF_TOKEN != '' }}
+        working-directory: worker
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          ML_CLIENT_ID: ${{ secrets.ML_CLIENT_ID }}
+          ML_CLIENT_SECRET: ${{ secrets.ML_CLIENT_SECRET }}
+          TELEGRAM_ADMIN: ${{ secrets.TELEGRAM_ADMIN }}
+        run: |
+          for NOME in ML_CLIENT_ID ML_CLIENT_SECRET TELEGRAM_ADMIN; do
+            VALOR="${!NOME}"
+            if [ -n "$VALOR" ]; then printf "%s" "$VALOR" | npx -y wrangler@4 secret put "$NOME" >/dev/null && echo "$NOME enviado"; else echo "$NOME ainda não cadastrado"; fi
+          done
       - name: Ligar o webhook do Telegram (grupo de pedidos)
         if: ${{ env.CF_TOKEN != '' }}
         env:

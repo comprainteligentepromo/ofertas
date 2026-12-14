@@ -14,6 +14,8 @@
  * KV namespace ligado como: RESP
  */
 
+import * as ml from "./ml.js";
+
 const GRAPH = "https://graph.facebook.com/v22.0";
 const SHOPEE = "https://open-api.affiliate.shopee.com.br/graphql";
 const DADOS = "https://raw.githubusercontent.com/comprainteligentepromo/ofertas/main/docs/ofertas.json";
@@ -28,6 +30,28 @@ const REPO = "comprainteligentepromo/ofertas";
 export default {
   async fetch(req, env, ctx) {
     const url = new URL(req.url);
+    // ---- Mercado Livre
+    if (url.pathname === "/ml/conectar" && env.ML_CLIENT_ID) {
+      return Response.redirect(ml.linkAutorizacao(env), 302);
+    }
+    if (url.pathname === "/ml/callback") {
+      const code = url.searchParams.get("code");
+      let msg;
+      try { await ml.trocarCodigo(env, code); msg = "✅ Mercado Livre conectado ao Compra Inteligente! Pode fechar esta página."; }
+      catch (e) { msg = "❌ Não deu certo: " + e.message + ". Tente de novo pelo link de conexão."; }
+      return new Response(`<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width">` +
+        `<body style="font-family:sans-serif;padding:40px;text-align:center"><h2>${msg}</h2></body>`,
+        { headers: { "Content-Type": "text/html; charset=utf-8" } });
+    }
+    if (url.pathname.startsWith("/ml/fila")) {
+      const chave = (await sha256hex("fila-" + (env.TELEGRAM_TOKEN || "").trim())).slice(0, 40);
+      if (!env.TELEGRAM_TOKEN || url.searchParams.get("chave") !== chave) return new Response("não autorizado", { status: 401 });
+      if (req.method === "POST" && url.pathname === "/ml/fila/remover") {
+        const { ids = [] } = await req.json().catch(() => ({}));
+        return Response.json({ restante: await ml.removerDaFila(env, ids) });
+      }
+      return Response.json(await ml.fila(env));
+    }
     // Verificação do webhook pela Meta
     if (req.method === "GET" && url.pathname === "/diagnostico") {
       // Mostra só contagens e mensagens de erro (sem produtos e sem chaves)
@@ -76,6 +100,8 @@ export default {
     }
     if (evt.cron === CRON_BOT) {
       ctx.waitUntil(acordarBot(env).catch(e => console.log("erro ao acordar o bot", e.message)));
+      const hora = Number(new Date().toLocaleString("en-US", { timeZone: "America/Sao_Paulo", hour: "numeric", hour12: false }));
+      if (hora >= 9 && hora <= 12) ctx.waitUntil(enviarSugestoesML(env).catch(e => console.log("ml sugestões", e.message)));
       return;
     }
     ctx.waitUntil(varrerPostsRecentes(env).catch(e => console.log("erro varredura", e.message)));
@@ -112,6 +138,23 @@ async function tratarTelegram(upd, env) {
   if (/^\/(start|ajuda|help)\b/i.test(texto)) {
     if (privado) await tg(env, "sendMessage", { chat_id: m.chat.id, text: BOAS_VINDAS });
     return;
+  }
+  // conversa com o André: links do Mercado Livre e comandos de administração
+  if (privado && env.TELEGRAM_ADMIN && String(m.chat.id) === String(env.TELEGRAM_ADMIN).trim()) {
+    if (/^\/ml\b/i.test(texto)) { await enviarSugestoesML(env, true); return; }
+    if (/^\/fila\b/i.test(texto)) {
+      const f = await ml.fila(env);
+      await tg(env, "sendMessage", { chat_id: m.chat.id, text: `📦 Fila do Mercado Livre: ${f.length} produto(s).\n` +
+        f.slice(0, 10).map((o, i) => `${i + 1}) ${o.titulo.slice(0, 50)}`).join("\n") });
+      return;
+    }
+    if (/meli\.la\/|mercadoli(vre|bre)\.com/i.test(texto)) {
+      await tg(env, "sendChatAction", { chat_id: m.chat.id, action: "typing" });
+      let resp;
+      try { resp = await ml.receberLinks(env, texto); } catch (e) { resp = "⚠️ " + e.message; }
+      if (resp) await tg(env, "sendMessage", { chat_id: m.chat.id, text: resp, link_preview_options: { is_disabled: true } });
+      return;
+    }
   }
   // no grupo, só responde pedidos ("procuro...", "/buscar ..."); no privado, qualquer texto
   if (!privado && !PEDIDO.test(texto)) return;
@@ -150,6 +193,24 @@ async function lerTelegram(env) {
   if (!lista.length) return;
   await env.RESP.put("tg_offset", String(lista[lista.length - 1].update_id + 1));
   for (const upd of lista.slice(0, 5)) await tratarTelegram(upd, env);
+}
+
+// ---------------------------------------------------------------- Mercado Livre: sugestões diárias
+async function enviarSugestoesML(env, forcar = false) {
+  if (!env.TELEGRAM_ADMIN || !env.ML_CLIENT_ID) return;
+  const hoje = new Date().toLocaleDateString("en-CA", { timeZone: "America/Sao_Paulo" });
+  if (!forcar && (await env.RESP.get("ml_sug_" + hoje))) return;
+  let texto;
+  try {
+    const lista = await ml.sugestoesDoDia(env);
+    texto = lista.length ? ml.textoSugestoes(lista) : "Hoje não achei promoções fortes no Mercado Livre 😕 Se quiser, me mande links que você encontrar.";
+  } catch (e) {
+    texto = /não conectado/.test(e.message)
+      ? `Pra eu buscar no Mercado Livre, conecte a conta uma vez: https://comprainteligente-robo.andrecaetanodeandrade.workers.dev/ml/conectar`
+      : "⚠️ Não consegui buscar no Mercado Livre agora: " + e.message.slice(0, 150);
+  }
+  await tg(env, "sendMessage", { chat_id: String(env.TELEGRAM_ADMIN).trim(), text: texto, link_preview_options: { is_disabled: true } });
+  if (!forcar) await env.RESP.put("ml_sug_" + hoje, "1", { expirationTtl: 60 * 60 * 30 });
 }
 
 // ---------------------------------------------------------------- relógio do bot
