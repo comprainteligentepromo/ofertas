@@ -396,6 +396,10 @@ def main() -> None:
         if ultima and vitrine.agora() - datetime.fromisoformat(ultima) < timedelta(minutes=40):
             print(f"Já rodou às {ultima[11:16]}: pulando para não repetir o horário.")
             return
+    if acao == "grupo":
+        import grupo
+        grupo.main()
+        return
     if acao == "teste":
         m = alerta.coletar_metricas()
         print("métricas:", m)
