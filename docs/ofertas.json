@@ -1,5 +1,5 @@
 {
- "ultimo_numero": 130,
+ "ultimo_numero": 131,
  "ofertas": [
   {
    "numero": 1,
@@ -2213,9 +2213,24 @@
    "ig_em": "2026-12-14T10:08-03:00",
    "ig_id": "18130468924907248",
    "ig_tipo": "story"
+  },
+  {
+   "numero": 131,
+   "data": "2026-12-14T11:08-03:00",
+   "loja": "Shopee",
+   "titulo": "Carregador Portátil 5000Mah/10000Mah Indução Sem fio Bateria Carga",
+   "preco": 31.97,
+   "preco_antigo": 168.26,
+   "desconto": 81,
+   "nota": 4.7,
+   "vendas": 12635,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ln-mlske0kwri132f",
+   "link": "https://s.shopee.com.br/5fr5b6PvbZ",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "14/12/2026 10:08",
+ "atualizado": "14/12/2026 11:08",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
