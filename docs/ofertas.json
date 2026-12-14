@@ -1,5 +1,5 @@
 {
- "ultimo_numero": 132,
+ "ultimo_numero": 136,
  "ofertas": [
   {
    "numero": 1,
@@ -2246,9 +2246,69 @@
    "link": "https://meli.la/2NZ6VnM",
    "instagram": false,
    "natal": false
+  },
+  {
+   "numero": 133,
+   "data": "2026-12-14T13:08-03:00",
+   "loja": "Shopee",
+   "titulo": "Kit 10/20 Porta Cartão feminino Masculino slim Pequeno Para Presente",
+   "preco": 25.99,
+   "preco_antigo": 49.98,
+   "desconto": 48,
+   "nota": 4.9,
+   "vendas": 712,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-muguoijzc8arad",
+   "link": "https://s.shopee.com.br/A004tJVO42",
+   "instagram": false,
+   "natal": true
+  },
+  {
+   "numero": 134,
+   "data": "2026-12-14T13:09-03:00",
+   "loja": "Shopee",
+   "titulo": "Fone Bluetooth 5.3 Original  Cancelamento de Ruído + Bateria 30h À Prova D’Água",
+   "preco": 115.0,
+   "preco_antigo": 250.0,
+   "desconto": 54,
+   "nota": 4.8,
+   "vendas": 664,
+   "imagem": "https://cf.shopee.com.br/file/br-11134201-820lt-mr17lfqgpfrb78",
+   "link": "https://s.shopee.com.br/2Vu0VI0nX2",
+   "instagram": false,
+   "natal": false
+  },
+  {
+   "numero": 135,
+   "data": "2026-12-14T13:09-03:00",
+   "loja": "Shopee",
+   "titulo": "Balão Metalizado Papai Noel 149 cm Decoração de Natal Grande.",
+   "preco": 32.94,
+   "preco_antigo": 59.89,
+   "desconto": 45,
+   "nota": 4.9,
+   "vendas": 295,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820le-muwun6ckzzsx29",
+   "link": "https://s.shopee.com.br/BW9BIEkjd",
+   "instagram": false,
+   "natal": false
+  },
+  {
+   "numero": 136,
+   "data": "2026-12-14T13:09-03:00",
+   "loja": "Shopee",
+   "titulo": "Fone de Ouvido Bluetooth 5.0 Sem Fio Headset Bateria de Longa Duração Fone Corrida Academia",
+   "preco": 45.9,
+   "preco_antigo": 71.72,
+   "desconto": 36,
+   "nota": 4.9,
+   "vendas": 834,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m2-mvnm9py4mbk200",
+   "link": "https://s.shopee.com.br/3g5xtQwDh8",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "14/12/2026 11:57",
+ "atualizado": "14/12/2026 13:09",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
