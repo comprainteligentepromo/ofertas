@@ -108,6 +108,37 @@ export async function idDoLink(link) {
   return null;
 }
 
+/** Sem a API: lê título, foto e preço da página pública do produto (tags de compartilhamento). */
+export async function lerPagina(link) {
+  let url = link.startsWith("http") ? link : `https://${link}`;
+  let html = "", final = url;
+  for (let i = 0; i < 6; i++) {
+    const r = await fetch(url, { redirect: "manual", headers: {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36",
+      "Accept-Language": "pt-BR,pt;q=0.9" } });
+    const prox = r.headers.get("location");
+    if (prox) { url = new URL(prox, url).toString(); final = url; continue; }
+    html = await r.text();
+    break;
+  }
+  const meta = nome => {
+    const m = html.match(new RegExp(`<meta[^>]+(?:property|name)=["']${nome}["'][^>]+content=["']([^"']+)`, "i"))
+          || html.match(new RegExp(`<meta[^>]+content=["']([^"']+)["'][^>]+(?:property|name)=["']${nome}["']`, "i"));
+    return m ? m[1].replace(/&amp;/g, "&").replace(/&quot;/g, '"') : null;
+  };
+  const num = v => v == null ? null : Number(String(v).replace(/[^\d.,]/g, "").replace(/\.(?=\d{3})/g, "").replace(",", "."));
+  let preco = num(meta("product:price:amount") || meta("og:price:amount"));
+  if (!preco) { const m = html.match(/"price"\s*:\s*([\d.]+)/); preco = m ? Number(m[1]) : null; }
+  let antigo = null;
+  const mo = html.match(/"original_price"\s*:\s*([\d.]+)/) || html.match(/"regular_amount"\s*:\s*\{[^}]*"value"\s*:\s*([\d.]+)/);
+  if (mo) antigo = Number(mo[1]);
+  const titulo = (meta("og:title") || (html.match(/<title>([^<]+)/) || [])[1] || "").replace(/\s*\|\s*Mercado Livre.*$/i, "").trim();
+  const id = (final.match(/MLB-?(\d{6,})/i) || html.match(/MLB-?(\d{8,})/) || [])[1];
+  return { id: id ? `MLB${id}` : null, titulo, preco, preco_antigo: antigo && antigo > preco ? antigo : null,
+           desconto: antigo && preco && antigo > preco ? Math.round((1 - preco / antigo) * 100) : 0,
+           imagem: meta("og:image"), final, tamanho_html: html.length };
+}
+
 // ------------------------------------------------------------------ sugestões diárias
 export async function sugestoesDoDia(env, quantidade = 10) {
   const termos = [...BUSCAS].sort(() => Math.random() - 0.5).slice(0, 14);
@@ -166,9 +197,16 @@ export async function receberLinks(env, texto) {
   for (const bruto of links.slice(0, 15)) {
     const link = bruto.startsWith("http") ? bruto : `https://${bruto}`;
     try {
-      const id = await idDoLink(link);
-      if (!id) { falhas.push(link); continue; }
-      const p = await item(env, id);
+      let p = null;
+      try {
+        const id = await idDoLink(link);
+        if (id) p = await item(env, id);
+      } catch (e) { console.log("ml api", e.message); }
+      if (!p) {   // sem API (ou API falhou): lê a página do produto
+        const pg = await lerPagina(link);
+        if (pg.titulo && pg.preco) p = { ...pg, id: pg.id || ("link-" + link.slice(-12)) };
+      }
+      if (!p) { falhas.push(link); continue; }
       const r = await adicionarNaFila(env, { ...p, link, loja: "Mercado Livre", adicionado: new Date().toISOString() });
       tamanho = r.tamanho;
       if (!r.novo) { repetidos.push(p.titulo.slice(0, 55)); continue; }

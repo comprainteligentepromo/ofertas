@@ -31,6 +31,12 @@ export default {
   async fetch(req, env, ctx) {
     const url = new URL(req.url);
     // ---- Mercado Livre
+    if (url.pathname === "/ml/diagnostico") {
+      const u = url.searchParams.get("u") || "";
+      if (!/^(https?:\/\/)?(meli\.la|(www\.|produto\.)?mercadoli(vre|bre)\.com)/i.test(u)) return new Response("link inválido", { status: 400 });
+      const r = await ml.lerPagina(u).catch(e => ({ erro: e.message }));
+      return Response.json(r);
+    }
     if (url.pathname === "/ml/conectar" && env.ML_CLIENT_ID) {
       const viaVitrine = url.searchParams.get("via") === "vitrine";
       return Response.redirect(ml.linkAutorizacao(env, viaVitrine ? ml.ML_REDIRECT_VITRINE : ml.ML_REDIRECT), 302);
