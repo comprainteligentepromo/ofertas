@@ -127,16 +127,27 @@ export async function lerPagina(link) {
     return m ? m[1].replace(/&amp;/g, "&").replace(/&quot;/g, '"') : null;
   };
   const num = v => v == null ? null : Number(String(v).replace(/[^\d.,]/g, "").replace(/\.(?=\d{3})/g, "").replace(",", "."));
-  let preco = num(meta("product:price:amount") || meta("og:price:amount"));
-  if (!preco) { const m = html.match(/"price"\s*:\s*([\d.]+)/); preco = m ? Number(m[1]) : null; }
-  let antigo = null;
-  const mo = html.match(/"original_price"\s*:\s*([\d.]+)/) || html.match(/"regular_amount"\s*:\s*\{[^}]*"value"\s*:\s*([\d.]+)/);
-  if (mo) antigo = Number(mo[1]);
-  const titulo = (meta("og:title") || (html.match(/<title>([^<]+)/) || [])[1] || "").replace(/\s*\|\s*Mercado Livre.*$/i, "").trim();
+  let titulo = (meta("og:title") || (html.match(/<title>([^<]+)/) || [])[1] || "").replace(/\s*\|\s*Mercado Livre.*$/i, "").trim();
   const id = (final.match(/MLB-?(\d{6,})/i) || html.match(/MLB-?(\d{8,})/) || [])[1];
+  // preço: o título de compartilhamento termina com " - R$ 49,90"
+  let preco = null;
+  const mt = titulo.match(/\s*-\s*R\$\s*([\d.]+(?:,\d{2})?)\s*$/);
+  if (mt) { preco = num(mt[1]); titulo = titulo.slice(0, mt.index).trim(); }
+  if (!preco) preco = num(meta("product:price:amount") || meta("og:price:amount"));
+  // preço "De": procura perto do código do produto na página
+  let antigo = null, janelaInfo = "";
+  if (id) {
+    const pos = html.indexOf(id);
+    if (pos >= 0) {
+      const jan = html.slice(Math.max(0, pos - 3000), pos + 6000);
+      const cands = [...jan.matchAll(/"(?:original_price|previous_price|price_before|regular_amount|list_price)"\s*:\s*\{?[^}0-9]{0,40}?([\d]+(?:\.\d+)?)/g)].map(m => Number(m[1]));
+      antigo = cands.find(v => preco && v > preco && v < preco * 5) || null;
+      janelaInfo = cands.slice(0, 6).join(",");
+    }
+  }
   return { id: id ? `MLB${id}` : null, titulo, preco, preco_antigo: antigo && antigo > preco ? antigo : null,
            desconto: antigo && preco && antigo > preco ? Math.round((1 - preco / antigo) * 100) : 0,
-           imagem: meta("og:image"), final, tamanho_html: html.length };
+           imagem: meta("og:image"), final: final.slice(0, 80), tamanho_html: html.length, candidatos_de: janelaInfo };
 }
 
 // ------------------------------------------------------------------ sugestões diárias
