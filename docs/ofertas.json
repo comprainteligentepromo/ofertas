@@ -2274,8 +2274,11 @@
    "vendas": 664,
    "imagem": "https://cf.shopee.com.br/file/br-11134201-820lt-mr17lfqgpfrb78",
    "link": "https://s.shopee.com.br/2Vu0VI0nX2",
-   "instagram": false,
-   "natal": false
+   "instagram": true,
+   "natal": false,
+   "ig_em": "2026-12-14T13:09-03:00",
+   "ig_id": "18138332404742872",
+   "ig_tipo": "carrossel"
   },
   {
    "numero": 135,
@@ -2289,8 +2292,11 @@
    "vendas": 295,
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820le-muwun6ckzzsx29",
    "link": "https://s.shopee.com.br/BW9BIEkjd",
-   "instagram": false,
-   "natal": false
+   "instagram": true,
+   "natal": false,
+   "ig_em": "2026-12-14T13:09-03:00",
+   "ig_id": "18138332404742872",
+   "ig_tipo": "carrossel"
   },
   {
    "numero": 136,
@@ -2304,8 +2310,11 @@
    "vendas": 834,
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m2-mvnm9py4mbk200",
    "link": "https://s.shopee.com.br/3g5xtQwDh8",
-   "instagram": false,
-   "natal": false
+   "instagram": true,
+   "natal": false,
+   "ig_em": "2026-12-14T13:09-03:00",
+   "ig_id": "18138332404742872",
+   "ig_tipo": "carrossel"
   }
  ],
  "atualizado": "14/12/2026 13:09",
@@ -2362,6 +2371,15 @@
     111
    ],
    "ig_id": "18133389878483958"
+  },
+  "2026-12-14": {
+   "tipo": "natal",
+   "ofertas": [
+    134,
+    135,
+    136
+   ],
+   "ig_id": "18138332404742872"
   }
  },
  "busca_post_id": "17994946530119136",
