@@ -1,5 +1,5 @@
 {
- "ultimo_numero": 140,
+ "ultimo_numero": 141,
  "ofertas": [
   {
    "numero": 1,
@@ -2381,9 +2381,24 @@
    "link": "https://meli.la/2GrqWN3",
    "instagram": false,
    "natal": false
+  },
+  {
+   "numero": 141,
+   "data": "2026-12-14T16:08-03:00",
+   "loja": "Shopee",
+   "titulo": "Tênis Feminino Meia Calce Fácil Slip On Leve Flexível Confortável Caminhada Academia Casual",
+   "preco": 24.8,
+   "preco_antigo": 118.1,
+   "desconto": 79,
+   "nota": 4.6,
+   "vendas": 2495,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lyp5enbirpg574",
+   "link": "https://s.shopee.com.br/4LLiLEhSoL",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "14/12/2026 15:08",
+ "atualizado": "14/12/2026 16:08",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
