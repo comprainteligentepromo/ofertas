@@ -1,5 +1,5 @@
 {
- "ultimo_numero": 143,
+ "ultimo_numero": 144,
  "ofertas": [
   {
    "numero": 1,
@@ -2432,9 +2432,24 @@
    "link": "https://meli.la/33XqDaw",
    "instagram": false,
    "natal": false
+  },
+  {
+   "numero": 144,
+   "data": "2026-12-14T18:08-03:00",
+   "loja": "Shopee",
+   "titulo": "Caneta de Sobrancelha Fio a Fio 4 Pontas maquiagem À Prova D'Água Preenche Falhas Natural Maquiagem",
+   "preco": 17.98,
+   "preco_antigo": 89.9,
+   "desconto": 80,
+   "nota": 4.7,
+   "vendas": 10594,
+   "imagem": "https://cf.shopee.com.br/file/br-11134211-820l8-ms8njpxdznrb76",
+   "link": "https://s.shopee.com.br/2LacZ4qNoK",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "14/12/2026 17:08",
+ "atualizado": "14/12/2026 18:08",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
@@ -2557,7 +2572,7 @@
    "ig_id": "18027635777941408"
   }
  },
- "ultima_rodada": "2026-12-14T17:08-03:00",
+ "ultima_rodada": "2026-12-14T18:08-03:00",
  "resumos": {
   "2026-12-09": true,
   "2026-12-10": true,
