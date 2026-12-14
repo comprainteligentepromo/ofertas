@@ -396,6 +396,17 @@ def main() -> None:
         if ultima and vitrine.agora() - datetime.fromisoformat(ultima) < timedelta(minutes=40):
             print(f"Já rodou às {ultima[11:16]}: pulando para não repetir o horário.")
             return
+    if acao == "bot":
+        import requests
+        tok = os.environ["TELEGRAM_TOKEN"].strip()
+        api = lambda m, **k: requests.get(f"https://api.telegram.org/bot{tok}/{m}", params=k, timeout=20).json().get("result")
+        eu = api("getMe")
+        print("BOT nome:", eu.get("first_name"), "| usuario: @" + eu.get("username", ""))
+        print("BOT descricao:", (api("getMyDescription") or {}).get("description"))
+        print("BOT descricao curta:", (api("getMyShortDescription") or {}).get("short_description"))
+        print("BOT fotos:", (api("getUserProfilePhotos", user_id=eu["id"]) or {}).get("total_count"))
+        print("BOT comandos:", [c["command"] for c in (api("getMyCommands") or [])])
+        return
     if acao == "fila":
         for o in mercadolivre.fila_do_robo():
             print(f"FILA ML | {o['titulo'][:60]} | R$ {o['preco']} | antigo {o['preco_antigo']} | -{o['desconto']}% | foto {'sim' if o['imagem'] else 'não'} | {o['link']}")
