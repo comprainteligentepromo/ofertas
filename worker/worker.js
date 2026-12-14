@@ -31,6 +31,13 @@ export default {
   async fetch(req, env, ctx) {
     const url = new URL(req.url);
     // ---- Mercado Livre
+    if (url.pathname === "/tg/diagnostico") {
+      const info = await fetch(`https://api.telegram.org/bot${(env.TELEGRAM_TOKEN || "").trim()}/getWebhookInfo`).then(r => r.json()).catch(e => ({ erro: e.message }));
+      const r = info.result || {};
+      return Response.json({ token_configurado: !!env.TELEGRAM_TOKEN, admin_configurado: !!env.TELEGRAM_ADMIN,
+        webhook_ativo: !!r.url, pendentes: r.pending_update_count, ultimo_erro: r.last_error_message || null,
+        offset_salvo: await env.RESP.get("tg_offset"), ultimo_log: await env.RESP.get("tg_ultimo") });
+    }
     if (url.pathname === "/ml/diagnostico") {
       const u = url.searchParams.get("u") || "";
       if (!/^(https?:\/\/)?(meli\.la|(www\.|produto\.)?mercadoli(vre|bre)\.com)/i.test(u)) return new Response("link inválido", { status: 400 });
@@ -200,6 +207,8 @@ async function lerTelegram(env) {
   const lista = j.result || [];
   if (!lista.length) return;
   await env.RESP.put("tg_offset", String(lista[lista.length - 1].update_id + 1));
+  const ult = lista[lista.length - 1].message || {};
+  await env.RESP.put("tg_ultimo", `${new Date().toISOString()} | chat ${ult.chat && ult.chat.type} | admin=${String(ult.chat && ult.chat.id) === String(env.TELEGRAM_ADMIN || "").trim()} | ${(ult.text || "").slice(0, 40)}`);
   for (const upd of lista.slice(0, 5)) await tratarTelegram(upd, env);
 }
 
