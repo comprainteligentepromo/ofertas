@@ -10,6 +10,7 @@
 
 const API = "https://api.mercadolibre.com";
 export const ML_REDIRECT = "https://comprainteligente-robo.andrecaetanodeandrade.workers.dev/ml/callback";
+export const ML_REDIRECT_VITRINE = "https://comprainteligentepromo.github.io/ofertas/ml.html";
 
 // Buscas usadas nas sugestões diárias (variadas, com foco em presentes no fim do ano)
 const BUSCAS = [
@@ -26,12 +27,12 @@ async function salvarTokens(env, j) {
   return t;
 }
 
-export async function trocarCodigo(env, code) {
+export async function trocarCodigo(env, code, redirect = ML_REDIRECT) {
   const r = await fetch(`${API}/oauth/token`, {
     method: "POST",
     headers: { "Content-Type": "application/x-www-form-urlencoded", Accept: "application/json" },
     body: new URLSearchParams({ grant_type: "authorization_code", client_id: env.ML_CLIENT_ID.trim(),
-      client_secret: env.ML_CLIENT_SECRET.trim(), code, redirect_uri: ML_REDIRECT }),
+      client_secret: env.ML_CLIENT_SECRET.trim(), code, redirect_uri: redirect }),
   });
   const j = await r.json();
   if (!r.ok || !j.access_token) throw new Error(JSON.stringify(j).slice(0, 200));
@@ -61,8 +62,8 @@ async function mlGet(env, caminho) {
   return j;
 }
 
-export function linkAutorizacao(env) {
-  return `https://auth.mercadolivre.com.br/authorization?response_type=code&client_id=${encodeURIComponent(env.ML_CLIENT_ID.trim())}&redirect_uri=${encodeURIComponent(ML_REDIRECT)}`;
+export function linkAutorizacao(env, redirect = ML_REDIRECT) {
+  return `https://auth.mercadolivre.com.br/authorization?response_type=code&client_id=${encodeURIComponent(env.ML_CLIENT_ID.trim())}&redirect_uri=${encodeURIComponent(redirect)}`;
 }
 
 // ------------------------------------------------------------------ produtos

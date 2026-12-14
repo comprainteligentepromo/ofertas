@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conectando Mercado Livre · Compra Inteligente</title></head>
+<body style="font-family:system-ui,sans-serif;text-align:center;padding:40px;background:#FFF8F0;color:#1B1B3A">
+<h2 id="t">Conectando ao Mercado Livre…</h2>
+<script>
+  const code = new URLSearchParams(location.search).get("code");
+  if (code) {
+    location.replace("https://comprainteligente-robo.andrecaetanodeandrade.workers.dev/ml/callback?via=vitrine&code=" + encodeURIComponent(code));
+  } else {
+    document.getElementById("t").textContent = "Página de conexão do Compra Inteligente com o Mercado Livre.";
+  }
+</script>
+</body></html>

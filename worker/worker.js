@@ -32,12 +32,14 @@ export default {
     const url = new URL(req.url);
     // ---- Mercado Livre
     if (url.pathname === "/ml/conectar" && env.ML_CLIENT_ID) {
-      return Response.redirect(ml.linkAutorizacao(env), 302);
+      const viaVitrine = url.searchParams.get("via") === "vitrine";
+      return Response.redirect(ml.linkAutorizacao(env, viaVitrine ? ml.ML_REDIRECT_VITRINE : ml.ML_REDIRECT), 302);
     }
     if (url.pathname === "/ml/callback") {
       const code = url.searchParams.get("code");
       let msg;
-      try { await ml.trocarCodigo(env, code); msg = "✅ Mercado Livre conectado ao Compra Inteligente! Pode fechar esta página."; }
+      const redirect = url.searchParams.get("via") === "vitrine" ? ml.ML_REDIRECT_VITRINE : ml.ML_REDIRECT;
+      try { await ml.trocarCodigo(env, code, redirect); msg = "✅ Mercado Livre conectado ao Compra Inteligente! Pode fechar esta página."; }
       catch (e) { msg = "❌ Não deu certo: " + e.message + ". Tente de novo pelo link de conexão."; }
       return new Response(`<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width">` +
         `<body style="font-family:sans-serif;padding:40px;text-align:center"><h2>${msg}</h2></body>`,
