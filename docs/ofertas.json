@@ -1,5 +1,5 @@
 {
- "ultimo_numero": 141,
+ "ultimo_numero": 143,
  "ofertas": [
   {
    "numero": 1,
@@ -2399,9 +2399,39 @@
    "ig_em": "2026-12-14T16:08-03:00",
    "ig_id": "18046344185892550",
    "ig_tipo": "story"
+  },
+  {
+   "numero": 142,
+   "data": "2026-12-14T17:08-03:00",
+   "loja": "Shopee",
+   "titulo": "Kit 100 Peças Lembrancinhas Natal  Árvore Cru Marrom Porta Bombom Decoração Presentes Família Amigos Confraternização",
+   "preco": 33.29,
+   "preco_antigo": 89.97,
+   "desconto": 63,
+   "nota": 4.9,
+   "vendas": 3079,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lp-mudpwm89f8xu1e",
+   "link": "https://s.shopee.com.br/60TwOQYYf1",
+   "instagram": false,
+   "natal": true
+  },
+  {
+   "numero": 143,
+   "data": "2026-12-14T17:08-03:00",
+   "loja": "Mercado Livre",
+   "titulo": "Casa De Boneca Barbie Dream Land Com Escorregador Multicolor",
+   "preco": 819.99,
+   "preco_antigo": 1699,
+   "desconto": 52,
+   "nota": null,
+   "vendas": null,
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_928127-MLA111393282693_052026-P.webp",
+   "link": "https://meli.la/33XqDaw",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "14/12/2026 16:08",
+ "atualizado": "14/12/2026 17:08",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
