@@ -1,5 +1,5 @@
 {
- "ultimo_numero": 131,
+ "ultimo_numero": 132,
  "ofertas": [
   {
    "numero": 1,
@@ -2231,9 +2231,24 @@
    "ig_em": "2026-12-14T11:08-03:00",
    "ig_id": "18064036538811929",
    "ig_tipo": "story"
+  },
+  {
+   "numero": 132,
+   "data": "2026-12-14T11:57-03:00",
+   "loja": "Mercado Livre",
+   "titulo": "Liquidificador Turbo Power Mondial 550W - L-99 FB",
+   "preco": 89.9,
+   "preco_antigo": 172.9,
+   "desconto": 48,
+   "nota": null,
+   "vendas": null,
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_744049-MLA99539379058_122025-P.webp",
+   "link": "https://meli.la/2NZ6VnM",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "14/12/2026 11:08",
+ "atualizado": "14/12/2026 11:57",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
@@ -2347,7 +2362,7 @@
    "ig_id": "18027635777941408"
   }
  },
- "ultima_rodada": "2026-12-14T11:08-03:00",
+ "ultima_rodada": "2026-12-14T11:57-03:00",
  "resumos": {
   "2026-12-09": true,
   "2026-12-10": true,
