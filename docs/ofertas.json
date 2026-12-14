@@ -1,5 +1,5 @@
 {
- "ultimo_numero": 138,
+ "ultimo_numero": 140,
  "ofertas": [
   {
    "numero": 1,
@@ -2348,9 +2348,39 @@
    "link": "https://meli.la/2AkVSLF",
    "instagram": false,
    "natal": false
+  },
+  {
+   "numero": 139,
+   "data": "2026-12-14T15:08-03:00",
+   "loja": "Shopee",
+   "titulo": "Flores De Natal Premium  Arvore Artificial Decoração Enfeites Para Arvore de Natal Brilhante Luxo Pick Up",
+   "preco": 32.99,
+   "preco_antigo": 89.16,
+   "desconto": 63,
+   "nota": 4.9,
+   "vendas": 14292,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258x-msejixjr1ukke1",
+   "link": "https://s.shopee.com.br/8po7dPwbni",
+   "instagram": false,
+   "natal": true
+  },
+  {
+   "numero": 140,
+   "data": "2026-12-14T15:08-03:00",
+   "loja": "Mercado Livre",
+   "titulo": "Ventilador de Mesa 40cm Super Power Mondial Preto - VSP-40-B",
+   "preco": 149.9,
+   "preco_antigo": 222.9,
+   "desconto": 33,
+   "nota": null,
+   "vendas": null,
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_843498-MLA113779468044_072026-P.webp",
+   "link": "https://meli.la/2GrqWN3",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "14/12/2026 14:09",
+ "atualizado": "14/12/2026 15:08",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
