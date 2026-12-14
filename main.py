@@ -396,6 +396,11 @@ def main() -> None:
         if ultima and vitrine.agora() - datetime.fromisoformat(ultima) < timedelta(minutes=40):
             print(f"Já rodou às {ultima[11:16]}: pulando para não repetir o horário.")
             return
+    if acao == "fila":
+        for o in mercadolivre.fila_do_robo():
+            print(f"FILA ML | {o['titulo'][:60]} | R$ {o['preco']} | antigo {o['preco_antigo']} | -{o['desconto']}% | foto {'sim' if o['imagem'] else 'não'} | {o['link']}")
+        print("FIM DA FILA")
+        return
     if acao == "grupo":
         import grupo
         grupo.main()
