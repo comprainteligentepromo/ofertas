@@ -1,5 +1,5 @@
 {
- "ultimo_numero": 167,
+ "ultimo_numero": 168,
  "ofertas": [
   {
    "numero": 1,
@@ -2843,9 +2843,24 @@
    "ig_em": "2026-12-15T16:08-03:00",
    "ig_id": "17893574796691107",
    "ig_tipo": "story"
+  },
+  {
+   "numero": 168,
+   "data": "2026-12-15T17:08-03:00",
+   "loja": "Shopee",
+   "titulo": "Rastreador AirTag Smart Tag Localizador GPS para Mala-Automóveis-Pet-Criança Sem Limite de Distância",
+   "preco": 17.89,
+   "preco_antigo": 89.45,
+   "desconto": 80,
+   "nota": 4.7,
+   "vendas": 14531,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mavc0e502q6145",
+   "link": "https://s.shopee.com.br/8fUjADC3kL",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "15/12/2026 16:08",
+ "atualizado": "15/12/2026 17:08",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
