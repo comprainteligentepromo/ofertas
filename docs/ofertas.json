@@ -1,5 +1,5 @@
 {
- "ultimo_numero": 151,
+ "ultimo_numero": 152,
  "ofertas": [
   {
    "numero": 1,
@@ -2567,9 +2567,24 @@
    "ig_em": "2026-12-14T19:17-03:00",
    "ig_id": "17924113632463017",
    "ig_tipo": "reel"
+  },
+  {
+   "numero": 152,
+   "data": "2026-12-15T08:08-03:00",
+   "loja": "Mercado Livre",
+   "titulo": "Bicicleta Ergométrica Bike Spinning 6kg de inércia Fitness Preto Ltx Fit Para Cardio E Musculação PANTHER-X",
+   "preco": 483.98,
+   "preco_antigo": 1500,
+   "desconto": 68,
+   "nota": null,
+   "vendas": null,
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_756677-MLA115183841774_082026-P.webp",
+   "link": "https://meli.la/2EJKrf5",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "14/12/2026 22:07",
+ "atualizado": "15/12/2026 08:08",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
