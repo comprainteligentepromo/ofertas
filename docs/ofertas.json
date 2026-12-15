@@ -1,5 +1,5 @@
 {
- "ultimo_numero": 155,
+ "ultimo_numero": 156,
  "ofertas": [
   {
    "numero": 1,
@@ -2636,9 +2636,24 @@
    "ig_em": "2026-12-15T10:08-03:00",
    "ig_id": "18020792348992914",
    "ig_tipo": "story"
+  },
+  {
+   "numero": 156,
+   "data": "2026-12-15T11:08-03:00",
+   "loja": "Mercado Livre",
+   "titulo": "Calça Jeans Feminina Wide Leg Reta Cintura Alta",
+   "preco": 49.99,
+   "preco_antigo": null,
+   "desconto": 0,
+   "nota": null,
+   "vendas": null,
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_652768-MLB121375026293_112026-P.webp",
+   "link": "https://meli.la/1RsSwh9",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "15/12/2026 10:08",
+ "atualizado": "15/12/2026 11:08",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
