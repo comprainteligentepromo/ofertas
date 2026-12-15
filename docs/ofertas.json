@@ -1,5 +1,5 @@
 {
- "ultimo_numero": 156,
+ "ultimo_numero": 158,
  "ofertas": [
   {
    "numero": 1,
@@ -2654,9 +2654,39 @@
    "link": "https://meli.la/1RsSwh9",
    "instagram": false,
    "natal": false
+  },
+  {
+   "numero": 157,
+   "data": "2026-12-15T11:53-03:00",
+   "loja": "Shopee",
+   "titulo": "Relicário Colar Com Foto Mini + 2 Fotos Com Caixinha de Presente Lembrança Minimalista Amigo Secreto Presente Natal",
+   "preco": 47.9,
+   "preco_antigo": 79.83,
+   "desconto": 40,
+   "nota": 4.9,
+   "vendas": 335,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mehmn3wf1lvlfa",
+   "link": "https://s.shopee.com.br/1qeOg4Sesi",
+   "instagram": false,
+   "natal": true
+  },
+  {
+   "numero": 158,
+   "data": "2026-12-15T11:53-03:00",
+   "loja": "Shopee",
+   "titulo": "Colar Com Foto Personalizado Gravação a Laser Aço Inoxidável + Frase Com Caixa de Presente Amigo Secreto Presente Natal",
+   "preco": 50.9,
+   "preco_antigo": 79.53,
+   "desconto": 36,
+   "nota": 4.9,
+   "vendas": 206,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-mth7fd0d4lqbc2",
+   "link": "https://s.shopee.com.br/5VXh2oJ1yU",
+   "instagram": false,
+   "natal": true
   }
  ],
- "atualizado": "15/12/2026 11:08",
+ "atualizado": "15/12/2026 11:53",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
@@ -2790,7 +2820,7 @@
    "ig_id": "17924113632463017"
   }
  },
- "ultima_rodada": "2026-12-15T11:08-03:00",
+ "ultima_rodada": "2026-12-15T11:53-03:00",
  "resumos": {
   "2026-12-09": true,
   "2026-12-10": true,
