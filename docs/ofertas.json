@@ -1,5 +1,5 @@
 {
- "ultimo_numero": 152,
+ "ultimo_numero": 154,
  "ofertas": [
   {
    "numero": 1,
@@ -2585,9 +2585,39 @@
    "ig_em": "2026-12-15T08:08-03:00",
    "ig_id": "18104729636653052",
    "ig_tipo": "story"
+  },
+  {
+   "numero": 153,
+   "data": "2026-12-15T09:07-03:00",
+   "loja": "Shopee",
+   "titulo": "Oferta! Kit Espelhos Acrílico formato Hexágono - Achadinhos da Shopee",
+   "preco": 13.8,
+   "preco_antigo": 53.08,
+   "desconto": 74,
+   "nota": 4.8,
+   "vendas": 394,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mj8qs2wz3cauff",
+   "link": "https://s.shopee.com.br/7pvbdhrp8S",
+   "instagram": false,
+   "natal": false
+  },
+  {
+   "numero": 154,
+   "data": "2026-12-15T09:07-03:00",
+   "loja": "Mercado Livre",
+   "titulo": "Esteira Ergométrica Elétrica Dobrável Residencial Cardio Preto 127/220v",
+   "preco": 668.99,
+   "preco_antigo": null,
+   "desconto": 0,
+   "nota": null,
+   "vendas": null,
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_773728-MLB116246249633_082026-P.webp",
+   "link": "https://meli.la/1p2C7Q4",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "15/12/2026 08:08",
+ "atualizado": "15/12/2026 09:07",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
