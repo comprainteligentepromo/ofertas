@@ -1,5 +1,5 @@
 {
- "ultimo_numero": 170,
+ "ultimo_numero": 176,
  "ofertas": [
   {
    "numero": 1,
@@ -2891,9 +2891,99 @@
    "link": "https://s.shopee.com.br/1BOiIYxynp",
    "instagram": false,
    "natal": true
+  },
+  {
+   "numero": 171,
+   "data": "2026-12-15T19:08-03:00",
+   "loja": "Shopee",
+   "titulo": "Kit facas de cozinha/Churrasco Profissional Antiaderente 6 Peças Preto/colorido",
+   "preco": 19.49,
+   "preco_antigo": 81.21,
+   "desconto": 76,
+   "nota": 4.6,
+   "vendas": 1025,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd4r-lu5esjrs5ib9b0",
+   "link": "https://s.shopee.com.br/80F2VGDkJR",
+   "instagram": false,
+   "natal": true
+  },
+  {
+   "numero": 172,
+   "data": "2026-12-15T19:09-03:00",
+   "loja": "Shopee",
+   "titulo": "Kit 3 Anéis Femininos Reguláveis a Prata 925 Semijoia Delicados Elegantes Acessórios Antialérgico Presente",
+   "preco": 25.7,
+   "preco_antigo": 64.25,
+   "desconto": 60,
+   "nota": 4.8,
+   "vendas": 499,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mo93lc4g0jr6d4",
+   "link": "https://s.shopee.com.br/BWBAupZEe",
+   "instagram": false,
+   "natal": false
+  },
+  {
+   "numero": 173,
+   "data": "2026-12-15T19:09-03:00",
+   "loja": "Shopee",
+   "titulo": "Kit 10/20 Porta cartão feminino masculino Slim Presente revenda Casamento eventos",
+   "preco": 25.99,
+   "preco_antigo": 49.04,
+   "desconto": 47,
+   "nota": 4.8,
+   "vendas": 1150,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mv287lhws0746e",
+   "link": "https://s.shopee.com.br/9fNEu8taXC",
+   "instagram": false,
+   "natal": false
+  },
+  {
+   "numero": 174,
+   "data": "2026-12-15T19:09-03:00",
+   "loja": "Shopee",
+   "titulo": "Carrinho Controle Remoto 4x4 Off Road Recarregável Com Fumaça Luz LED Infantil",
+   "preco": 79.9,
+   "preco_antigo": 332.92,
+   "desconto": 76,
+   "nota": 4.8,
+   "vendas": 267,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mpatlpmauner0e",
+   "link": "https://s.shopee.com.br/W91ZWslZY",
+   "instagram": false,
+   "natal": false
+  },
+  {
+   "numero": 175,
+   "data": "2026-12-15T19:09-03:00",
+   "loja": "Shopee",
+   "titulo": "Flor de Blocos para Montar – Kit DIY para Casal, Presente Criativo para o Dia dos Namorados!",
+   "preco": 28.5,
+   "preco_antigo": 79.17,
+   "desconto": 64,
+   "nota": 4.9,
+   "vendas": 1053,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820li-mmzs2hgcgdfm01",
+   "link": "https://s.shopee.com.br/70MVJTTXYL",
+   "instagram": false,
+   "natal": false
+  },
+  {
+   "numero": 176,
+   "data": "2026-12-15T19:09-03:00",
+   "loja": "Shopee",
+   "titulo": "ROMANTIC CROWN Garrafa Térmica 800ml Aço Inox 304 Grande Capacidade com 2 Formas de Beber para Viagem e Esporte",
+   "preco": 44.99,
+   "preco_antigo": 99.98,
+   "desconto": 55,
+   "nota": 5.0,
+   "vendas": 5692,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-muvpgy6h648z59",
+   "link": "https://s.shopee.com.br/7AfvVmTJqB",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "15/12/2026 18:08",
+ "atualizado": "15/12/2026 19:09",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
