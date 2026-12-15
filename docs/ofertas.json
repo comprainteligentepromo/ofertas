@@ -2616,8 +2616,11 @@
    "vendas": null,
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_773728-MLB116246249633_082026-P.webp",
    "link": "https://meli.la/1p2C7Q4",
-   "instagram": false,
-   "natal": false
+   "instagram": true,
+   "natal": false,
+   "ig_em": "2026-12-15T11:08-03:00",
+   "ig_id": "18021918512974404",
+   "ig_tipo": "story"
   },
   {
    "numero": 155,
@@ -2787,7 +2790,7 @@
    "ig_id": "17924113632463017"
   }
  },
- "ultima_rodada": "2026-12-15T10:08-03:00",
+ "ultima_rodada": "2026-12-15T11:08-03:00",
  "resumos": {
   "2026-12-09": true,
   "2026-12-10": true,
