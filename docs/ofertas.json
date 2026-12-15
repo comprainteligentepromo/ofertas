@@ -1,5 +1,5 @@
 {
- "ultimo_numero": 176,
+ "ultimo_numero": 177,
  "ofertas": [
   {
    "numero": 1,
@@ -2996,9 +2996,24 @@
    "ig_em": "2026-12-15T19:11-03:00",
    "ig_id": "18007089270008019",
    "ig_tipo": "reel"
+  },
+  {
+   "numero": 177,
+   "data": "2026-12-15T20:08-03:00",
+   "loja": "Shopee",
+   "titulo": "Perfumes Árabes Secret’s Parfum 15ml - Essência importada Premium Marcante, de Bolsa, Longa Duração",
+   "preco": 25.98,
+   "preco_antigo": 66.62,
+   "desconto": 61,
+   "nota": 4.8,
+   "vendas": 615,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825bc-ms2t2tmypkw7df",
+   "link": "https://s.shopee.com.br/9KkMtzbn40",
+   "instagram": false,
+   "natal": true
   }
  ],
- "atualizado": "15/12/2026 19:11",
+ "atualizado": "15/12/2026 20:08",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
@@ -3154,7 +3169,7 @@
    "ig_id": "18007089270008019"
   }
  },
- "ultima_rodada": "2026-12-15T19:11-03:00",
+ "ultima_rodada": "2026-12-15T20:08-03:00",
  "resumos": {
   "2026-12-09": true,
   "2026-12-10": true,
