@@ -1,5 +1,5 @@
 {
- "ultimo_numero": 154,
+ "ultimo_numero": 155,
  "ofertas": [
   {
    "numero": 1,
@@ -2618,9 +2618,24 @@
    "link": "https://meli.la/1p2C7Q4",
    "instagram": false,
    "natal": false
+  },
+  {
+   "numero": 155,
+   "data": "2026-12-15T10:08-03:00",
+   "loja": "Shopee",
+   "titulo": "Kit 3 Luminaria de emergencia 30 leds 2W Branco Frio",
+   "preco": 41.9,
+   "preco_antigo": 130.94,
+   "desconto": 68,
+   "nota": 4.8,
+   "vendas": 3052,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mf-mu3sumfeuio007",
+   "link": "https://s.shopee.com.br/2BHExQ6i6v",
+   "instagram": false,
+   "natal": true
   }
  ],
- "atualizado": "15/12/2026 09:08",
+ "atualizado": "15/12/2026 10:08",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
