@@ -1,5 +1,5 @@
 {
- "ultimo_numero": 160,
+ "ultimo_numero": 166,
  "ofertas": [
   {
    "numero": 1,
@@ -2717,9 +2717,99 @@
    "link": "https://s.shopee.com.br/LpayRxQHI",
    "instagram": false,
    "natal": true
+  },
+  {
+   "numero": 161,
+   "data": "2026-12-15T14:26-03:00",
+   "loja": "Shopee",
+   "titulo": "3M Bivolt 110V–220V Cortina de Luz Natal Estrela 5 Pontas, Pisca-pisca LED, Quintal KL-511",
+   "preco": 32.99,
+   "preco_antigo": 99.97,
+   "desconto": 67,
+   "nota": 4.9,
+   "vendas": 6796,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-msnpda76ji100f",
+   "link": "https://s.shopee.com.br/A006ZXCr7E",
+   "instagram": false,
+   "natal": true
+  },
+  {
+   "numero": 162,
+   "data": "2026-12-15T14:26-03:00",
+   "loja": "Shopee",
+   "titulo": "Canetas 3D Puff Popcorn Kit com 6 Cores para Arte em Relevo Efeito 3D DIY Cartões Scrapbook e Artesanato",
+   "preco": 34.99,
+   "preco_antigo": 71.41,
+   "desconto": 51,
+   "nota": 4.6,
+   "vendas": 23,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a1-mrilmkddnithc7",
+   "link": "https://s.shopee.com.br/2gDVq6LxmU",
+   "instagram": false,
+   "natal": false
+  },
+  {
+   "numero": 163,
+   "data": "2026-12-15T14:26-03:00",
+   "loja": "Shopee",
+   "titulo": "Livro de Colorir Food Coloring Foods Snacks 50 Folhas Desenho Pintura Bobbie Goods Caderno Desenho",
+   "preco": 24.9,
+   "preco_antigo": 80.32,
+   "desconto": 69,
+   "nota": 4.9,
+   "vendas": 25,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lzpjpsafsc9x6d",
+   "link": "https://s.shopee.com.br/8AYSOD11d4",
+   "instagram": false,
+   "natal": false
+  },
+  {
+   "numero": 164,
+   "data": "2026-12-15T14:26-03:00",
+   "loja": "Shopee",
+   "titulo": "Porta Caneta Jaqueta Puff Miniatura | Decoração Geek e Presente Criativo",
+   "preco": 34.9,
+   "preco_antigo": null,
+   "desconto": 0,
+   "nota": 4.8,
+   "vendas": 29,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-mnpxl3czuqde66",
+   "link": "https://s.shopee.com.br/7fcBnI7KLk",
+   "instagram": false,
+   "natal": false
+  },
+  {
+   "numero": 165,
+   "data": "2026-12-15T14:26-03:00",
+   "loja": "Shopee",
+   "titulo": "Livro de Colorir Comfy Days Cute Shop 70 Folhas 120g Caderno Desenho Coloring Book Bobbie Goods",
+   "preco": 26.9,
+   "preco_antigo": 79.12,
+   "desconto": 66,
+   "nota": 4.9,
+   "vendas": 22,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m0uq5lwxbiwn1a",
+   "link": "https://s.shopee.com.br/115Hr2WMZl",
+   "instagram": false,
+   "natal": false
+  },
+  {
+   "numero": 166,
+   "data": "2026-12-15T14:26-03:00",
+   "loja": "Shopee",
+   "titulo": "Livro De Colorir Stitch Capa Dura Azul E Rosa 50 Páginas Bobbie Goods 50 Desenhos",
+   "preco": 9.99,
+   "preco_antigo": 30.27,
+   "desconto": 67,
+   "nota": 4.6,
+   "vendas": 74,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9zvgmczuu6130",
+   "link": "https://s.shopee.com.br/4fyaDmIP9s",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "15/12/2026 13:09",
+ "atualizado": "15/12/2026 14:26",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
