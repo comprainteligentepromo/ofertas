@@ -2745,8 +2745,11 @@
    "vendas": 23,
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a1-mrilmkddnithc7",
    "link": "https://s.shopee.com.br/2gDVq6LxmU",
-   "instagram": false,
-   "natal": false
+   "instagram": true,
+   "natal": false,
+   "ig_em": "2026-12-15T14:27-03:00",
+   "ig_id": "18136447888741343",
+   "ig_tipo": "carrossel"
   },
   {
    "numero": 163,
@@ -2760,8 +2763,11 @@
    "vendas": 25,
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lzpjpsafsc9x6d",
    "link": "https://s.shopee.com.br/8AYSOD11d4",
-   "instagram": false,
-   "natal": false
+   "instagram": true,
+   "natal": false,
+   "ig_em": "2026-12-15T14:27-03:00",
+   "ig_id": "18136447888741343",
+   "ig_tipo": "carrossel"
   },
   {
    "numero": 164,
@@ -2775,8 +2781,11 @@
    "vendas": 29,
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-mnpxl3czuqde66",
    "link": "https://s.shopee.com.br/7fcBnI7KLk",
-   "instagram": false,
-   "natal": false
+   "instagram": true,
+   "natal": false,
+   "ig_em": "2026-12-15T14:27-03:00",
+   "ig_id": "18136447888741343",
+   "ig_tipo": "carrossel"
   },
   {
    "numero": 165,
@@ -2790,8 +2799,11 @@
    "vendas": 22,
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m0uq5lwxbiwn1a",
    "link": "https://s.shopee.com.br/115Hr2WMZl",
-   "instagram": false,
-   "natal": false
+   "instagram": true,
+   "natal": false,
+   "ig_em": "2026-12-15T14:27-03:00",
+   "ig_id": "18136447888741343",
+   "ig_tipo": "carrossel"
   },
   {
    "numero": 166,
@@ -2805,11 +2817,14 @@
    "vendas": 74,
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9zvgmczuu6130",
    "link": "https://s.shopee.com.br/4fyaDmIP9s",
-   "instagram": false,
-   "natal": false
+   "instagram": true,
+   "natal": false,
+   "ig_em": "2026-12-15T14:27-03:00",
+   "ig_id": "18136447888741343",
+   "ig_tipo": "carrossel"
   }
  ],
- "atualizado": "15/12/2026 14:26",
+ "atualizado": "15/12/2026 14:27",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
@@ -2872,6 +2887,17 @@
     136
    ],
    "ig_id": "18138332404742872"
+  },
+  "2026-12-15": {
+   "tipo": "tendencias",
+   "ofertas": [
+    162,
+    163,
+    164,
+    165,
+    166
+   ],
+   "ig_id": "18136447888741343"
   }
  },
  "busca_post_id": "17994946530119136",
