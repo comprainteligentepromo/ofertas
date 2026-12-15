@@ -1,5 +1,5 @@
 {
- "ultimo_numero": 166,
+ "ultimo_numero": 167,
  "ofertas": [
   {
    "numero": 1,
@@ -2825,9 +2825,24 @@
    "ig_em": "2026-12-15T14:27-03:00",
    "ig_id": "18136447888741343",
    "ig_tipo": "carrossel"
+  },
+  {
+   "numero": 167,
+   "data": "2026-12-15T16:08-03:00",
+   "loja": "Shopee",
+   "titulo": "BUBA Luminária Led Luz Noturna com Sensor Automático Quarto Bebê 13144",
+   "preco": 17.99,
+   "preco_antigo": 59.97,
+   "desconto": 70,
+   "nota": 4.8,
+   "vendas": 2291,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdy6-m0ugo6pi0ertde",
+   "link": "https://s.shopee.com.br/60TxvCjxCI",
+   "instagram": false,
+   "natal": true
   }
  ],
- "atualizado": "15/12/2026 15:20",
+ "atualizado": "15/12/2026 16:08",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
