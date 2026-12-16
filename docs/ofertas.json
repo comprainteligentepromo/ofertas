@@ -1,5 +1,5 @@
 {
- "ultimo_numero": 178,
+ "ultimo_numero": 179,
  "ofertas": [
   {
    "numero": 1,
@@ -3029,9 +3029,24 @@
    "ig_em": "2026-12-16T08:09-03:00",
    "ig_id": "17928336885448699",
    "ig_tipo": "story"
+  },
+  {
+   "numero": 179,
+   "data": "2026-12-16T09:08-03:00",
+   "loja": "Shopee",
+   "titulo": "Fone De Ouvido Sem Fio M10 TWS Bluetooth 5.3 display Led Touch",
+   "preco": 19.99,
+   "preco_antigo": 68.93,
+   "desconto": 71,
+   "nota": 4.7,
+   "vendas": 11154,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258z-mr0fi8bhfthid6",
+   "link": "https://s.shopee.com.br/3qPUTHSCQr",
+   "instagram": false,
+   "natal": true
   }
  ],
- "atualizado": "16/12/2026 08:09",
+ "atualizado": "16/12/2026 09:08",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
