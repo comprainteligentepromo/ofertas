@@ -3126,8 +3126,11 @@
    "vendas": 1168,
    "imagem": "https://cf.shopee.com.br/file/3cd180176c379360f8b62b3f15f970eb",
    "link": "https://s.shopee.com.br/3g64VajycS",
-   "instagram": false,
-   "natal": false
+   "instagram": true,
+   "natal": false,
+   "ig_em": "2026-12-16T20:33-03:00",
+   "ig_id": "18123573545086980",
+   "ig_tipo": "story"
   },
   {
    "numero": 185,
@@ -3629,7 +3632,7 @@
    "ig_id": "18143856004642460"
   }
  },
- "ultima_rodada": "2026-12-16T19:38-03:00",
+ "ultima_rodada": "2026-12-16T20:33-03:00",
  "resumos": {
   "2026-12-09": true,
   "2026-12-10": true,
