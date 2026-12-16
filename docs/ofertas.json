@@ -3075,11 +3075,14 @@
    "vendas": 2495,
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820le-mvhupfpup7gg74",
    "link": "https://s.shopee.com.br/8poAXuLHB0",
-   "instagram": false,
-   "natal": false
+   "instagram": true,
+   "natal": false,
+   "ig_em": "2026-12-16T10:57-03:00",
+   "ig_id": "18055798463623664",
+   "ig_tipo": "story"
   }
  ],
- "atualizado": "16/12/2026 10:56",
+ "atualizado": "16/12/2026 10:57",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
@@ -3235,7 +3238,7 @@
    "ig_id": "18007089270008019"
   }
  },
- "ultima_rodada": "2026-12-16T09:53-03:00",
+ "ultima_rodada": "2026-12-16T10:57-03:00",
  "resumos": {
   "2026-12-09": true,
   "2026-12-10": true,
