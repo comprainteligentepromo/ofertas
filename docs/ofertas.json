@@ -1,5 +1,5 @@
 {
- "ultimo_numero": 193,
+ "ultimo_numero": 194,
  "ofertas": [
   {
    "numero": 1,
@@ -3281,9 +3281,24 @@
    "link": "https://s.shopee.com.br/8KruKaLQGb",
    "instagram": false,
    "natal": true
+  },
+  {
+   "numero": 194,
+   "data": "2026-12-16T17:41-03:00",
+   "loja": "Shopee",
+   "titulo": "ROMANTIC CROWN Garrafa Térmica 800ml Aço Inox 304 com 2 Formas de Beber para Viagem e Esporte",
+   "preco": 44.99,
+   "preco_antigo": 99.98,
+   "desconto": 55,
+   "nota": 5.0,
+   "vendas": 3673,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m3-msxvdbpqj9c4e4",
+   "link": "https://s.shopee.com.br/6L6q167wtk",
+   "instagram": false,
+   "natal": true
   }
  ],
- "atualizado": "16/12/2026 16:40",
+ "atualizado": "16/12/2026 17:41",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
