@@ -1,5 +1,5 @@
 {
- "ultimo_numero": 189,
+ "ultimo_numero": 190,
  "ofertas": [
   {
    "numero": 1,
@@ -3215,9 +3215,24 @@
    "ig_em": "2026-12-16T12:43-03:00",
    "ig_id": "18020487920988707",
    "ig_tipo": "carrossel"
+  },
+  {
+   "numero": 190,
+   "data": "2026-12-16T13:39-03:00",
+   "loja": "Shopee",
+   "titulo": "Attracione Men (Perfume Masculino com Feromônios Ativados)",
+   "preco": 57.13,
+   "preco_antigo": 285.65,
+   "desconto": 80,
+   "nota": 4.8,
+   "vendas": 3942,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7repr-m2v3wdwedwcb1f",
+   "link": "https://s.shopee.com.br/1qeQOEIVRw",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "16/12/2026 12:43",
+ "atualizado": "16/12/2026 13:39",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
