@@ -1,5 +1,5 @@
 {
- "ultimo_numero": 194,
+ "ultimo_numero": 196,
  "ofertas": [
   {
    "numero": 1,
@@ -3299,9 +3299,39 @@
    "link": "https://s.shopee.com.br/6L6q167wtk",
    "instagram": false,
    "natal": true
+  },
+  {
+   "numero": 195,
+   "data": "2026-12-16T18:39-03:00",
+   "loja": "Shopee",
+   "titulo": "Papel De Parede Premiun Ripado Adesivo Cabeceira Com Faixa Meia Parede Luxo Quarto Casa",
+   "preco": 13.91,
+   "preco_antigo": 38.64,
+   "desconto": 64,
+   "nota": 4.7,
+   "vendas": 5352,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgtijylwhn9gbb",
+   "link": "https://s.shopee.com.br/6fjgTgQAa9",
+   "instagram": false,
+   "natal": false
+  },
+  {
+   "numero": 196,
+   "data": "2026-12-16T18:39-03:00",
+   "loja": "Shopee",
+   "titulo": "Papel de Parede Autocolante Textura Madeira 5m x 45cm, Impermeável Removível, Ideal para Parede, Móveis, Sala e Quarto",
+   "preco": 18.99,
+   "preco_antigo": 51.32,
+   "desconto": 63,
+   "nota": 4.8,
+   "vendas": 4520,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lq-mndneuqbbbwh90",
+   "link": "https://s.shopee.com.br/AAJYe7HJWO",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "16/12/2026 17:41",
+ "atualizado": "16/12/2026 18:39",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
@@ -3468,7 +3498,7 @@
    "ig_id": "18007089270008019"
   }
  },
- "ultima_rodada": "2026-12-16T17:41-03:00",
+ "ultima_rodada": "2026-12-16T18:39-03:00",
  "resumos": {
   "2026-12-09": true,
   "2026-12-10": true,
