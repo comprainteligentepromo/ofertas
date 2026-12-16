@@ -1,5 +1,5 @@
 {
- "ultimo_numero": 180,
+ "ultimo_numero": 181,
  "ofertas": [
   {
    "numero": 1,
@@ -3062,9 +3062,24 @@
    "link": "https://s.shopee.com.br/6L6pUyC06z",
    "instagram": false,
    "natal": true
+  },
+  {
+   "numero": 181,
+   "data": "2026-12-16T10:56-03:00",
+   "loja": "Shopee",
+   "titulo": "Elásticos de Cabelo Pequenos para Penteados Infantil Feminino Preto e Colorido",
+   "preco": 4.99,
+   "preco_antigo": 19.96,
+   "desconto": 75,
+   "nota": 4.9,
+   "vendas": 2495,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820le-mvhupfpup7gg74",
+   "link": "https://s.shopee.com.br/8poAXuLHB0",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "16/12/2026 09:53",
+ "atualizado": "16/12/2026 10:56",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
