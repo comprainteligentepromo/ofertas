@@ -1,5 +1,5 @@
 {
- "ultimo_numero": 190,
+ "ultimo_numero": 191,
  "ofertas": [
   {
    "numero": 1,
@@ -3233,9 +3233,24 @@
    "ig_em": "2026-12-16T13:39-03:00",
    "ig_id": "17924838432544145",
    "ig_tipo": "story"
+  },
+  {
+   "numero": 191,
+   "data": "2026-12-16T15:44-03:00",
+   "loja": "Shopee",
+   "titulo": "Mini Decorações De Natal Papai Noel Bonecos De Neve Meias Sinos Paisagens Em Miniatura Resina Artesanato Casa Mesa",
+   "preco": 3.5,
+   "preco_antigo": 20.59,
+   "desconto": 83,
+   "nota": 4.9,
+   "vendas": 3964,
+   "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mt91o08rz0g45b",
+   "link": "https://s.shopee.com.br/1Li9vqzQLz",
+   "instagram": false,
+   "natal": true
   }
  ],
- "atualizado": "16/12/2026 14:34",
+ "atualizado": "16/12/2026 15:44",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
