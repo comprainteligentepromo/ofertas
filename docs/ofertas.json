@@ -1,5 +1,5 @@
 {
- "ultimo_numero": 196,
+ "ultimo_numero": 201,
  "ofertas": [
   {
    "numero": 1,
@@ -3329,9 +3329,84 @@
    "link": "https://s.shopee.com.br/AAJYe7HJWO",
    "instagram": false,
    "natal": false
+  },
+  {
+   "numero": 197,
+   "data": "2026-12-16T19:36-03:00",
+   "loja": "Shopee",
+   "titulo": "Kit Skincare Completo 8 Peças Presente Feminino Argila Dourada Rolo de Jade Gua Sha",
+   "preco": 59.99,
+   "preco_antigo": 74.99,
+   "desconto": 20,
+   "nota": 4.8,
+   "vendas": 109,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-mwa547pnml8j77",
+   "link": "https://s.shopee.com.br/6fjgXdoSn0",
+   "instagram": false,
+   "natal": false
+  },
+  {
+   "numero": 198,
+   "data": "2026-12-16T19:36-03:00",
+   "loja": "Shopee",
+   "titulo": "T900 Ultra Smartwatch Relógio Inteligente Prova Bluetooth Monitoramento De Saúde Exercício Contagem NFC",
+   "preco": 39.9,
+   "preco_antigo": 147.78,
+   "desconto": 73,
+   "nota": 4.7,
+   "vendas": 1227,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfffhm1n60p1be",
+   "link": "https://s.shopee.com.br/8VBKj0hU4T",
+   "instagram": false,
+   "natal": false
+  },
+  {
+   "numero": 199,
+   "data": "2026-12-16T19:36-03:00",
+   "loja": "Shopee",
+   "titulo": "Garrafa Térmica Aço Inoxidável 600ml/800ml/1000ml Quente & Frio Café Água Suco Corrida",
+   "preco": 28.88,
+   "preco_antigo": 60.17,
+   "desconto": 52,
+   "nota": 4.7,
+   "vendas": 2902,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjy6ezcpw6wy40",
+   "link": "https://s.shopee.com.br/W93CJBs3s",
+   "instagram": false,
+   "natal": false
+  },
+  {
+   "numero": 200,
+   "data": "2026-12-16T19:36-03:00",
+   "loja": "Shopee",
+   "titulo": "Kit 4 Body Splash Árabe Importado Luxury Attaff Rose Royal Blanc Allibah Rouge Perfumes",
+   "preco": 49.99,
+   "preco_antigo": 98.02,
+   "desconto": 49,
+   "nota": 4.7,
+   "vendas": 2777,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mlnjovwekr2dd2",
+   "link": "https://s.shopee.com.br/AKcyuNaMqH",
+   "instagram": false,
+   "natal": false
+  },
+  {
+   "numero": 201,
+   "data": "2026-12-16T19:36-03:00",
+   "loja": "Shopee",
+   "titulo": "Kit 8 Enfeites Árvore Natal em Acrílico Espelhado Estrelas Natalinas Gravadas e Cordão Decorativo",
+   "preco": 19.9,
+   "preco_antigo": 71.07,
+   "desconto": 72,
+   "nota": 4.9,
+   "vendas": 5246,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820md-mtzv9qtncr9f7d",
+   "link": "https://s.shopee.com.br/7Afx8YqxYX",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "16/12/2026 18:39",
+ "atualizado": "16/12/2026 19:36",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
