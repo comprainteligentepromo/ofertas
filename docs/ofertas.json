@@ -1,5 +1,5 @@
 {
- "ultimo_numero": 227,
+ "ultimo_numero": 228,
  "ofertas": [
   {
    "numero": 1,
@@ -3809,9 +3809,24 @@
    "ig_em": "2026-12-17T19:39-03:00",
    "ig_id": "17923533729464434",
    "ig_tipo": "reel"
+  },
+  {
+   "numero": 228,
+   "data": "2026-12-17T20:33-03:00",
+   "loja": "Shopee",
+   "titulo": "Kit Família Natal Pijama Feminino Masculino Infantil Estampa Natalina Sweet Christmas Cookies",
+   "preco": 49.5,
+   "preco_antigo": 99.0,
+   "desconto": 50,
+   "nota": 4.6,
+   "vendas": 247,
+   "imagem": "https://cf.shopee.com.br/file/br-11134201-820mb-mssesnhnbjt18d",
+   "link": "https://s.shopee.com.br/5qAbCrj3Ly",
+   "instagram": false,
+   "natal": true
   }
  ],
- "atualizado": "17/12/2026 19:39",
+ "atualizado": "17/12/2026 20:33",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
