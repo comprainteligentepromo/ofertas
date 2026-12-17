@@ -1,5 +1,5 @@
 {
- "ultimo_numero": 209,
+ "ultimo_numero": 214,
  "ofertas": [
   {
    "numero": 1,
@@ -3503,9 +3503,84 @@
    "link": "https://s.shopee.com.br/9pgjODGILS",
    "instagram": false,
    "natal": true
+  },
+  {
+   "numero": 210,
+   "data": "2026-12-17T12:40-03:00",
+   "loja": "Shopee",
+   "titulo": "Espremedor Elétrico de Frutas Automático | Laranja, Limão e Outras Frutas | Suco Natural Rápido | Design Premium",
+   "preco": 48.99,
+   "preco_antigo": 306.19,
+   "desconto": 84,
+   "nota": 4.7,
+   "vendas": 5223,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8260c-mlw5gdmlji8493",
+   "link": "https://s.shopee.com.br/AUwQEzQ5BF",
+   "instagram": false,
+   "natal": false
+  },
+  {
+   "numero": 211,
+   "data": "2026-12-17T12:40-03:00",
+   "loja": "Shopee",
+   "titulo": "Dias quentes | Bobbie Goods | Livro De colorir Oficial",
+   "preco": 19.99,
+   "preco_antigo": 24.99,
+   "desconto": 20,
+   "nota": 4.9,
+   "vendas": 80,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rfi5-m964xvz1hzmqb0",
+   "link": "https://s.shopee.com.br/9KkSqsC7K2",
+   "instagram": false,
+   "natal": false
+  },
+  {
+   "numero": 212,
+   "data": "2026-12-17T12:40-03:00",
+   "loja": "Shopee",
+   "titulo": "Dias frios Fall-Winter | Bobbie Goods | Livro De colorir Oficial",
+   "preco": 19.99,
+   "preco_antigo": 24.99,
+   "desconto": 20,
+   "nota": 4.9,
+   "vendas": 32,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7raut-mau56p0f7qzmcd",
+   "link": "https://s.shopee.com.br/3qPWIlWzFH",
+   "instagram": false,
+   "natal": false
+  },
+  {
+   "numero": 213,
+   "data": "2026-12-17T12:40-03:00",
+   "loja": "Shopee",
+   "titulo": "Isso e aquilo | Bobbie Goods | Livro De colorir Oficial",
+   "preco": 19.99,
+   "preco_antigo": 24.99,
+   "desconto": 20,
+   "nota": 4.9,
+   "vendas": 23,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rfia-m9663qzo76jr40",
+   "link": "https://s.shopee.com.br/1qeRv5ejp5",
+   "instagram": false,
+   "natal": false
+  },
+  {
+   "numero": 214,
+   "data": "2026-12-17T12:40-03:00",
+   "loja": "Shopee",
+   "titulo": "Um dia no trabalho | Livro de colorir oficial Bobbie Goods",
+   "preco": 29.56,
+   "preco_antigo": null,
+   "desconto": 0,
+   "nota": 5.0,
+   "vendas": 43,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zv6-mmxg4uqf49hh7a",
+   "link": "https://s.shopee.com.br/7fcEroMvj7",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "17/12/2026 11:48",
+ "atualizado": "17/12/2026 12:40",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
