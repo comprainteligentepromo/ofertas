@@ -1,5 +1,5 @@
 {
- "ultimo_numero": 219,
+ "ultimo_numero": 221,
  "ofertas": [
   {
    "numero": 1,
@@ -3674,9 +3674,39 @@
    "link": "https://s.shopee.com.br/LpeSnZPHi",
    "instagram": false,
    "natal": false
+  },
+  {
+   "numero": 220,
+   "data": "2026-12-17T18:39-03:00",
+   "loja": "Shopee",
+   "titulo": "Jogo De Lençol Todos os Tamanhos Berço Solteiro Casal Queen King 02 e 03 Peças",
+   "preco": 12.79,
+   "preco_antigo": 49.19,
+   "desconto": 74,
+   "nota": 4.9,
+   "vendas": 5845,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6mjvwhbrckn7c",
+   "link": "https://s.shopee.com.br/8poCeZhwUT",
+   "instagram": false,
+   "natal": false
+  },
+  {
+   "numero": 221,
+   "data": "2026-12-17T18:39-03:00",
+   "loja": "Shopee",
+   "titulo": "Kit C/2 e KitC/4 Travesseiro Pluma de Ganso Confortavel e Macio Antiacaro 50x70cm",
+   "preco": 30.99,
+   "preco_antigo": 91.15,
+   "desconto": 66,
+   "nota": 4.6,
+   "vendas": 27762,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgjve1j1ueww5a",
+   "link": "https://s.shopee.com.br/50bU5X0w5d",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "17/12/2026 17:39",
+ "atualizado": "17/12/2026 18:39",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
@@ -3864,7 +3894,7 @@
    "ig_id": "18143856004642460"
   }
  },
- "ultima_rodada": "2026-12-17T17:39-03:00",
+ "ultima_rodada": "2026-12-17T18:39-03:00",
  "resumos": {
   "2026-12-09": true,
   "2026-12-10": true,
