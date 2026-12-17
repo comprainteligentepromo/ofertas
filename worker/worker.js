@@ -15,6 +15,7 @@
  */
 
 import * as ml from "./ml.js";
+import { bloqueado } from "./filtro.js";
 
 const GRAPH = "https://graph.facebook.com/v22.0";
 const SHOPEE = "https://open-api.affiliate.shopee.com.br/graphql";
@@ -345,6 +346,7 @@ function agoraBR() {
 }
 
 function textoQuero(ofertas) {
+  ofertas = ofertas.filter(o => !bloqueado(o.titulo));
   if (!ofertas.length) {
     return `Oi! 😊 Todas as nossas ofertas estão aqui, numeradas: ${VITRINE}\nLinks de afiliado. Preço e estoque podem mudar.`;
   }
@@ -486,7 +488,7 @@ export function escolherMelhores(termo, nodes) {
     const score = rel * 10 + bonusNum * 2 + desconto / 15 + Math.log10(vendas + 1) + (nota >= 4.7 ? 1 : 0);
     return { titulo: n.productName, preco: Number(n.priceMin), desconto, nota, vendas, link: n.offerLink,
              linkProduto: n.productLink, rel, score };
-  }).filter(o => o.link && o.preco > 0);
+  }).filter(o => o.link && o.preco > 0 && !bloqueado(o.titulo));
   const ordenar = l => l.sort((a, b) => b.score - a.score).slice(0, 3);
   // do mais exigente ao mais flexível
   const niveis = [

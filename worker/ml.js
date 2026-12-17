@@ -1,3 +1,4 @@
+import { bloqueado } from "./filtro.js";
 /**
  * Mercado Livre (semiautomático):
  *  - conexão com a API oficial (OAuth) — o André autoriza uma vez;
@@ -159,7 +160,7 @@ export async function sugestoesDoDia(env, quantidade = 10) {
     let lista = [];
     try { lista = await buscar(env, t, 30); } catch (e) { console.log("ml busca", t, e.message); continue; }
     const melhor = lista
-      .filter(o => o.novo && o.desconto >= 20 && o.preco >= 15 && !vistos.has(o.id))
+      .filter(o => !bloqueado(o.titulo) && o.novo && o.desconto >= 20 && o.preco >= 15 && !vistos.has(o.id))
       .sort((a, b) => (b.desconto + (b.frete_gratis ? 5 : 0)) - (a.desconto + (a.frete_gratis ? 5 : 0)))[0];
     if (melhor) { vistos.add(melhor.id); escolhidos.push(melhor); }
     if (escolhidos.length >= quantidade) break;
@@ -203,7 +204,7 @@ export async function removerDaFila(env, ids) {
 export async function receberLinks(env, texto) {
   const links = [...new Set(texto.match(/(https?:\/\/)?(meli\.la\/\S+|(www\.)?mercadoli(vre|bre)\.com(\.br)?\/\S+|produto\.mercadolivre\.com\.br\/\S+)/gi) || [])];
   if (!links.length) return null;
-  const ok = [], falhas = [], repetidos = [];
+  const ok = [], falhas = [], repetidos = [], bloqueados = [];
   let tamanho = 0;
   for (const bruto of links.slice(0, 15)) {
     const link = bruto.startsWith("http") ? bruto : `https://${bruto}`;
@@ -218,6 +219,7 @@ export async function receberLinks(env, texto) {
         if (pg.titulo && pg.preco) p = { ...pg, id: pg.id || ("link-" + link.slice(-12)) };
       }
       if (!p) { falhas.push(link); continue; }
+      if (bloqueado(p.titulo)) { bloqueados.push(p.titulo.slice(0, 55)); continue; }
       const r = await adicionarNaFila(env, { ...p, link, loja: "Mercado Livre", adicionado: new Date().toISOString() });
       tamanho = r.tamanho;
       if (!r.novo) { repetidos.push(p.titulo.slice(0, 55)); continue; }
@@ -231,6 +233,7 @@ export async function receberLinks(env, texto) {
   if (ok.length) l.push(`Coloquei ${ok.length} na fila de publicação:`, ...ok);
   if (repetidos.length) l.push("", `ℹ️ Já estava(m) na fila: ${repetidos.join("; ")}`);
   if (ok.length || repetidos.length) l.push("", `📦 Fila do Mercado Livre: ${tamanho} produto(s). Vou publicando ao longo do dia.`);
+  if (bloqueados.length) l.push("", `🚫 Não posso divulgar (produto adulto): ${bloqueados.join("; ")}`);
   if (falhas.length) l.push("", `⚠️ Não consegui ler ${falhas.length} link(s):`, ...falhas,
     "Se for link de afiliado, confira se abre o produto certo e me mande de novo.");
   return l.join("\n");

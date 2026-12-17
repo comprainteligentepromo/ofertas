@@ -6,6 +6,7 @@ Colunas: link,titulo,preco,preco_antigo,imagem
 - imagem: opcional (endereço da foto do produto)
 """
 import csv
+import filtro
 import hashlib
 import os
 from pathlib import Path
@@ -62,7 +63,7 @@ def _num(txt: str):
 
 
 def ler_fila() -> list[dict]:
-    return fila_do_robo() + ler_fila_csv()
+    return filtro.limpar(fila_do_robo() + ler_fila_csv(), "mercado livre")
 
 
 def ler_fila_csv() -> list[dict]:

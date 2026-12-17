@@ -1,5 +1,6 @@
 """Busca ofertas na API oficial de afiliados da Shopee Brasil."""
 import hashlib
+import filtro
 import json
 import os
 import time
@@ -115,7 +116,7 @@ def buscar(palavra: str, limite: int = 30) -> list[dict]:
             "link": n["offerLink"],  # já é o seu link de afiliado
             "link_produto": n.get("productLink"),
         })
-    return ofertas
+    return filtro.limpar(ofertas, "shopee")
 
 
 def filtrar(ofertas: list[dict], cfg: dict) -> list[dict]:

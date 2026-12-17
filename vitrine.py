@@ -5,6 +5,7 @@ Tudo fica em docs/ (publicado pelo GitHub Pages):
   docs/img/          -> artes geradas para o Instagram
 """
 import json
+import filtro
 import os
 import subprocess
 from datetime import datetime, timedelta
@@ -82,7 +83,8 @@ def escolher_para_instagram(cfg_ig: dict, manual: bool = False):
             intervalo = min(intervalo, 40)
         if agora() - ultima < timedelta(minutes=intervalo):
             return None
-    candidatas = [o for o in do_dia if not o.get("instagram") and o.get("imagem")]
+    candidatas = [o for o in do_dia if not o.get("instagram") and o.get("imagem")
+                  and not filtro.bloqueado(o.get("titulo", ""))]
     if not candidatas:
         print("[instagram] nenhuma oferta de hoje com foto disponível")
         return None
