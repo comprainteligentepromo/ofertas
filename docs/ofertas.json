@@ -1,5 +1,5 @@
 {
- "ultimo_numero": 208,
+ "ultimo_numero": 209,
  "ofertas": [
   {
    "numero": 1,
@@ -3488,9 +3488,24 @@
    "link": "https://s.shopee.com.br/1BOl0jx1yi",
    "instagram": false,
    "natal": true
+  },
+  {
+   "numero": 209,
+   "data": "2026-12-17T11:48-03:00",
+   "loja": "Shopee",
+   "titulo": "Kit  10 Petisqueira saladeira plastico canoa barca petisco churrasco festa barquinha frios",
+   "preco": 20.48,
+   "preco_antigo": 75.85,
+   "desconto": 73,
+   "nota": 4.8,
+   "vendas": 3584,
+   "imagem": "https://cf.shopee.com.br/file/br-11134201-820lv-msn0j5ezp8ucdd",
+   "link": "https://s.shopee.com.br/9pgjODGILS",
+   "instagram": false,
+   "natal": true
   }
  ],
- "atualizado": "17/12/2026 10:57",
+ "atualizado": "17/12/2026 11:48",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
@@ -3668,7 +3683,7 @@
    "ig_id": "18143856004642460"
   }
  },
- "ultima_rodada": "2026-12-17T10:57-03:00",
+ "ultima_rodada": "2026-12-17T11:48-03:00",
  "resumos": {
   "2026-12-09": true,
   "2026-12-10": true,
