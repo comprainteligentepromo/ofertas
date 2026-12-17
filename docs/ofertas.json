@@ -1,5 +1,5 @@
 {
- "ultimo_numero": 203,
+ "ultimo_numero": 204,
  "ofertas": [
   {
    "numero": 1,
@@ -3455,9 +3455,24 @@
    "link": "https://s.shopee.com.br/6L6qCuftUj",
    "instagram": false,
    "natal": true
+  },
+  {
+   "numero": 204,
+   "data": "2026-12-17T08:08-03:00",
+   "loja": "Shopee",
+   "titulo": "Kit  Quebra Cabeças Educativos Infantil 3d Diy Feito À Mão Presente",
+   "preco": 12.5,
+   "preco_antigo": 54.35,
+   "desconto": 77,
+   "nota": 4.9,
+   "vendas": 2807,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9g2lajue7g963",
+   "link": "https://s.shopee.com.br/1qeRcMyT8s",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "16/12/2026 22:50",
+ "atualizado": "17/12/2026 08:08",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
