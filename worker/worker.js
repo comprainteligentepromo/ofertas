@@ -220,8 +220,8 @@ async function enviarSugestoesML(env, forcar = false) {
   if (!forcar && (await env.RESP.get("ml_sug_" + hoje))) return;
   let texto;
   try {
-    const lista = await ml.sugestoesDoDia(env);
-    texto = lista.length ? ml.textoSugestoes(lista) : "Hoje não achei promoções fortes no Mercado Livre 😕 Se quiser, me mande links que você encontrar.";
+    const r = await ml.sugestoesDoDia(env);
+    texto = (r.promo.length || r.alta.length) ? ml.textoSugestoes(r) : "Hoje não achei nada bom no Mercado Livre 😕 Se quiser, me mande links que você encontrar.";
   } catch (e) {
     texto = /não conectado/.test(e.message)
       ? `Pra eu buscar no Mercado Livre, conecte a conta uma vez: https://comprainteligente-robo.andrecaetanodeandrade.workers.dev/ml/conectar`
