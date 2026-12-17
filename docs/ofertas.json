@@ -1,5 +1,5 @@
 {
- "ultimo_numero": 214,
+ "ultimo_numero": 216,
  "ofertas": [
   {
    "numero": 1,
@@ -3593,9 +3593,39 @@
    "ig_em": "2026-12-17T12:41-03:00",
    "ig_id": "18114490664577658",
    "ig_tipo": "carrossel"
+  },
+  {
+   "numero": 215,
+   "data": "2026-12-17T14:35-03:00",
+   "loja": "Shopee",
+   "titulo": "Kit Linha Coreana Hidrabene K-Sérum Harmonizador Facial + Sérum GHK-Cu + Sérum PDRN Skincare",
+   "preco": 199.9,
+   "preco_antigo": 605.76,
+   "desconto": 67,
+   "nota": 4.9,
+   "vendas": 1538,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mtza8ww705q921",
+   "link": "https://s.shopee.com.br/1BOlFhIPON",
+   "instagram": false,
+   "natal": false
+  },
+  {
+   "numero": 216,
+   "data": "2026-12-17T14:35-03:00",
+   "loja": "Shopee",
+   "titulo": "Borrifador Spray de Azeite 220ml em Vidro Óleo Vinagre Shoyu Pulverizador Air Fryer Cozinha Moderna",
+   "preco": 13.99,
+   "preco_antigo": 42.39,
+   "desconto": 67,
+   "nota": 4.9,
+   "vendas": 2346,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-muf11hlp6c5eb6",
+   "link": "https://s.shopee.com.br/9AR2mOsQCA",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "17/12/2026 13:41",
+ "atualizado": "17/12/2026 14:35",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
@@ -3783,7 +3813,7 @@
    "ig_id": "18143856004642460"
   }
  },
- "ultima_rodada": "2026-12-17T13:41-03:00",
+ "ultima_rodada": "2026-12-17T14:35-03:00",
  "resumos": {
   "2026-12-09": true,
   "2026-12-10": true,
