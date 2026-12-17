@@ -1,5 +1,5 @@
 {
- "ultimo_numero": 204,
+ "ultimo_numero": 206,
  "ofertas": [
   {
    "numero": 1,
@@ -3473,9 +3473,39 @@
    "ig_em": "2026-12-17T08:08-03:00",
    "ig_id": "18173843980444941",
    "ig_tipo": "story"
+  },
+  {
+   "numero": 205,
+   "data": "2026-12-17T09:08-03:00",
+   "loja": "Shopee",
+   "titulo": "Caixa Surpresa Pegadinha Brinquedo de Brincadeira Presente Engraçado para Amigos Festa e Amigo Secreto",
+   "preco": 29.72,
+   "preco_antigo": 49.53,
+   "desconto": 40,
+   "nota": 4.8,
+   "vendas": 492,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820md-mtmvfisg07417e",
+   "link": "https://s.shopee.com.br/1LiB5Zc9kG",
+   "instagram": false,
+   "natal": true
+  },
+  {
+   "numero": 206,
+   "data": "2026-12-17T09:08-03:00",
+   "loja": "Shopee",
+   "titulo": "Caneca Personalizada Flork  Meme Café Presente- Amigo secreto- Vários modelos",
+   "preco": 25.94,
+   "preco_antigo": 39.91,
+   "desconto": 35,
+   "nota": 5.0,
+   "vendas": 248,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lzoouli596pt09",
+   "link": "https://s.shopee.com.br/40iwGTWkQ4",
+   "instagram": false,
+   "natal": true
   }
  ],
- "atualizado": "17/12/2026 08:08",
+ "atualizado": "17/12/2026 09:08",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
