@@ -72,14 +72,36 @@ function desconto(preco, antigo) {
   return antigo && antigo > preco ? Math.round((1 - preco / antigo) * 100) : 0;
 }
 
-export async function buscar(env, termo, limite = 30) {
-  const j = await mlGet(env, `/sites/MLB/search?q=${encodeURIComponent(termo)}&limit=${limite}`);
-  return (j.results || []).map(r => ({
+export async function buscar(env, termo, limite = 30, info = null) {
+  let j;
+  try { j = await mlGet(env, `/sites/MLB/search?q=${encodeURIComponent(termo)}&limit=${limite}`); }
+  catch (e) { if (info) info.erros.push(e.message.slice(0, 120)); throw e; }
+  const lista = (j.results || []).map(r => ({
     id: r.id, titulo: r.title, preco: Number(r.price), preco_antigo: r.original_price ? Number(r.original_price) : null,
     desconto: desconto(Number(r.price), r.original_price), link: r.permalink,
     imagem: (r.thumbnail || "").replace(/-I\.(jpg|webp)$/, "-O.$1").replace("http://", "https://"),
     frete_gratis: !!(r.shipping && r.shipping.free_shipping), novo: r.condition === "new",
   }));
+  // a busca às vezes não traz o preço "De": completa consultando os anúncios (até 20 por vez)
+  const sem = lista.filter(o => !o.preco_antigo).slice(0, 20);
+  if (sem.length) {
+    try {
+      const det = await mlGet(env, `/items?ids=${sem.map(o => o.id).join(",")}&attributes=id,price,original_price`);
+      for (const d of det || []) {
+        const b = d.body || {}, o = lista.find(x => x.id === b.id);
+        if (o && b.original_price && b.original_price > (b.price || o.preco)) {
+          o.preco = Number(b.price || o.preco); o.preco_antigo = Number(b.original_price);
+          o.desconto = desconto(o.preco, o.preco_antigo);
+        }
+      }
+    } catch (e) { if (info) info.erros.push("detalhes: " + e.message.slice(0, 100)); }
+  }
+  if (info) {
+    info.buscas++; info.resultados += lista.length;
+    info.comDesconto += lista.filter(o => o.desconto > 0).length;
+    info.maior = Math.max(info.maior, ...lista.map(o => o.desconto), 0);
+  }
+  return lista;
 }
 
 export async function item(env, id) {
@@ -157,10 +179,11 @@ export async function sugestoesDoDia(env, quantidade = 10) {
   const termos = [...BUSCAS].sort(() => Math.random() - 0.5).slice(0, 14);
   const promo = [];
   const vistos = new Set();
+  const info = { buscas: 0, resultados: 0, comDesconto: 0, maior: 0, erros: [] };
   const pontos = o => o.desconto + (o.desconto >= 30 ? 20 : 0) + (o.frete_gratis ? 5 : 0);
   for (const t of termos) {
     let lista = [];
-    try { lista = await buscar(env, t, 30); } catch (e) { console.log("ml busca", t, e.message); continue; }
+    try { lista = await buscar(env, t, 30, info); } catch (e) { console.log("ml busca", t, e.message); continue; }
     const melhor = lista
       .filter(o => !bloqueado(o.titulo) && o.novo && o.desconto >= 20 && o.preco >= 15 && !vistos.has(o.id))
       .sort((a, b) => pontos(b) - pontos(a))[0];
@@ -170,9 +193,9 @@ export async function sugestoesDoDia(env, quantidade = 10) {
   promo.sort((a, b) => pontos(b) - pontos(a));
   // 2) poucas promoções? completa com os produtos mais buscados da semana
   const alta = [];
+  let tendencias = [];
   if (promo.length < 5) {
-    let tendencias = [];
-    try { tendencias = await mlGet(env, "/trends/MLB"); } catch (e) { console.log("ml trends", e.message); }
+    try { tendencias = await mlGet(env, "/trends/MLB"); } catch (e) { info.erros.push("tendências: " + e.message.slice(0, 100)); }
     for (const tr of (tendencias || []).slice(0, 20)) {
       const termo = tr.keyword || "";
       if (!termo || bloqueado(termo)) continue;
@@ -183,12 +206,21 @@ export async function sugestoesDoDia(env, quantidade = 10) {
       if (promo.length + alta.length >= quantidade) break;
     }
   }
-  return { promo, alta };
+  info.tendencias = (tendencias || []).length;
+  return { promo, alta, info };
 }
 
 function linhaPreco(o) {
   const desc = o.desconto ? ` (-${o.desconto}%)${o.desconto >= 30 ? " 🔥" : ""}` : "";
   return `R$ ${o.preco.toFixed(2).replace(".", ",")}${desc}${o.frete_gratis ? " · frete grátis" : ""}`;
+}
+
+export function textoDiagnostico(info) {
+  if (!info) return "";
+  const e = [...new Set(info.erros)].slice(0, 3);
+  return `\n🔧 Diagnóstico: ${info.buscas} buscas ok, ${info.resultados} produtos vistos, ${info.comDesconto} com desconto (maior: ${info.maior}%)` +
+    (info.tendencias !== undefined ? `, ${info.tendencias} termos em alta` : "") +
+    (e.length ? `\nErros: ${e.join(" | ")}` : "");
 }
 
 export function textoSugestoes({ promo, alta }) {
