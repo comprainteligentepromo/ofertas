@@ -4161,8 +4161,11 @@
    "vendas": 4496,
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258v-mukcpdcmn20z04",
    "link": "https://s.shopee.com.br/2LakVKTuu2",
-   "instagram": false,
-   "natal": false
+   "instagram": true,
+   "natal": false,
+   "ig_em": "2026-12-18T20:29-03:00",
+   "ig_id": "18083646374408985",
+   "ig_tipo": "story"
   },
   {
    "numero": 249,
@@ -4270,7 +4273,7 @@
    "ig_tipo": "reel"
   }
  ],
- "atualizado": "18/12/2026 19:37",
+ "atualizado": "18/12/2026 20:29",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
@@ -4491,7 +4494,7 @@
    "ig_id": "18115281533190033"
   }
  },
- "ultima_rodada": "2026-12-18T19:37-03:00",
+ "ultima_rodada": "2026-12-18T20:29-03:00",
  "resumos": {
   "2026-12-09": true,
   "2026-12-10": true,
