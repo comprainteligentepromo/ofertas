@@ -4128,8 +4128,11 @@
    "vendas": 4003,
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rbmw-lpgwaykgq07ub3",
    "link": "https://s.shopee.com.br/9AR4WA7rV6",
-   "instagram": false,
-   "natal": false
+   "instagram": true,
+   "natal": false,
+   "ig_em": "2026-12-18T17:36-03:00",
+   "ig_id": "18141006538648234",
+   "ig_tipo": "story"
   },
   {
    "numero": 247,
@@ -4147,7 +4150,7 @@
    "natal": false
   }
  ],
- "atualizado": "18/12/2026 16:44",
+ "atualizado": "18/12/2026 17:36",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
@@ -4357,7 +4360,7 @@
    "ig_id": "17923533729464434"
   }
  },
- "ultima_rodada": "2026-12-18T16:44-03:00",
+ "ultima_rodada": "2026-12-18T17:36-03:00",
  "resumos": {
   "2026-12-09": true,
   "2026-12-10": true,
