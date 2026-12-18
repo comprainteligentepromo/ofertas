@@ -40,6 +40,7 @@ jobs:
             if [ -n "$VALOR" ]; then printf "%s" "$VALOR" | npx -y wrangler@4 secret put "$NOME" >/dev/null && echo "$NOME enviado"; else echo "$NOME ainda não cadastrado"; fi
           done
       - name: Ligar o webhook do Telegram (grupo de pedidos)
+        continue-on-error: true
         if: ${{ env.CF_TOKEN != '' }}
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
