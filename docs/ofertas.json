@@ -1,5 +1,5 @@
 {
- "ultimo_numero": 230,
+ "ultimo_numero": 232,
  "ofertas": [
   {
    "numero": 1,
@@ -3866,9 +3866,39 @@
    "ig_em": "2026-12-18T09:08-03:00",
    "ig_id": "18119743079034395",
    "ig_tipo": "story"
+  },
+  {
+   "numero": 231,
+   "data": "2026-12-18T09:50-03:00",
+   "loja": "Shopee",
+   "titulo": "Batedor Misturador Mixer Elétrico para Bebidas Leite Café Clara de Ovo 2 em 1 taobiju",
+   "preco": 16.95,
+   "preco_antigo": 67.8,
+   "desconto": 75,
+   "nota": 4.8,
+   "vendas": 10571,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-me30svo6rzsz62",
+   "link": "https://s.shopee.com.br/W95jqqaji",
+   "instagram": false,
+   "natal": false
+  },
+  {
+   "numero": 232,
+   "data": "2026-12-18T09:50-03:00",
+   "loja": "Shopee",
+   "titulo": "Tênis Meia Adulto Unissex – Ideal para Caminhada e Dia a Dia – 34 ao 43",
+   "preco": 19.8,
+   "preco_antigo": 70.71,
+   "desconto": 72,
+   "nota": 4.8,
+   "vendas": 2039,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mddthnih4dmpa3",
+   "link": "https://s.shopee.com.br/qlw8Stn5h",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "18/12/2026 09:08",
+ "atualizado": "18/12/2026 09:50",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
@@ -4067,7 +4097,7 @@
    "ig_id": "17923533729464434"
   }
  },
- "ultima_rodada": "2026-12-18T09:08-03:00",
+ "ultima_rodada": "2026-12-18T09:50-03:00",
  "resumos": {
   "2026-12-09": true,
   "2026-12-10": true,
