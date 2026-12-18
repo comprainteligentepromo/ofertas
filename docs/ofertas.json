@@ -1,5 +1,5 @@
 {
- "ultimo_numero": 241,
+ "ultimo_numero": 243,
  "ofertas": [
   {
    "numero": 1,
@@ -4052,9 +4052,39 @@
    "link": "https://s.shopee.com.br/7AfzviRQEe",
    "instagram": false,
    "natal": true
+  },
+  {
+   "numero": 242,
+   "data": "2026-12-18T14:37-03:00",
+   "loja": "Shopee",
+   "titulo": "10M/20M LEDs Solar Luzes Corda Lâmpada Ao Ar Livre De Fadas À Prova D'água árvore de natal （luzes de Natal） disponíveis",
+   "preco": 25.99,
+   "preco_antigo": 66.64,
+   "desconto": 61,
+   "nota": 4.8,
+   "vendas": 1647,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mg3ww607ilfk2d",
+   "link": "https://s.shopee.com.br/5frCD35fUn",
+   "instagram": false,
+   "natal": true
+  },
+  {
+   "numero": 243,
+   "data": "2026-12-18T14:37-03:00",
+   "loja": "Shopee",
+   "titulo": "Fita De Natal Decoração De Árvore Malha Tule Rolo Tecido Pingente Feliz Para Casa",
+   "preco": 12.29,
+   "preco_antigo": 30.72,
+   "desconto": 60,
+   "nota": 4.7,
+   "vendas": 3203,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdw0-m1clvkpoqjo881",
+   "link": "https://s.shopee.com.br/115MeTVtDl",
+   "instagram": false,
+   "natal": true
   }
  ],
- "atualizado": "18/12/2026 13:38",
+ "atualizado": "18/12/2026 14:37",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
@@ -4264,7 +4294,7 @@
    "ig_id": "17923533729464434"
   }
  },
- "ultima_rodada": "2026-12-18T13:38-03:00",
+ "ultima_rodada": "2026-12-18T14:37-03:00",
  "resumos": {
   "2026-12-09": true,
   "2026-12-10": true,
