@@ -1,5 +1,5 @@
 {
- "ultimo_numero": 232,
+ "ultimo_numero": 233,
  "ofertas": [
   {
    "numero": 1,
@@ -3896,9 +3896,24 @@
    "link": "https://s.shopee.com.br/qlw8Stn5h",
    "instagram": false,
    "natal": false
+  },
+  {
+   "numero": 233,
+   "data": "2026-12-18T10:52-03:00",
+   "loja": "Shopee",
+   "titulo": "KIT ESSÊNCIAS 20ML + UMIDIFICADOR MINI EGG 200ML - SILENCIOSO - HIDROSSOLÚVEL PERFUME QUALQUER AMBIENTE",
+   "preco": 30.99,
+   "preco_antigo": 99.97,
+   "desconto": 69,
+   "nota": 4.8,
+   "vendas": 1943,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-mtoipbe8qsqq7c",
+   "link": "https://s.shopee.com.br/3qPXmD4CFl",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "18/12/2026 09:50",
+ "atualizado": "18/12/2026 10:52",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
