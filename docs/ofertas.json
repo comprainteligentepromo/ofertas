@@ -1,5 +1,5 @@
 {
- "ultimo_numero": 243,
+ "ultimo_numero": 245,
  "ofertas": [
   {
    "numero": 1,
@@ -4082,9 +4082,39 @@
    "link": "https://s.shopee.com.br/115MeTVtDl",
    "instagram": false,
    "natal": true
+  },
+  {
+   "numero": 244,
+   "data": "2026-12-18T15:46-03:00",
+   "loja": "Shopee",
+   "titulo": "Fone De Ouvido Inpods 13 Bluetooth Sem Fio Com Microfone Fones esportivos Adequado Branco",
+   "preco": 19.98,
+   "preco_antigo": 68.9,
+   "desconto": 71,
+   "nota": 4.7,
+   "vendas": 2311,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825bb-mt7fxycgurra13",
+   "link": "https://s.shopee.com.br/6AnSsfn0Rx",
+   "instagram": false,
+   "natal": true
+  },
+  {
+   "numero": 245,
+   "data": "2026-12-18T15:46-03:00",
+   "loja": "Shopee",
+   "titulo": "Fone Pro Sem Fio Som HiFi 8D Pop-Up Automático Toque Inteligente Bateria 5–7h Bluetooth Universal",
+   "preco": 20.99,
+   "preco_antigo": 69.97,
+   "desconto": 70,
+   "nota": 4.8,
+   "vendas": 2168,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8261z-ml25b72c1ds21d",
+   "link": "https://s.shopee.com.br/2qX0uY460T",
+   "instagram": false,
+   "natal": true
   }
  ],
- "atualizado": "18/12/2026 14:37",
+ "atualizado": "18/12/2026 15:46",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
