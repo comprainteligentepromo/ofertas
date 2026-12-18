@@ -1,5 +1,5 @@
 {
- "ultimo_numero": 228,
+ "ultimo_numero": 229,
  "ofertas": [
   {
    "numero": 1,
@@ -3830,9 +3830,24 @@
    "link": "https://s.shopee.com.br/5qAbCrj3Ly",
    "instagram": false,
    "natal": true
+  },
+  {
+   "numero": 229,
+   "data": "2026-12-18T08:08-03:00",
+   "loja": "Shopee",
+   "titulo": "Kit 2 Pares de Sandálias Masculinas de Couro com Sola Alta 37 ao 44 | Presente de Natal",
+   "preco": 99.98,
+   "preco_antigo": 199.96,
+   "desconto": 50,
+   "nota": 4.7,
+   "vendas": 665,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mf-mwr0nlbh4iki3a",
+   "link": "https://s.shopee.com.br/60U2Av9vQj",
+   "instagram": false,
+   "natal": true
   }
  ],
- "atualizado": "17/12/2026 22:51",
+ "atualizado": "18/12/2026 08:08",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
