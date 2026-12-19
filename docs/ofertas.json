@@ -1,5 +1,5 @@
 {
- "ultimo_numero": 261,
+ "ultimo_numero": 267,
  "ofertas": [
   {
    "numero": 1,
@@ -4391,9 +4391,99 @@
    "link": "https://s.shopee.com.br/7KzRYc86h8",
    "instagram": false,
    "natal": false
+  },
+  {
+   "numero": 262,
+   "data": "2026-12-19T12:08-03:00",
+   "loja": "Shopee",
+   "titulo": "Fone De Ouvido NOVO Ruído Cancelando Earbuds Bluetooth Sem Fio HiFi Stereo Com Carregamento De Visor Digital",
+   "preco": 19.99,
+   "preco_antigo": 60.58,
+   "desconto": 67,
+   "nota": 4.6,
+   "vendas": 756,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8224o-mhjfql4zsydg80",
+   "link": "https://s.shopee.com.br/AKd3CGGbYr",
+   "instagram": false,
+   "natal": true
+  },
+  {
+   "numero": 263,
+   "data": "2026-12-19T12:08-03:00",
+   "loja": "Shopee",
+   "titulo": "Fone de Ouvido entrada lightning para Iphone Microfone Bluetooth",
+   "preco": 11.49,
+   "preco_antigo": 30.24,
+   "desconto": 62,
+   "nota": 4.7,
+   "vendas": 4074,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rbkc-lpcgfnwj651k1e",
+   "link": "https://s.shopee.com.br/7fcI1MV5Tg",
+   "instagram": false,
+   "natal": true
+  },
+  {
+   "numero": 264,
+   "data": "2026-12-19T12:09-03:00",
+   "loja": "Shopee",
+   "titulo": "Kit 6/12 Canetas Puff Coloridas, Marcadores 3D Para Cartões Desenhos E Artesanato Criativo",
+   "preco": 35.0,
+   "preco_antigo": 59.32,
+   "desconto": 41,
+   "nota": 4.6,
+   "vendas": 20,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825bd-muwxhyhqbrwpec",
+   "link": "https://s.shopee.com.br/7VIrp5vJQ9",
+   "instagram": false,
+   "natal": false
+  },
+  {
+   "numero": 265,
+   "data": "2026-12-19T12:09-03:00",
+   "loja": "Shopee",
+   "titulo": "Do Dia para a Noite (Day to night) – Livro de colorir oficial Bobbie Goods",
+   "preco": 20.9,
+   "preco_antigo": 44.47,
+   "desconto": 53,
+   "nota": 4.9,
+   "vendas": 22,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7repy-m8pg8e9pvsu8cd",
+   "link": "https://s.shopee.com.br/7pviDhtyUw",
+   "instagram": false,
+   "natal": false
+  },
+  {
+   "numero": 266,
+   "data": "2026-12-19T12:09-03:00",
+   "loja": "Shopee",
+   "titulo": "Kit 3 Livros Originais Bobbie Goods | Isso e Aquilo | Dias Quentes | Do dia para a Noite",
+   "preco": 59.9,
+   "preco_antigo": 69.65,
+   "desconto": 14,
+   "nota": 5.0,
+   "vendas": 92,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lq-mrucxzu4p2bo9a",
+   "link": "https://s.shopee.com.br/5qAdq21aYc",
+   "instagram": false,
+   "natal": false
+  },
+  {
+   "numero": 267,
+   "data": "2026-12-19T12:09-03:00",
+   "loja": "Shopee",
+   "titulo": "Dias frios (Fall-Winter) – Livro de colorir oficial Bobbie Goods",
+   "preco": 19.9,
+   "preco_antigo": 39.8,
+   "desconto": 50,
+   "nota": 5.0,
+   "vendas": 46,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rfgj-m9u2bf0oo8tl1d",
+   "link": "https://s.shopee.com.br/30qSSpC20q",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "19/12/2026 11:08",
+ "atualizado": "19/12/2026 12:09",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
