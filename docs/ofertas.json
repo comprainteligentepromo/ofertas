@@ -1,5 +1,5 @@
 {
- "ultimo_numero": 269,
+ "ultimo_numero": 271,
  "ofertas": [
   {
    "numero": 1,
@@ -4526,9 +4526,39 @@
    "ig_em": "2026-12-19T13:08-03:00",
    "ig_id": "18121853018022269",
    "ig_tipo": "story"
+  },
+  {
+   "numero": 270,
+   "data": "2026-12-19T14:08-03:00",
+   "loja": "Shopee",
+   "titulo": "ROMANTIC CROWN Copo Térmico Inox Portátil 1200ml/600ml/1.2L Garrafa Térmica Inoxidável com Tampa e Canudo",
+   "preco": 34.99,
+   "preco_antigo": 69.98,
+   "desconto": 50,
+   "nota": 5.0,
+   "vendas": 8125,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-mrsfn2n1nkec7c",
+   "link": "https://s.shopee.com.br/6L6uZ7k8kT",
+   "instagram": false,
+   "natal": true
+  },
+  {
+   "numero": 271,
+   "data": "2026-12-19T14:08-03:00",
+   "loja": "Shopee",
+   "titulo": "ROMANTIC CROWN Copo Térmico Inox 1200ml com Bico Flip e Alça Garrafa Térmica para Viagem e Carro",
+   "preco": 49.99,
+   "preco_antigo": 99.98,
+   "desconto": 50,
+   "nota": 5.0,
+   "vendas": 1629,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-msz051f1n4lg47",
+   "link": "https://s.shopee.com.br/qly1150es",
+   "instagram": false,
+   "natal": true
   }
  ],
- "atualizado": "19/12/2026 13:08",
+ "atualizado": "19/12/2026 14:08",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
