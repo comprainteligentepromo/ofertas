@@ -1,5 +1,5 @@
 {
- "ultimo_numero": 260,
+ "ultimo_numero": 261,
  "ofertas": [
   {
    "numero": 1,
@@ -4373,9 +4373,24 @@
    "link": "https://s.shopee.com.br/7Ag1IBjoQi",
    "instagram": false,
    "natal": true
+  },
+  {
+   "numero": 261,
+   "data": "2026-12-19T11:08-03:00",
+   "loja": "Shopee",
+   "titulo": "FADVAN Cílios Volume Formato YY 0,05 0,07 C D L M 6-15MM Olhos de Raposa Cílios Brasileiras",
+   "preco": 14.99,
+   "preco_antigo": 46.84,
+   "desconto": 68,
+   "nota": 4.8,
+   "vendas": 15284,
+   "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwi6dhhwatj801",
+   "link": "https://s.shopee.com.br/7KzRYc86h8",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "19/12/2026 10:08",
+ "atualizado": "19/12/2026 11:08",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
