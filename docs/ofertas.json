@@ -4623,8 +4623,11 @@
    "vendas": 939,
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mtdyn13q445cbb",
    "link": "https://s.shopee.com.br/5LENhwTahY",
-   "instagram": false,
-   "natal": false
+   "instagram": true,
+   "natal": false,
+   "ig_em": "2026-12-19T19:10-03:00",
+   "ig_id": "17935483938433648",
+   "ig_tipo": "reel"
   },
   {
    "numero": 276,
@@ -4638,8 +4641,11 @@
    "vendas": 301,
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lq-mty0okmwalmq3b",
    "link": "https://s.shopee.com.br/7pvigXK4d9",
-   "instagram": false,
-   "natal": false
+   "instagram": true,
+   "natal": false,
+   "ig_em": "2026-12-19T19:10-03:00",
+   "ig_id": "17935483938433648",
+   "ig_tipo": "reel"
   },
   {
    "numero": 277,
@@ -4653,8 +4659,11 @@
    "vendas": 3764,
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-mrgqfqm8stfpdf",
    "link": "https://s.shopee.com.br/3g69iseTJS",
-   "instagram": false,
-   "natal": false
+   "instagram": true,
+   "natal": false,
+   "ig_em": "2026-12-19T19:10-03:00",
+   "ig_id": "17935483938433648",
+   "ig_tipo": "reel"
   },
   {
    "numero": 278,
@@ -4668,8 +4677,11 @@
    "vendas": 1668,
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-ms1xq8knhw5j7a",
    "link": "https://s.shopee.com.br/4B2QJncV3A",
-   "instagram": false,
-   "natal": false
+   "instagram": true,
+   "natal": false,
+   "ig_em": "2026-12-19T19:10-03:00",
+   "ig_id": "17935483938433648",
+   "ig_tipo": "reel"
   },
   {
    "numero": 279,
@@ -4683,11 +4695,14 @@
    "vendas": 1596,
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lo-mtjjf2pt6v400e",
    "link": "https://s.shopee.com.br/2qX2jLhVUi",
-   "instagram": false,
-   "natal": false
+   "instagram": true,
+   "natal": false,
+   "ig_em": "2026-12-19T19:10-03:00",
+   "ig_id": "17935483938433648",
+   "ig_tipo": "reel"
   }
  ],
- "atualizado": "19/12/2026 19:08",
+ "atualizado": "19/12/2026 19:10",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
@@ -4916,9 +4931,20 @@
     254
    ],
    "ig_id": "18115281533190033"
+  },
+  "2026-12-19": {
+   "tipo": "natal",
+   "ofertas": [
+    275,
+    276,
+    277,
+    278,
+    279
+   ],
+   "ig_id": "17935483938433648"
   }
  },
- "ultima_rodada": "2026-12-19T18:08-03:00",
+ "ultima_rodada": "2026-12-19T19:10-03:00",
  "resumos": {
   "2026-12-09": true,
   "2026-12-10": true,
