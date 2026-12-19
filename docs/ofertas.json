@@ -1,5 +1,5 @@
 {
- "ultimo_numero": 273,
+ "ultimo_numero": 274,
  "ofertas": [
   {
    "numero": 1,
@@ -4595,9 +4595,24 @@
    "link": "https://s.shopee.com.br/7pviYHouD0",
    "instagram": false,
    "natal": true
+  },
+  {
+   "numero": 274,
+   "data": "2026-12-19T18:08-03:00",
+   "loja": "Shopee",
+   "titulo": "Coleira Peitoral para cachorro pequenos e médios com guia para pet colete confortável",
+   "preco": 13.89,
+   "preco_antigo": 53.42,
+   "desconto": 74,
+   "nota": 4.9,
+   "vendas": 12222,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m16zhf1ljn7yae",
+   "link": "https://s.shopee.com.br/gSY5CjdYX",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "19/12/2026 17:08",
+ "atualizado": "19/12/2026 18:08",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
@@ -4828,7 +4843,7 @@
    "ig_id": "18115281533190033"
   }
  },
- "ultima_rodada": "2026-12-19T17:08-03:00",
+ "ultima_rodada": "2026-12-19T18:08-03:00",
  "resumos": {
   "2026-12-09": true,
   "2026-12-10": true,
