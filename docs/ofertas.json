@@ -1,5 +1,5 @@
 {
- "ultimo_numero": 267,
+ "ultimo_numero": 269,
  "ofertas": [
   {
    "numero": 1,
@@ -4493,9 +4493,39 @@
    "ig_em": "2026-12-19T12:10-03:00",
    "ig_id": "18122761055015848",
    "ig_tipo": "carrossel"
+  },
+  {
+   "numero": 268,
+   "data": "2026-12-19T13:08-03:00",
+   "loja": "Shopee",
+   "titulo": "2026 T800 Ultra 3 MAX Mais Recente Smartwatch Relógio Inteligente NFC Série 10 2.19Polegadas Sem Fio",
+   "preco": 39.9,
+   "preco_antigo": 147.78,
+   "desconto": 73,
+   "nota": 4.7,
+   "vendas": 2225,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhq4f2lhz40397",
+   "link": "https://s.shopee.com.br/6VQKhKc2x1",
+   "instagram": false,
+   "natal": true
+  },
+  {
+   "numero": 269,
+   "data": "2026-12-19T13:08-03:00",
+   "loja": "Shopee",
+   "titulo": "Relogio Smartwatch Feminino Masculino  Series 10 Para Android ios Faz Recebe Chamada",
+   "preco": 46.99,
+   "preco_antigo": 204.3,
+   "desconto": 77,
+   "nota": 4.8,
+   "vendas": 940,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk9cs8cko8ap5e",
+   "link": "https://s.shopee.com.br/1gL4wRuW2t",
+   "instagram": false,
+   "natal": true
   }
  ],
- "atualizado": "19/12/2026 12:10",
+ "atualizado": "19/12/2026 13:08",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
