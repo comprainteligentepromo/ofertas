@@ -4146,8 +4146,11 @@
    "vendas": 5410,
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lp9nlkeeniol65",
    "link": "https://s.shopee.com.br/2VuAZubz6r",
-   "instagram": false,
-   "natal": false
+   "instagram": true,
+   "natal": false,
+   "ig_em": "2026-12-18T22:51-03:00",
+   "ig_id": "18033302822747973",
+   "ig_tipo": "story"
   },
   {
    "numero": 248,
@@ -4273,7 +4276,7 @@
    "ig_tipo": "reel"
   }
  ],
- "atualizado": "18/12/2026 21:50",
+ "atualizado": "18/12/2026 22:51",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
@@ -4494,7 +4497,7 @@
    "ig_id": "18115281533190033"
   }
  },
- "ultima_rodada": "2026-12-18T21:50-03:00",
+ "ultima_rodada": "2026-12-18T22:51-03:00",
  "resumos": {
   "2026-12-09": true,
   "2026-12-10": true,
@@ -4504,7 +4507,8 @@
   "2026-12-14": true,
   "2026-12-15": true,
   "2026-12-16": true,
-  "2026-12-17": true
+  "2026-12-17": true,
+  "2026-12-18": true
  },
  "metricas": {
   "2026-12-11": {
@@ -4540,6 +4544,11 @@
   "2026-12-17": {
    "ig_seguidores": 33,
    "ig_posts": 34,
+   "tg_membros": 2
+  },
+  "2026-12-18": {
+   "ig_seguidores": 33,
+   "ig_posts": 37,
    "tg_membros": 2
   }
  }
