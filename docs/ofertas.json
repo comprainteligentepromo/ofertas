@@ -1,5 +1,5 @@
 {
- "ultimo_numero": 258,
+ "ultimo_numero": 260,
  "ofertas": [
   {
    "numero": 1,
@@ -4340,9 +4340,39 @@
    "link": "https://s.shopee.com.br/7fcHoybfcN",
    "instagram": false,
    "natal": false
+  },
+  {
+   "numero": 259,
+   "data": "2026-12-19T10:08-03:00",
+   "loja": "Shopee",
+   "titulo": "kit De 3 á 10 Petisqueira Canoa Churrasco Petisco",
+   "preco": 12.9,
+   "preco_antigo": 34.86,
+   "desconto": 63,
+   "nota": 4.8,
+   "vendas": 882,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mso5vxlc0a9z3d",
+   "link": "https://s.shopee.com.br/4B2PifviJo",
+   "instagram": false,
+   "natal": true
+  },
+  {
+   "numero": 260,
+   "data": "2026-12-19T10:08-03:00",
+   "loja": "Shopee",
+   "titulo": "Kit  De 3 á 10 petisqueira barquinha canoa petiscos churrasco festa frios para servir amendoim caldo branca",
+   "preco": 12.48,
+   "preco_antigo": 29.02,
+   "desconto": 57,
+   "nota": 4.8,
+   "vendas": 1438,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mso5vxlc0a9z3d",
+   "link": "https://s.shopee.com.br/7Ag1IBjoQi",
+   "instagram": false,
+   "natal": true
   }
  ],
- "atualizado": "19/12/2026 09:08",
+ "atualizado": "19/12/2026 10:08",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
