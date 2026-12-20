@@ -4815,8 +4815,11 @@
    "vendas": 11806,
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258q-mw8bmwof10jmbc",
    "link": "https://s.shopee.com.br/gSZJTaOKD",
-   "instagram": false,
-   "natal": false
+   "instagram": true,
+   "natal": false,
+   "ig_em": "2026-12-20T12:39-03:00",
+   "ig_id": "18094153955318364",
+   "ig_tipo": "carrossel"
   },
   {
    "numero": 287,
@@ -4830,8 +4833,11 @@
    "vendas": 1095,
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zvh-mn9j8pzxtv5y0d",
    "link": "https://s.shopee.com.br/4VfHsWQGZP",
-   "instagram": false,
-   "natal": false
+   "instagram": true,
+   "natal": false,
+   "ig_em": "2026-12-20T12:39-03:00",
+   "ig_id": "18094153955318364",
+   "ig_tipo": "carrossel"
   },
   {
    "numero": 288,
@@ -4845,8 +4851,11 @@
    "vendas": 2145,
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mddb35uq4rnl31",
    "link": "https://s.shopee.com.br/4B2RTuRbVd",
-   "instagram": false,
-   "natal": false
+   "instagram": true,
+   "natal": false,
+   "ig_em": "2026-12-20T12:39-03:00",
+   "ig_id": "18094153955318364",
+   "ig_tipo": "carrossel"
   },
   {
    "numero": 289,
@@ -4860,8 +4869,11 @@
    "vendas": 5243,
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mltkawis4qo439",
    "link": "https://s.shopee.com.br/5AuyfkNeyQ",
-   "instagram": false,
-   "natal": false
+   "instagram": true,
+   "natal": false,
+   "ig_em": "2026-12-20T12:39-03:00",
+   "ig_id": "18094153955318364",
+   "ig_tipo": "carrossel"
   },
   {
    "numero": 290,
@@ -4875,11 +4887,14 @@
    "vendas": 2846,
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-82599-mtq5h9f3hts555",
    "link": "https://s.shopee.com.br/1LiG6hcK26",
-   "instagram": false,
-   "natal": false
+   "instagram": true,
+   "natal": false,
+   "ig_em": "2026-12-20T12:39-03:00",
+   "ig_id": "18094153955318364",
+   "ig_tipo": "carrossel"
   }
  ],
- "atualizado": "20/12/2026 12:38",
+ "atualizado": "20/12/2026 12:39",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
@@ -4995,6 +5010,17 @@
     267
    ],
    "ig_id": "18122761055015848"
+  },
+  "2026-12-20": {
+   "tipo": "natal",
+   "ofertas": [
+    286,
+    287,
+    288,
+    289,
+    290
+   ],
+   "ig_id": "18094153955318364"
   }
  },
  "busca_post_id": "17994946530119136",
