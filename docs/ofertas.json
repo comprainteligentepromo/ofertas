@@ -1,5 +1,5 @@
 {
- "ultimo_numero": 290,
+ "ultimo_numero": 292,
  "ofertas": [
   {
    "numero": 1,
@@ -4892,9 +4892,39 @@
    "ig_em": "2026-12-20T12:39-03:00",
    "ig_id": "18094153955318364",
    "ig_tipo": "carrossel"
+  },
+  {
+   "numero": 291,
+   "data": "2026-12-20T13:56-03:00",
+   "loja": "Shopee",
+   "titulo": "Smartwatch WL23 PRO(46mm)2026 3 Pulseiras inteligente GPS unisex Esportes Faz Recebe Chamada",
+   "preco": 52.99,
+   "preco_antigo": 189.25,
+   "desconto": 72,
+   "nota": 4.9,
+   "vendas": 3277,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m0-mpp5kpuip537a4",
+   "link": "https://s.shopee.com.br/60U5kcA2dQ",
+   "instagram": false,
+   "natal": true
+  },
+  {
+   "numero": 292,
+   "data": "2026-12-20T13:56-03:00",
+   "loja": "Shopee",
+   "titulo": "2026 Novo Watch S20 PRO Max Relógio 10 Smart Watch Homens BT Chamada Sempre Em Exibição Temperatura",
+   "preco": 39.99,
+   "preco_antigo": 133.3,
+   "desconto": 70,
+   "nota": 4.6,
+   "vendas": 2364,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztn-ml5rhfmfr405fa",
+   "link": "https://s.shopee.com.br/2gDdmURCR6",
+   "instagram": false,
+   "natal": true
   }
  ],
- "atualizado": "20/12/2026 12:40",
+ "atualizado": "20/12/2026 13:56",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
