@@ -1,5 +1,5 @@
 {
- "ultimo_numero": 281,
+ "ultimo_numero": 282,
  "ofertas": [
   {
    "numero": 1,
@@ -4733,9 +4733,24 @@
    "link": "https://s.shopee.com.br/9KkXKpBJTq",
    "instagram": false,
    "natal": true
+  },
+  {
+   "numero": 282,
+   "data": "2026-12-20T09:08-03:00",
+   "loja": "Shopee",
+   "titulo": "Elástico Extensor de Exercícios Pull Reducer Multi Função Academia Em Casa Uso Profissional",
+   "preco": 16.89,
+   "preco_antigo": 64.96,
+   "desconto": 74,
+   "nota": 4.8,
+   "vendas": 523,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ll-mmadm611qi9sa1",
+   "link": "https://s.shopee.com.br/8fUqbiglZk",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "20/12/2026 08:08",
+ "atualizado": "20/12/2026 09:08",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
