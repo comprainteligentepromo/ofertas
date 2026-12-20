@@ -1,5 +1,5 @@
 {
- "ultimo_numero": 293,
+ "ultimo_numero": 294,
  "ofertas": [
   {
    "numero": 1,
@@ -4940,9 +4940,24 @@
    "link": "https://s.shopee.com.br/5frFPl57Jk",
    "instagram": false,
    "natal": true
+  },
+  {
+   "numero": 294,
+   "data": "2026-12-20T15:46-03:00",
+   "loja": "Shopee",
+   "titulo": "Livro Interativo com Som Infantil Bilíngue Português Inglês Multi Temas Toque Educativo Aprendizagem",
+   "preco": 43.37,
+   "preco_antigo": 160.63,
+   "desconto": 73,
+   "nota": 4.9,
+   "vendas": 361,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258q-mw9kfva8yzgvfb",
+   "link": "https://s.shopee.com.br/60U5sAW72i",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "20/12/2026 14:51",
+ "atualizado": "20/12/2026 15:46",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
