@@ -1,5 +1,5 @@
 {
- "ultimo_numero": 294,
+ "ultimo_numero": 295,
  "ofertas": [
   {
    "numero": 1,
@@ -4958,9 +4958,24 @@
    "ig_em": "2026-12-20T15:47-03:00",
    "ig_id": "18147050779614876",
    "ig_tipo": "story"
+  },
+  {
+   "numero": 295,
+   "data": "2026-12-20T16:39-03:00",
+   "loja": "Shopee",
+   "titulo": "Kit Ate 14 Pinceis De Maquiagem Profissional Pincel De Maquiagem Alta Qualidade Criar Base sem Falhas",
+   "preco": 19.9,
+   "preco_antigo": 55.28,
+   "desconto": 64,
+   "nota": 4.7,
+   "vendas": 1656,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwo-mc4ahmwbffse1a",
+   "link": "https://s.shopee.com.br/4qI8XftOKV",
+   "instagram": false,
+   "natal": true
   }
  ],
- "atualizado": "20/12/2026 15:47",
+ "atualizado": "20/12/2026 16:39",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
@@ -5213,7 +5228,7 @@
    "ig_id": "17935483938433648"
   }
  },
- "ultima_rodada": "2026-12-20T15:47-03:00",
+ "ultima_rodada": "2026-12-20T16:39-03:00",
  "resumos": {
   "2026-12-09": true,
   "2026-12-10": true,
