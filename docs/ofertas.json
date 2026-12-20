@@ -1,5 +1,5 @@
 {
- "ultimo_numero": 292,
+ "ultimo_numero": 293,
  "ofertas": [
   {
    "numero": 1,
@@ -4925,9 +4925,24 @@
    "link": "https://s.shopee.com.br/2gDdmURCR6",
    "instagram": false,
    "natal": true
+  },
+  {
+   "numero": 293,
+   "data": "2026-12-20T14:51-03:00",
+   "loja": "Shopee",
+   "titulo": "Cortina de Luz LED Natal Pisca Pisca Cascata 5m 148 LEDs Decoração Natalina para Janela Porta Parede",
+   "preco": 69.99,
+   "preco_antigo": 148.91,
+   "desconto": 53,
+   "nota": 4.8,
+   "vendas": 7082,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-mtp0rmc3egw2f1",
+   "link": "https://s.shopee.com.br/5frFPl57Jk",
+   "instagram": false,
+   "natal": true
   }
  ],
- "atualizado": "20/12/2026 13:56",
+ "atualizado": "20/12/2026 14:51",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
@@ -5180,7 +5195,7 @@
    "ig_id": "17935483938433648"
   }
  },
- "ultima_rodada": "2026-12-20T13:56-03:00",
+ "ultima_rodada": "2026-12-20T14:51-03:00",
  "resumos": {
   "2026-12-09": true,
   "2026-12-10": true,
