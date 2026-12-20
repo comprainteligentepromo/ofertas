@@ -1,5 +1,5 @@
 {
- "ultimo_numero": 282,
+ "ultimo_numero": 283,
  "ofertas": [
   {
    "numero": 1,
@@ -4751,9 +4751,24 @@
    "ig_em": "2026-12-20T09:08-03:00",
    "ig_id": "18226480912347309",
    "ig_tipo": "story"
+  },
+  {
+   "numero": 283,
+   "data": "2026-12-20T10:08-03:00",
+   "loja": "Shopee",
+   "titulo": "2025 Nova Série 8 Relógio T800 Ultra Smart Watch Esportivo Sem Fio À Prova D'água T800 Ultra2 MAXHomens Mulheres Relógio",
+   "preco": 37.98,
+   "preco_antigo": 158.25,
+   "desconto": 76,
+   "nota": 4.7,
+   "vendas": 1145,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh30sxa9b2th6d",
+   "link": "https://s.shopee.com.br/3g6AieJZeu",
+   "instagram": false,
+   "natal": true
   }
  ],
- "atualizado": "20/12/2026 09:08",
+ "atualizado": "20/12/2026 10:08",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
