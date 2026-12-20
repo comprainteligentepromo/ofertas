@@ -1,5 +1,5 @@
 {
- "ultimo_numero": 295,
+ "ultimo_numero": 296,
  "ofertas": [
   {
    "numero": 1,
@@ -4973,9 +4973,24 @@
    "link": "https://s.shopee.com.br/4qI8XftOKV",
    "instagram": false,
    "natal": true
+  },
+  {
+   "numero": 296,
+   "data": "2026-12-20T17:52-03:00",
+   "loja": "Shopee",
+   "titulo": "1/2 Peças Suporte de Canto e Reta Porta Shampoo Prateleira Para Banheiro Organizador com Adesivo",
+   "preco": 11.45,
+   "preco_antigo": 42.41,
+   "desconto": 73,
+   "nota": 4.7,
+   "vendas": 22030,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfvb2gx4p34791",
+   "link": "https://s.shopee.com.br/6q3D0NRCZZ",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "20/12/2026 16:39",
+ "atualizado": "20/12/2026 17:52",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
