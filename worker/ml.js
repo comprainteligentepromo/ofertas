@@ -57,8 +57,10 @@ async function token(env) {
 }
 
 async function mlGet(env, caminho) {
-  const r = await fetch(`${API}${caminho}`, { headers: { Authorization: `Bearer ${await token(env)}` } });
-  const j = await r.json();
+  const r = await fetch(`${API}${caminho}`, { headers: { Authorization: `Bearer ${await token(env)}`, Accept: "application/json" } });
+  const txt = await r.text();
+  let j;
+  try { j = JSON.parse(txt); } catch { throw new Error(`${caminho}: ${r.status} resposta não-JSON (limite ou bloqueio temporário)`); }
   if (!r.ok) throw new Error(`${caminho}: ${r.status} ${JSON.stringify(j).slice(0, 150)}`);
   return j;
 }
@@ -201,21 +203,17 @@ async function maisVendidos(env, info, cats) {
 }
 
 async function lerItens(env, info, lista) {
+  // a consulta de vários anúncios de uma vez foi desativada pelo Mercado Livre: lê um por um
   const out = [];
-  for (let i = 0; i < lista.length; i += 20) {
-    const lote = lista.slice(i, i + 20);
+  for (const x of lista.slice(0, 8)) {
     try {
-      const det = await mlGet(env, `/items?ids=${lote.map(x => x.id).join(",")}&attributes=id,title,price,original_price,permalink,thumbnail,condition,shipping,status`);
+      const b = await mlGet(env, `/items/${x.id}`);
       contar(info, "anúncios", true);
-      for (const d of det || []) {
-        const b = d.body || {};
-        if (d.code !== 200 || !b.id || b.status === "paused") continue;
-        const ref = lote.find(x => x.id === b.id) || {};
-        out.push({ id: b.id, titulo: b.title, preco: Number(b.price), preco_antigo: b.original_price ? Number(b.original_price) : null,
-          desconto: desconto(Number(b.price), b.original_price), link: b.permalink, cat: ref.cat, pos: ref.pos,
-          imagem: (b.thumbnail || "").replace("http://", "https://"), frete_gratis: !!(b.shipping && b.shipping.free_shipping),
-          novo: b.condition !== "used" });
-      }
+      if (b.status && b.status !== "active") continue;
+      out.push({ id: b.id, titulo: b.title, preco: Number(b.price), preco_antigo: b.original_price ? Number(b.original_price) : null,
+        desconto: desconto(Number(b.price), b.original_price), link: b.permalink, cat: x.cat, pos: x.pos,
+        imagem: (b.pictures && b.pictures[0] && b.pictures[0].secure_url) || (b.thumbnail || "").replace("http://", "https://"),
+        frete_gratis: !!(b.shipping && b.shipping.free_shipping), novo: b.condition !== "used" });
     } catch (e) { contar(info, "anúncios", false, e.message); }
   }
   return out;
@@ -227,13 +225,24 @@ async function lerProdutos(env, info, lista) {
     try {
       const p = await mlGet(env, `/products/${x.id}`);
       contar(info, "produtos", true);
-      const w = p.buy_box_winner || {};
-      if (!w.price) continue;
-      const antigo = w.original_price ? Number(w.original_price) : null;
-      out.push({ id: x.id, titulo: p.name, preco: Number(w.price), preco_antigo: antigo, desconto: desconto(Number(w.price), antigo),
+      let preco = null, antigo = null, frete = false;
+      const w = p.buy_box_winner;
+      if (w && w.price) {
+        preco = Number(w.price); antigo = w.original_price ? Number(w.original_price) : null;
+        frete = !!(w.shipping && w.shipping.free_shipping);
+      } else {
+        // sem "ganhador" da página do produto: pega o anúncio mais barato que vende esse produto
+        try {
+          const j = await mlGet(env, `/products/${x.id}/items?limit=10`);
+          contar(info, "preços", true);
+          const r = (j.results || []).filter(i => i.price && i.condition !== "used").sort((a, b) => a.price - b.price)[0];
+          if (r) { preco = Number(r.price); antigo = r.original_price ? Number(r.original_price) : null; frete = !!(r.shipping && r.shipping.free_shipping); }
+        } catch (e) { contar(info, "preços", false, e.message); }
+      }
+      if (!preco) continue;
+      out.push({ id: x.id, titulo: p.name, preco, preco_antigo: antigo, desconto: desconto(preco, antigo),
         link: p.permalink || `https://www.mercadolivre.com.br/p/${x.id}`, cat: x.cat, pos: x.pos,
-        imagem: (p.pictures && p.pictures[0] && p.pictures[0].url) || null,
-        frete_gratis: !!(w.shipping && w.shipping.free_shipping), novo: true });
+        imagem: (p.pictures && p.pictures[0] && p.pictures[0].url) || null, frete_gratis: frete, novo: true });
     } catch (e) { contar(info, "produtos", false, e.message); }
   }
   return out;
@@ -242,10 +251,10 @@ async function lerProdutos(env, info, lista) {
 export async function sugestoesDoDia(env, quantidade = 10) {
   const info = { chamadas: {}, resultados: 0, comDesconto: 0, maior: 0, erros: [] };
   // o plano grátis da Cloudflare permite ~50 consultas por execução: 7 categorias por dia, em rodízio
-  const cats = Object.keys(CATEGORIAS).sort(() => Math.random() - 0.5).slice(0, 7);
+  const cats = Object.keys(CATEGORIAS).sort(() => Math.random() - 0.5).slice(0, 6);
   const ids = await maisVendidos(env, info, cats);
   const itens = ids.filter(x => x.tipo === "ITEM");
-  const produtos = ids.filter(x => x.tipo !== "ITEM").sort((a, b) => a.pos - b.pos).slice(0, 22);
+  const produtos = ids.filter(x => x.tipo !== "ITEM").sort((a, b) => a.pos - b.pos).slice(0, 16);
   const todos = [...await lerItens(env, info, itens), ...await lerProdutos(env, info, produtos)]
     .filter(o => o.titulo && o.preco >= 15 && o.novo && !bloqueado(o.titulo));
   info.resultados = todos.length;
