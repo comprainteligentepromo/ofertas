@@ -159,14 +159,21 @@ export async function lerPagina(link) {
   const mt = titulo.match(/\s*-\s*R\$\s*([\d.]+(?:,\d{2})?)\s*$/);
   if (mt) { preco = num(mt[1]); titulo = titulo.slice(0, mt.index).trim(); }
   if (!preco) preco = num(meta("product:price:amount") || meta("og:price:amount"));
+  // preço "De" visível na página (o valor riscado): aria-label="Antes: 1499 reais com 90 centavos"
+  const rotulo = nome => {
+    const m = html.match(new RegExp(`aria-label="${nome}:?\\s*R?\\$?\\s*([\\d.]+)\\s*reais(?:\\s*com\\s*(\\d{1,2})\\s*centavos)?`, "i"));
+    return m ? Number(m[1].replace(/\./g, "")) + (m[2] ? Number(m[2]) / 100 : 0) : null;
+  };
+  const agora = rotulo("Agora"), antes = rotulo("Antes");
+  if (agora && (!preco || Math.abs(agora - preco) / preco > 0.02)) preco = preco || agora;
   // preço "De": procura perto do código do produto na página
-  let antigo = null, janelaInfo = "";
+  let antigo = antes && preco && antes > preco && antes < preco * 6 ? antes : null, janelaInfo = "";
   if (id) {
     const pos = html.indexOf(id);
     if (pos >= 0) {
       const jan = html.slice(Math.max(0, pos - 3000), pos + 6000);
       const cands = [...jan.matchAll(/"(?:original_price|previous_price|price_before|regular_amount|list_price)"\s*:\s*\{?[^}0-9]{0,40}?([\d]+(?:\.\d+)?)/g)].map(m => Number(m[1]));
-      antigo = cands.find(v => preco && v > preco && v < preco * 5) || null;
+      antigo = antigo || cands.find(v => preco && v > preco && v < preco * 5) || null;
       janelaInfo = cands.slice(0, 6).join(",");
     }
   }
@@ -220,30 +227,17 @@ async function lerItens(env, info, lista) {
 }
 
 async function lerProdutos(env, info, lista) {
+  // a API não libera preço de anúncios de outros vendedores para apps não certificados,
+  // então o preço vem da página pública do produto (poucas páginas por dia)
   const out = [];
   for (const x of lista) {
     try {
-      const p = await mlGet(env, `/products/${x.id}`);
-      contar(info, "produtos", true);
-      let preco = null, antigo = null, frete = false;
-      const w = p.buy_box_winner;
-      if (w && w.price) {
-        preco = Number(w.price); antigo = w.original_price ? Number(w.original_price) : null;
-        frete = !!(w.shipping && w.shipping.free_shipping);
-      } else {
-        // sem "ganhador" da página do produto: pega o anúncio mais barato que vende esse produto
-        try {
-          const j = await mlGet(env, `/products/${x.id}/items?limit=10`);
-          contar(info, "preços", true);
-          const r = (j.results || []).filter(i => i.price && i.condition !== "used").sort((a, b) => a.price - b.price)[0];
-          if (r) { preco = Number(r.price); antigo = r.original_price ? Number(r.original_price) : null; frete = !!(r.shipping && r.shipping.free_shipping); }
-        } catch (e) { contar(info, "preços", false, e.message); }
-      }
-      if (!preco) continue;
-      out.push({ id: x.id, titulo: p.name, preco, preco_antigo: antigo, desconto: desconto(preco, antigo),
-        link: p.permalink || `https://www.mercadolivre.com.br/p/${x.id}`, cat: x.cat, pos: x.pos,
-        imagem: (p.pictures && p.pictures[0] && p.pictures[0].url) || null, frete_gratis: frete, novo: true });
-    } catch (e) { contar(info, "produtos", false, e.message); }
+      const pg = await lerPagina(`https://www.mercadolivre.com.br/p/${x.id}`);
+      if (!pg.titulo || !pg.preco) { contar(info, "páginas", false, "sem preço"); continue; }
+      contar(info, "páginas", true);
+      out.push({ id: x.id, titulo: pg.titulo, preco: pg.preco, preco_antigo: pg.preco_antigo, desconto: pg.desconto,
+        link: `https://www.mercadolivre.com.br/p/${x.id}`, cat: x.cat, pos: x.pos, imagem: pg.imagem, frete_gratis: false, novo: true });
+    } catch (e) { contar(info, "páginas", false, e.message); }
   }
   return out;
 }
@@ -253,8 +247,8 @@ export async function sugestoesDoDia(env, quantidade = 10) {
   // o plano grátis da Cloudflare permite ~50 consultas por execução: 7 categorias por dia, em rodízio
   const cats = Object.keys(CATEGORIAS).sort(() => Math.random() - 0.5).slice(0, 6);
   const ids = await maisVendidos(env, info, cats);
-  const itens = ids.filter(x => x.tipo === "ITEM");
-  const produtos = ids.filter(x => x.tipo !== "ITEM").sort((a, b) => a.pos - b.pos).slice(0, 16);
+  const itens = [];   // anúncios de terceiros: bloqueados pela API (403)
+  const produtos = ids.filter(x => x.tipo !== "ITEM").sort((a, b) => a.pos - b.pos).slice(0, 24);
   const todos = [...await lerItens(env, info, itens), ...await lerProdutos(env, info, produtos)]
     .filter(o => o.titulo && o.preco >= 15 && o.novo && !bloqueado(o.titulo));
   info.resultados = todos.length;
@@ -275,7 +269,7 @@ export async function sugestoesDoDia(env, quantidade = 10) {
   try {
     const t = await mlGet(env, "/trends/MLB");
     contar(info, "em alta", true);
-    termos = (t || []).map(x => x.keyword).filter(k => k && !bloqueado(k)).slice(0, 8);
+    termos = (t || []).map(x => x.keyword).filter(k => k && !bloqueado(k) && !/minhas compras|meus pedidos|mercado pago/i.test(k)).slice(0, 8);
   } catch (e) { contar(info, "em alta", false, e.message); }
   for (const o of [...promo, ...alta]) o.categoria = CATEGORIAS[o.cat] || "";
   return { promo, alta, termos, info };
