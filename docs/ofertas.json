@@ -1,39 +1,6 @@
 {
- "ultimo_numero": 324,
+ "ultimo_numero": 326,
  "ofertas": [
-  {
-   "numero": 22,
-   "data": "2026-12-09T21:05-03:00",
-   "loja": "Mercado Livre",
-   "titulo": "Calça Mom Jeans Cintura Alta",
-   "preco": 59.9,
-   "preco_antigo": 99.99,
-   "desconto": 40,
-   "nota": null,
-   "vendas": null,
-   "imagem": null,
-   "link": "https://meli.la/1ehNLVj",
-   "instagram": false,
-   "natal": false
-  },
-  {
-   "numero": 23,
-   "data": "2026-12-09T22:08-03:00",
-   "loja": "Shopee",
-   "titulo": "Kit 6 Forma de Silicone para Fritadeira Air Fryer com Alça Antiaderente Cozinha",
-   "preco": 12.49,
-   "preco_antigo": 69.39,
-   "desconto": 82,
-   "nota": 4.6,
-   "vendas": 7055,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk35l9kuakg158",
-   "link": "https://s.shopee.com.br/2gDMmQnbBn",
-   "instagram": true,
-   "natal": false,
-   "ig_em": "2026-12-09T22:08-03:00",
-   "ig_id": "17917309218489813",
-   "ig_tipo": "story"
-  },
   {
    "numero": 24,
    "data": "2026-12-09T22:08-03:00",
@@ -5094,9 +5061,39 @@
    "ig_em": "2026-12-21T16:46-03:00",
    "ig_id": "18143720794729679",
    "ig_tipo": "story"
+  },
+  {
+   "numero": 325,
+   "data": "2026-12-21T17:41-03:00",
+   "loja": "Shopee",
+   "titulo": "Tenis Feminino Academia Esportivo Caminhada Leve e Confortável",
+   "preco": 39.9,
+   "preco_antigo": 110.83,
+   "desconto": 64,
+   "nota": 4.9,
+   "vendas": 2873,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mq94rs8pm0aq0a",
+   "link": "https://s.shopee.com.br/8fUslqe6xG",
+   "instagram": false,
+   "natal": false
+  },
+  {
+   "numero": 326,
+   "data": "2026-12-21T17:41-03:00",
+   "loja": "Shopee",
+   "titulo": "Caneta Paint Original Reparadora Pintura Automotiva Permanente Não Sai Na Água Tira Riscos Carro Moto Retoque de Placa Tênis Pneus para Ferro Metal Madeira Plástico Gesso Vidro Couro Tecido Cores Preto Branco Prata (Cinza) Dourado Azul Vermelha",
+   "preco": 18.72,
+   "preco_antigo": 41.6,
+   "desconto": 55,
+   "nota": 4.7,
+   "vendas": 6992,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lsirz2r48wfv6e",
+   "link": "https://s.shopee.com.br/1gL8Qz9ZWK",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "21/12/2026 16:46",
+ "atualizado": "21/12/2026 17:42",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
@@ -5360,7 +5357,7 @@
    "ig_id": "18119580617161730"
   }
  },
- "ultima_rodada": "2026-12-21T16:46-03:00",
+ "ultima_rodada": "2026-12-21T17:42-03:00",
  "resumos": {
   "2026-12-09": true,
   "2026-12-10": true,
