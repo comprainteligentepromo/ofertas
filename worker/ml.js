@@ -285,13 +285,6 @@ function linhaPreco(o) {
   return `R$ ${o.preco.toFixed(2).replace(".", ",")}${desc}${o.frete_gratis ? " · frete grátis" : ""}`;
 }
 
-export function textoDiagnostico(info) {
-  if (!info) return "";
-  const e = [...new Set(info.erros)].slice(0, 3);
-  return `\n🔧 Diagnóstico: ${info.buscas} buscas ok, ${info.resultados} produtos vistos, ${info.comDesconto} com desconto (maior: ${info.maior}%)` +
-    (info.tendencias !== undefined ? `, ${info.tendencias} termos em alta` : "") +
-    (e.length ? `\nErros: ${e.join(" | ")}` : "");
-}
 
 export function textoSugestoes({ promo, alta, termos = [] }) {
   const hoje = new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sao_Paulo", day: "2-digit", month: "2-digit" });
