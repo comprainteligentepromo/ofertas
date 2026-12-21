@@ -219,6 +219,7 @@ async function enviarSugestoesML(env, forcar = false) {
   const hoje = new Date().toLocaleDateString("en-CA", { timeZone: "America/Sao_Paulo" });
   if (!forcar && (await env.RESP.get("ml_sug_" + hoje))) return;
   let texto;
+  if (forcar) await tg(env, "sendMessage", { chat_id: String(env.TELEGRAM_ADMIN).trim(), text: "🔎 Procurando no Mercado Livre… (leva até 1 minuto)" });
   try {
     const r = await ml.sugestoesDoDia(env);
     texto = (r.promo.length || r.alta.length || r.termos.length) ? ml.textoSugestoes(r) : "Hoje não achei nada bom no Mercado Livre 😕 Se quiser, me mande links que você encontrar.";

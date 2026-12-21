@@ -137,13 +137,13 @@ export async function idDoLink(link) {
 export async function lerPagina(link) {
   let url = link.startsWith("http") ? link : `https://${link}`;
   let html = "", final = url;
-  for (let i = 0; i < 6; i++) {
+  for (let i = 0; i < 3; i++) {
     const r = await fetch(url, { redirect: "manual", headers: {
       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36",
       "Accept-Language": "pt-BR,pt;q=0.9" } });
     const prox = r.headers.get("location");
     if (prox) { url = new URL(prox, url).toString(); final = url; continue; }
-    html = await r.text();
+    html = (await r.text()).slice(0, 600000);
     break;
   }
   const meta = nome => {
@@ -245,10 +245,10 @@ async function lerProdutos(env, info, lista) {
 export async function sugestoesDoDia(env, quantidade = 10) {
   const info = { chamadas: {}, resultados: 0, comDesconto: 0, maior: 0, erros: [] };
   // o plano grátis da Cloudflare permite ~50 consultas por execução: 7 categorias por dia, em rodízio
-  const cats = Object.keys(CATEGORIAS).sort(() => Math.random() - 0.5).slice(0, 6);
+  const cats = Object.keys(CATEGORIAS).sort(() => Math.random() - 0.5).slice(0, 5);
   const ids = await maisVendidos(env, info, cats);
   const itens = [];   // anúncios de terceiros: bloqueados pela API (403)
-  const produtos = ids.filter(x => x.tipo !== "ITEM").sort((a, b) => a.pos - b.pos).slice(0, 24);
+  const produtos = ids.filter(x => x.tipo !== "ITEM" && x.pos <= 2).slice(0, 10);
   const todos = [...await lerItens(env, info, itens), ...await lerProdutos(env, info, produtos)]
     .filter(o => o.titulo && o.preco >= 15 && o.novo && !bloqueado(o.titulo));
   info.resultados = todos.length;
