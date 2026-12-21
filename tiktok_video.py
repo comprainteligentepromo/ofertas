@@ -129,3 +129,48 @@ def gerar_um(o: dict, t1: str, t2: str, destino: Path) -> Path:
     p.stdin.close()
     assert p.wait() == 0
     return destino
+
+
+def gerar_foco(o: dict, t1: str, t2: str, destino: Path, segundos: float = 9.0) -> Path:
+    """Versão 'produto desde o 1º quadro': foto grande ocupando a tela, gancho em cima,
+    chamada pra sacolinha embaixo. A capa (1º quadro) já mostra o produto."""
+    import subprocess
+    from PIL import ImageFilter, ImageOps
+    FPS = reels.FPS
+    foto = Image.open(o["foto"]).convert("RGB")
+    fundo = ImageOps.fit(foto, (W // 4, H // 4)).filter(ImageFilter.GaussianBlur(6)).resize((W, H))
+    fundo = Image.blend(fundo, Image.new("RGB", (W, H), (20, 12, 30)), 0.45)
+    # camadas fixas: textos de cima e de baixo
+    topo = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(topo)
+    d.rounded_rectangle((50, 110, W - 50, 400), 50, fill=(255, 90, 31, 235))
+    d.text((W / 2, 200), t1, font=fonte("ExtraBold", 78), fill=BRANCO, anchor="mm")
+    d.text((W / 2, 300), t2, font=fonte("ExtraBold", 62), fill=AMARELO, anchor="mm")
+    if o.get("selo"):
+        ft = fonte("Bold", 40); tw = d.textlength(o["selo"], font=ft)
+        d.rounded_rectangle((W / 2 - tw / 2 - 36, 430, W / 2 + tw / 2 + 36, 510), 40, fill=BRANCO)
+        d.text((W / 2, 470), o["selo"], font=ft, fill=AZUL, anchor="mm")
+    ftit = fonte("Bold", 50)
+    linhas = reels.arte.quebrar(o["titulo"], ftit, W - 200, 2)
+    y0 = 1350
+    d.rounded_rectangle((80, y0 - 30, W - 80, y0 + 40 + 64 * len(linhas)), 40, fill=(27, 27, 58, 215))
+    for i, l in enumerate(linhas):
+        d.text((W / 2, y0 + 10 + 64 * i), l, font=ftit, fill=BRANCO, anchor="ma")
+    d.rounded_rectangle((160, 1530, W - 160, 1640), 55, fill=AMARELO)
+    d.text((W / 2, 1585), "Toque na sacolinha", font=fonte("ExtraBold", 52), fill=AZUL, anchor="mm")
+    d.text((W / 2, 1690), "Link de afiliado. Preço e estoque podem mudar.", font=fonte("Medium", 28), fill=(255, 235, 230), anchor="mm")
+    n = int(segundos * FPS)
+    p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
+                          "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "23",
+                          "-pix_fmt", "yuv420p", "-movflags", "+faststart", str(destino)], stdin=subprocess.PIPE)
+    for j in range(n):
+        t = j / n
+        esc = 1.0 + 0.10 * t                      # zoom lento contínuo
+        f = ImageOps.contain(foto, (int(W * esc), int(820 * esc)), Image.LANCZOS)
+        q = fundo.copy()
+        q.paste(f, ((W - f.width) // 2, 520 + (800 - f.height) // 2))
+        q = q.convert("RGBA"); q.alpha_composite(topo)
+        p.stdin.write(q.convert("RGB").tobytes())
+    p.stdin.close()
+    assert p.wait() == 0
+    return destino
