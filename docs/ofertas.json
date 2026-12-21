@@ -1,24 +1,6 @@
 {
- "ultimo_numero": 315,
+ "ultimo_numero": 316,
  "ofertas": [
-  {
-   "numero": 13,
-   "data": "2026-12-09T12:27-03:00",
-   "loja": "Shopee",
-   "titulo": "Canetinhas Colorir Bobbie Bob Touch Varias Cores Ponta Dupla Colorir Marcador Marca Texto Livro Livrinho Colorir",
-   "preco": 11.9,
-   "preco_antigo": 28.33,
-   "desconto": 58,
-   "nota": 4.8,
-   "vendas": 189,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mv6hnbpqy0ao48",
-   "link": "https://s.shopee.com.br/8KrhxK6Ryc",
-   "instagram": true,
-   "natal": false,
-   "ig_em": "2026-12-09T12:29-03:00",
-   "ig_id": "17927279766222359",
-   "ig_tipo": "reel"
-  },
   {
    "numero": 14,
    "data": "2026-12-09T12:27-03:00",
@@ -5100,9 +5082,24 @@
    "link": "https://s.shopee.com.br/1qeYBlyRpG",
    "instagram": false,
    "natal": false
+  },
+  {
+   "numero": 316,
+   "data": "2026-12-21T11:52-03:00",
+   "loja": "Shopee",
+   "titulo": "Kit C/2 e Kit C/4 Travesseiro Pluma de Ganso Confortavel e Macio Antiacaro 50x70cm",
+   "preco": 30.99,
+   "preco_antigo": 91.15,
+   "desconto": 66,
+   "nota": 4.7,
+   "vendas": 7991,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mj05e1612s5d0d",
+   "link": "https://s.shopee.com.br/8VBSBbgK7s",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "21/12/2026 11:01",
+ "atualizado": "21/12/2026 11:52",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
@@ -5366,7 +5363,7 @@
    "ig_id": "18119580617161730"
   }
  },
- "ultima_rodada": "2026-12-21T11:01-03:00",
+ "ultima_rodada": "2026-12-21T11:52-03:00",
  "resumos": {
   "2026-12-09": true,
   "2026-12-10": true,
