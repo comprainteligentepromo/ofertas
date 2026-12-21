@@ -159,12 +159,18 @@ export async function lerPagina(link) {
   const mt = titulo.match(/\s*-\s*R\$\s*([\d.]+(?:,\d{2})?)\s*$/);
   if (mt) { preco = num(mt[1]); titulo = titulo.slice(0, mt.index).trim(); }
   if (!preco) preco = num(meta("product:price:amount") || meta("og:price:amount"));
+  if (!preco) { const m = html.match(/itemprop=["']price["'][^>]*content=["']([\d.]+)/i) || html.match(/content=["']([\d.]+)["'][^>]*itemprop=["']price["']/i); if (m) preco = Number(m[1]); }
+  if (!preco) { const m = html.match(/"price"\s*:\s*([\d]+(?:\.\d{1,2})?)\s*,\s*"(?:currency_id|currencyId|priceCurrency)"/); if (m) preco = Number(m[1]); }
   // preço "De" visível na página (o valor riscado): aria-label="Antes: 1499 reais com 90 centavos"
   const rotulo = nome => {
     const m = html.match(new RegExp(`aria-label="${nome}:?\\s*R?\\$?\\s*([\\d.]+)\\s*reais(?:\\s*com\\s*(\\d{1,2})\\s*centavos)?`, "i"));
     return m ? Number(m[1].replace(/\./g, "")) + (m[2] ? Number(m[2]) / 100 : 0) : null;
   };
-  const agora = rotulo("Agora"), antes = rotulo("Antes");
+  const agora = rotulo("Agora") || (() => {   // 1º preço "N reais" da página que não seja o riscado
+    const m = html.match(/aria-label="(?!Antes)[^"]{0,20}?([\d.]+)\s*reais(?:\s*com\s*(\d{1,2})\s*centavos)?"/i);
+    return m ? Number(m[1].replace(/\./g, "")) + (m[2] ? Number(m[2]) / 100 : 0) : null;
+  })();
+  const antes = rotulo("Antes");
   if (agora && (!preco || Math.abs(agora - preco) / preco > 0.02)) preco = preco || agora;
   // preço "De": procura perto do código do produto na página
   let antigo = antes && preco && antes > preco && antes < preco * 6 ? antes : null, janelaInfo = "";
@@ -233,7 +239,10 @@ async function lerProdutos(env, info, lista) {
   for (const x of lista) {
     try {
       const pg = await lerPagina(`https://www.mercadolivre.com.br/p/${x.id}`);
-      if (!pg.titulo || !pg.preco) { contar(info, "páginas", false, "sem preço"); continue; }
+      if (!pg.titulo || !pg.preco) {
+        contar(info, "páginas", false, `sem preço (${pg.tamanho_html} bytes, título "${(pg.titulo || "").slice(0, 25)}", destino ${pg.final.replace(/^https?:\/\//, "").slice(0, 35)})`);
+        continue;
+      }
       contar(info, "páginas", true);
       out.push({ id: x.id, titulo: pg.titulo, preco: pg.preco, preco_antigo: pg.preco_antigo, desconto: pg.desconto,
         link: `https://www.mercadolivre.com.br/p/${x.id}`, cat: x.cat, pos: x.pos, imagem: pg.imagem, frete_gratis: false, novo: true });
