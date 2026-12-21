@@ -1,36 +1,6 @@
 {
- "ultimo_numero": 320,
+ "ultimo_numero": 322,
  "ofertas": [
-  {
-   "numero": 18,
-   "data": "2026-12-09T17:20-03:00",
-   "loja": "Shopee",
-   "titulo": "Kit Body Splash Masculino Shakan 60ml Kayrox Madeira Ouro Prata Intenso Essencias Masculino Presente",
-   "preco": 17.9,
-   "preco_antigo": 71.6,
-   "desconto": 75,
-   "nota": 4.7,
-   "vendas": 274,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-mpnwy5qdr6rn3b",
-   "link": "https://s.shopee.com.br/2BH5XccSbE",
-   "instagram": false,
-   "natal": true
-  },
-  {
-   "numero": 19,
-   "data": "2026-12-09T19:13-03:00",
-   "loja": "Mercado Livre",
-   "titulo": "Mochila Executiva de Viagem para Notebook",
-   "preco": 75.9,
-   "preco_antigo": 159.99,
-   "desconto": 53,
-   "nota": null,
-   "vendas": null,
-   "imagem": null,
-   "link": "https://meli.la/2adHTBC",
-   "instagram": false,
-   "natal": false
-  },
   {
    "numero": 20,
    "data": "2026-12-09T21:05-03:00",
@@ -5094,9 +5064,39 @@
    "link": "https://s.shopee.com.br/1BOrdjcqQP",
    "instagram": false,
    "natal": false
+  },
+  {
+   "numero": 321,
+   "data": "2026-12-21T15:47-03:00",
+   "loja": "Shopee",
+   "titulo": "GOKOCO Secador de Cabelo de Alta Velocidade Secador de Cabelo Profissional 1500W Alta Velocida de 2Minutos Secagem Rápid",
+   "preco": 199.0,
+   "preco_antigo": 497.5,
+   "desconto": 60,
+   "nota": 4.9,
+   "vendas": 1281,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-msbapxbqlh52fe",
+   "link": "https://s.shopee.com.br/8AYc36MpAy",
+   "instagram": false,
+   "natal": false
+  },
+  {
+   "numero": 322,
+   "data": "2026-12-21T15:47-03:00",
+   "loja": "Shopee",
+   "titulo": "Secador de cabelo profissional 3200W - potente e rápido, anti-frizz, cabelos saudáveis",
+   "preco": 64.99,
+   "preco_antigo": 158.51,
+   "desconto": 59,
+   "nota": 4.6,
+   "vendas": 1034,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdvv-mboxog70j1cda8",
+   "link": "https://s.shopee.com.br/5qAhGoa2Q3",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "21/12/2026 14:42",
+ "atualizado": "21/12/2026 15:47",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
@@ -5360,7 +5360,7 @@
    "ig_id": "18119580617161730"
   }
  },
- "ultima_rodada": "2026-12-21T14:42-03:00",
+ "ultima_rodada": "2026-12-21T15:47-03:00",
  "resumos": {
   "2026-12-09": true,
   "2026-12-10": true,
