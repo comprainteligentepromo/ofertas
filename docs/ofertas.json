@@ -1,24 +1,6 @@
 {
- "ultimo_numero": 310,
+ "ultimo_numero": 311,
  "ofertas": [
-  {
-   "numero": 8,
-   "data": "2026-12-09T07:58-03:00",
-   "loja": "Shopee",
-   "titulo": "Bloco de Montar Figura Desenho Animado, Brinquedo Educativo para Meninos e Meninas",
-   "preco": 4.99,
-   "preco_antigo": 124.75,
-   "desconto": 96,
-   "nota": 4.8,
-   "vendas": 1494,
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwt-ly3m9m0ntdn453",
-   "link": "https://s.shopee.com.br/8KriaW5aCA",
-   "instagram": true,
-   "natal": false,
-   "ig_em": "2026-12-09T07:58-03:00",
-   "ig_id": "17938571166143132",
-   "ig_tipo": "story"
-  },
   {
    "numero": 9,
    "data": "2026-12-09T07:58-03:00",
@@ -5103,9 +5085,24 @@
    "link": "https://s.shopee.com.br/5LEPV9Kf9K",
    "instagram": false,
    "natal": false
+  },
+  {
+   "numero": 311,
+   "data": "2026-12-21T08:08-03:00",
+   "loja": "Shopee",
+   "titulo": "Belifou Garrafa Térmica 800ml Em Inox Água Quente e Fria Para Academia Isolamento a Vácuo",
+   "preco": 28.99,
+   "preco_antigo": 99.97,
+   "desconto": 71,
+   "nota": 4.9,
+   "vendas": 543,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825bc-mqp5qe6ftzim22",
+   "link": "https://s.shopee.com.br/5VXqMedoIJ",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "20/12/2026 22:08",
+ "atualizado": "21/12/2026 08:08",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
