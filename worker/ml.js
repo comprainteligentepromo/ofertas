@@ -233,20 +233,19 @@ async function lerItens(env, info, lista) {
 }
 
 async function lerProdutos(env, info, lista) {
-  // a API não libera preço de anúncios de outros vendedores para apps não certificados,
-  // então o preço vem da página pública do produto (poucas páginas por dia)
+  // A API não libera preços de outros vendedores e as páginas bloqueiam leitura automática.
+  // Então o robô manda só o nome e o link dos mais vendidos; o preço você confere no app.
   const out = [];
   for (const x of lista) {
     try {
-      const pg = await lerPagina(`https://www.mercadolivre.com.br/p/${x.id}`);
-      if (!pg.titulo || !pg.preco) {
-        contar(info, "páginas", false, `sem preço (${pg.tamanho_html} bytes, título "${(pg.titulo || "").slice(0, 25)}", destino ${pg.final.replace(/^https?:\/\//, "").slice(0, 35)})`);
-        continue;
-      }
-      contar(info, "páginas", true);
-      out.push({ id: x.id, titulo: pg.titulo, preco: pg.preco, preco_antigo: pg.preco_antigo, desconto: pg.desconto,
-        link: `https://www.mercadolivre.com.br/p/${x.id}`, cat: x.cat, pos: x.pos, imagem: pg.imagem, frete_gratis: false, novo: true });
-    } catch (e) { contar(info, "páginas", false, e.message); }
+      const p = await mlGet(env, `/products/${x.id}`);
+      contar(info, "produtos", true);
+      if (!p.name) continue;
+      const w = p.buy_box_winner || {};
+      const preco = w.price ? Number(w.price) : null, antigo = w.original_price ? Number(w.original_price) : null;
+      out.push({ id: x.id, titulo: p.name, preco, preco_antigo: antigo, desconto: preco ? desconto(preco, antigo) : 0,
+        link: p.permalink || `https://www.mercadolivre.com.br/p/${x.id}`, cat: x.cat, pos: x.pos, novo: true });
+    } catch (e) { contar(info, "produtos", false, e.message); }
   }
   return out;
 }
@@ -254,12 +253,12 @@ async function lerProdutos(env, info, lista) {
 export async function sugestoesDoDia(env, quantidade = 10) {
   const info = { chamadas: {}, resultados: 0, comDesconto: 0, maior: 0, erros: [] };
   // o plano grátis da Cloudflare permite ~50 consultas por execução: 7 categorias por dia, em rodízio
-  const cats = Object.keys(CATEGORIAS).sort(() => Math.random() - 0.5).slice(0, 5);
+  const cats = Object.keys(CATEGORIAS).sort(() => Math.random() - 0.5).slice(0, 6);
   const ids = await maisVendidos(env, info, cats);
   const itens = [];   // anúncios de terceiros: bloqueados pela API (403)
-  const produtos = ids.filter(x => x.tipo !== "ITEM" && x.pos <= 2).slice(0, 10);
+  const produtos = ids.filter(x => x.tipo !== "ITEM" && x.pos <= 2).slice(0, 12);
   const todos = [...await lerItens(env, info, itens), ...await lerProdutos(env, info, produtos)]
-    .filter(o => o.titulo && o.preco >= 15 && o.novo && !bloqueado(o.titulo));
+    .filter(o => o.titulo && (!o.preco || o.preco >= 15) && !bloqueado(o.titulo));
   info.resultados = todos.length;
   info.comDesconto = todos.filter(o => o.desconto > 0).length;
   info.maior = Math.max(0, ...todos.map(o => o.desconto));
@@ -271,7 +270,7 @@ export async function sugestoesDoDia(env, quantidade = 10) {
   const promo = unicos.filter(o => o.desconto >= 20).sort((a, b) => pontos(b) - pontos(a))
     .filter(o => (porCat[o.cat] = (porCat[o.cat] || 0) + 1) <= 2).slice(0, quantidade);
   // 2) se faltar, completa com os mais vendidos da semana (mesmo sem desconto)
-  const alta = promo.length >= 5 ? [] : unicos.filter(o => !promo.includes(o))
+  const alta = unicos.filter(o => !promo.includes(o))
     .sort((a, b) => (a.pos - b.pos) || (b.desconto - a.desconto)).slice(0, quantidade - promo.length);
   // 3) termos mais buscados hoje (para você procurar no app)
   let termos = [];
@@ -293,6 +292,7 @@ export function textoDiagnostico(info) {
 }
 
 function linhaPreco(o) {
+  if (!o.preco) return "preço: confira no app";
   const desc = o.desconto ? ` (-${o.desconto}%)${o.desconto >= 30 ? " 🔥" : ""}` : "";
   return `R$ ${o.preco.toFixed(2).replace(".", ",")}${desc}${o.frete_gratis ? " · frete grátis" : ""}`;
 }
@@ -307,10 +307,10 @@ export function textoSugestoes({ promo, alta, termos = [] }) {
     l.push("💰 Promoções (20% ou mais):", "");
     for (const o of promo) l.push(`${++n}) ${o.titulo.slice(0, 70)}`, linhaPreco(o) + cat(o), o.link, "");
   } else {
-    l.push("Hoje não achei promoções de 20%+ entre os mais vendidos.", "");
+    l.push("O Mercado Livre não libera os preços para o robô, então confira o desconto no app antes de gerar o link.", "");
   }
   if (alta.length) {
-    l.push("📈 Mais vendidos da semana:", "");
+    l.push("📈 Mais vendidos agora:", "");
     for (const o of alta) l.push(`${++n}) ${o.titulo.slice(0, 70)}`, linhaPreco(o) + cat(o), o.link, "");
   }
   if (termos.length) {
