@@ -221,7 +221,7 @@ async function enviarSugestoesML(env, forcar = false) {
   let texto;
   try {
     const r = await ml.sugestoesDoDia(env);
-    texto = (r.promo.length || r.alta.length) ? ml.textoSugestoes(r) : "Hoje não achei nada bom no Mercado Livre 😕 Se quiser, me mande links que você encontrar.";
+    texto = (r.promo.length || r.alta.length || r.termos.length) ? ml.textoSugestoes(r) : "Hoje não achei nada bom no Mercado Livre 😕 Se quiser, me mande links que você encontrar.";
     texto += "\n" + ml.textoDiagnostico(r.info);
   } catch (e) {
     texto = /não conectado/.test(e.message)

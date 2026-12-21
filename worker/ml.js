@@ -174,40 +174,110 @@ export async function lerPagina(link) {
 }
 
 // ------------------------------------------------------------------ sugestões diárias
+// A busca por palavra (/sites/MLB/search) é bloqueada (403) para apps novos.
+// Por isso usamos as listas oficiais de MAIS VENDIDOS por categoria e lemos o preço de cada um.
+const CATEGORIAS = {
+  MLB1000: "Eletrônicos", MLB1051: "Celulares", MLB1574: "Casa e Decoração", MLB1246: "Beleza",
+  MLB1276: "Esportes e Fitness", MLB1132: "Brinquedos", MLB1648: "Informática", MLB5726: "Eletrodomésticos",
+  MLB1430: "Moda", MLB263532: "Ferramentas", MLB1384: "Bebês", MLB1071: "Pets", MLB1144: "Games",
+};
+
+function contar(info, nome, ok, erro) {
+  info.chamadas[nome] = info.chamadas[nome] || { ok: 0, erro: 0 };
+  info.chamadas[nome][ok ? "ok" : "erro"]++;
+  if (!ok && erro) info.erros.push(`${nome}: ${String(erro).replace(/^\/[^:]*: /, "").slice(0, 60)}`);
+}
+
+async function maisVendidos(env, info, cats) {
+  const ids = [];
+  for (const cat of cats) {
+    try {
+      const j = await mlGet(env, `/highlights/MLB/category/${cat}`);
+      contar(info, "mais vendidos", true);
+      for (const c of (j.content || []).slice(0, 20)) ids.push({ id: c.id, tipo: c.type, cat, pos: c.position });
+    } catch (e) { contar(info, "mais vendidos", false, e.message); }
+  }
+  return ids;
+}
+
+async function lerItens(env, info, lista) {
+  const out = [];
+  for (let i = 0; i < lista.length; i += 20) {
+    const lote = lista.slice(i, i + 20);
+    try {
+      const det = await mlGet(env, `/items?ids=${lote.map(x => x.id).join(",")}&attributes=id,title,price,original_price,permalink,thumbnail,condition,shipping,status`);
+      contar(info, "anúncios", true);
+      for (const d of det || []) {
+        const b = d.body || {};
+        if (d.code !== 200 || !b.id || b.status === "paused") continue;
+        const ref = lote.find(x => x.id === b.id) || {};
+        out.push({ id: b.id, titulo: b.title, preco: Number(b.price), preco_antigo: b.original_price ? Number(b.original_price) : null,
+          desconto: desconto(Number(b.price), b.original_price), link: b.permalink, cat: ref.cat, pos: ref.pos,
+          imagem: (b.thumbnail || "").replace("http://", "https://"), frete_gratis: !!(b.shipping && b.shipping.free_shipping),
+          novo: b.condition !== "used" });
+      }
+    } catch (e) { contar(info, "anúncios", false, e.message); }
+  }
+  return out;
+}
+
+async function lerProdutos(env, info, lista) {
+  const out = [];
+  for (const x of lista) {
+    try {
+      const p = await mlGet(env, `/products/${x.id}`);
+      contar(info, "produtos", true);
+      const w = p.buy_box_winner || {};
+      if (!w.price) continue;
+      const antigo = w.original_price ? Number(w.original_price) : null;
+      out.push({ id: x.id, titulo: p.name, preco: Number(w.price), preco_antigo: antigo, desconto: desconto(Number(w.price), antigo),
+        link: p.permalink || `https://www.mercadolivre.com.br/p/${x.id}`, cat: x.cat, pos: x.pos,
+        imagem: (p.pictures && p.pictures[0] && p.pictures[0].url) || null,
+        frete_gratis: !!(w.shipping && w.shipping.free_shipping), novo: true });
+    } catch (e) { contar(info, "produtos", false, e.message); }
+  }
+  return out;
+}
+
 export async function sugestoesDoDia(env, quantidade = 10) {
-  // 1) promoções: pelo menos 20% de desconto (as de 30%+ vêm primeiro)
-  const termos = [...BUSCAS].sort(() => Math.random() - 0.5).slice(0, 14);
-  const promo = [];
+  const info = { chamadas: {}, resultados: 0, comDesconto: 0, maior: 0, erros: [] };
+  // o plano grátis da Cloudflare permite ~50 consultas por execução: 7 categorias por dia, em rodízio
+  const cats = Object.keys(CATEGORIAS).sort(() => Math.random() - 0.5).slice(0, 7);
+  const ids = await maisVendidos(env, info, cats);
+  const itens = ids.filter(x => x.tipo === "ITEM");
+  const produtos = ids.filter(x => x.tipo !== "ITEM").sort((a, b) => a.pos - b.pos).slice(0, 22);
+  const todos = [...await lerItens(env, info, itens), ...await lerProdutos(env, info, produtos)]
+    .filter(o => o.titulo && o.preco >= 15 && o.novo && !bloqueado(o.titulo));
+  info.resultados = todos.length;
+  info.comDesconto = todos.filter(o => o.desconto > 0).length;
+  info.maior = Math.max(0, ...todos.map(o => o.desconto));
   const vistos = new Set();
-  const info = { buscas: 0, resultados: 0, comDesconto: 0, maior: 0, erros: [] };
+  const unicos = todos.filter(o => { const k = o.titulo.slice(0, 30).toLowerCase(); if (vistos.has(k)) return false; vistos.add(k); return true; });
   const pontos = o => o.desconto + (o.desconto >= 30 ? 20 : 0) + (o.frete_gratis ? 5 : 0);
-  for (const t of termos) {
-    let lista = [];
-    try { lista = await buscar(env, t, 30, info); } catch (e) { console.log("ml busca", t, e.message); continue; }
-    const melhor = lista
-      .filter(o => !bloqueado(o.titulo) && o.novo && o.desconto >= 20 && o.preco >= 15 && !vistos.has(o.id))
-      .sort((a, b) => pontos(b) - pontos(a))[0];
-    if (melhor) { vistos.add(melhor.id); promo.push(melhor); }
-    if (promo.length >= quantidade) break;
-  }
-  promo.sort((a, b) => pontos(b) - pontos(a));
-  // 2) poucas promoções? completa com os produtos mais buscados da semana
-  const alta = [];
-  let tendencias = [];
-  if (promo.length < 5) {
-    try { tendencias = await mlGet(env, "/trends/MLB"); } catch (e) { info.erros.push("tendências: " + e.message.slice(0, 100)); }
-    for (const tr of (tendencias || []).slice(0, 20)) {
-      const termo = tr.keyword || "";
-      if (!termo || bloqueado(termo)) continue;
-      let lista = [];
-      try { lista = await buscar(env, termo, 10); } catch (e) { continue; }
-      const o = lista.find(x => !bloqueado(x.titulo) && x.novo && x.preco >= 15 && !vistos.has(x.id));
-      if (o) { vistos.add(o.id); alta.push({ ...o, busca: termo }); }
-      if (promo.length + alta.length >= quantidade) break;
-    }
-  }
-  info.tendencias = (tendencias || []).length;
-  return { promo, alta, info };
+  // 1) promoções de 20%+ (30%+ primeiro), no máximo 2 por categoria para variar
+  const porCat = {};
+  const promo = unicos.filter(o => o.desconto >= 20).sort((a, b) => pontos(b) - pontos(a))
+    .filter(o => (porCat[o.cat] = (porCat[o.cat] || 0) + 1) <= 2).slice(0, quantidade);
+  // 2) se faltar, completa com os mais vendidos da semana (mesmo sem desconto)
+  const alta = promo.length >= 5 ? [] : unicos.filter(o => !promo.includes(o))
+    .sort((a, b) => (a.pos - b.pos) || (b.desconto - a.desconto)).slice(0, quantidade - promo.length);
+  // 3) termos mais buscados hoje (para você procurar no app)
+  let termos = [];
+  try {
+    const t = await mlGet(env, "/trends/MLB");
+    contar(info, "em alta", true);
+    termos = (t || []).map(x => x.keyword).filter(k => k && !bloqueado(k)).slice(0, 8);
+  } catch (e) { contar(info, "em alta", false, e.message); }
+  for (const o of [...promo, ...alta]) o.categoria = CATEGORIAS[o.cat] || "";
+  return { promo, alta, termos, info };
+}
+
+export function textoDiagnostico(info) {
+  if (!info) return "";
+  const ch = Object.entries(info.chamadas || {}).map(([k, v]) => `${k} ${v.ok} ok${v.erro ? `/${v.erro} erro` : ""}`).join(", ");
+  const e = [...new Set(info.erros)].slice(0, 3);
+  return `\n🔧 Diagnóstico: ${ch || "nenhuma consulta"}; ${info.resultados} produtos lidos, ${info.comDesconto} com desconto (maior: ${info.maior}%)` +
+    (e.length ? `\nErros: ${e.join(" | ")}` : "");
 }
 
 function linhaPreco(o) {
@@ -223,22 +293,26 @@ export function textoDiagnostico(info) {
     (e.length ? `\nErros: ${e.join(" | ")}` : "");
 }
 
-export function textoSugestoes({ promo, alta }) {
+export function textoSugestoes({ promo, alta, termos = [] }) {
   const hoje = new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sao_Paulo", day: "2-digit", month: "2-digit" });
   const l = [`🛒 Achados do Mercado Livre (${hoje})`, ""];
   let n = 0;
+  const cat = o => o.categoria ? ` · ${o.categoria}` : "";
   if (promo.length) {
     l.push("💰 Promoções (20% ou mais):", "");
-    for (const o of promo) { l.push(`${++n}) ${o.titulo.slice(0, 70)}`, linhaPreco(o), o.link, ""); }
+    for (const o of promo) l.push(`${++n}) ${o.titulo.slice(0, 70)}`, linhaPreco(o) + cat(o), o.link, "");
   } else {
-    l.push("Hoje não achei promoções fortes (20%+).", "");
+    l.push("Hoje não achei promoções de 20%+ entre os mais vendidos.", "");
   }
   if (alta.length) {
-    l.push("📈 Mais buscados da semana:", "");
-    for (const o of alta) { l.push(`${++n}) ${o.titulo.slice(0, 70)}`, `${linhaPreco(o)} · busca: "${o.busca}"`, o.link, ""); }
+    l.push("📈 Mais vendidos da semana:", "");
+    for (const o of alta) l.push(`${++n}) ${o.titulo.slice(0, 70)}`, linhaPreco(o) + cat(o), o.link, "");
+  }
+  if (termos.length) {
+    l.push("🔎 Mais buscados hoje (vale procurar no app):");
+    l.push(termos.map(t => `• ${t}`).join("\n"), "");
   }
   l.push("👉 Gere o link de afiliado dos que você gostar e cole aqui (pode mandar todos de uma vez).");
-  l.push("Também vale mandar link de qualquer outro produto do Mercado Livre que você achar.");
   return l.join("\n");
 }
 
