@@ -7,6 +7,7 @@ Uso:
 import csv
 import json
 import os
+import subprocess
 import random
 import sys
 import time
@@ -377,7 +378,9 @@ def postar_reel(cfg: dict) -> bool:
         for n in numeros:
             vitrine.marcar_instagram(n, media_id, "reel")
         print(f"Instagram: Reel '{tipo}' publicado com as ofertas {numeros}")
-        alerta.enviar_video(RAIZ / rel, "🎬 Reel de hoje para repostar no TikTok. Legenda pronta:\n\n"
+        mudo = RAIZ / "reel-tiktok-sem-musica.mp4"   # sem trilha: no TikTok você escolhe um som em alta
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(RAIZ / rel), "-c:v", "copy", "-an", str(mudo)], check=False)
+        alerta.enviar_video(mudo if mudo.exists() else RAIZ / rel, "🎬 Reel de hoje para repostar no TikTok. Legenda pronta:\n\n"
                             + reels.legenda_tiktok(tipo, itens, numeros))
         return True
     except Exception:
