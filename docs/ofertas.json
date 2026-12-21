@@ -1,24 +1,6 @@
 {
- "ultimo_numero": 313,
+ "ultimo_numero": 314,
  "ofertas": [
-  {
-   "numero": 11,
-   "data": "2026-12-09T12:27-03:00",
-   "loja": "Shopee",
-   "titulo": "Figure de Bloco de Montar Desenho Animado, Kit de Coleção para Desenvolvimento Infantil - Menina e Menino",
-   "preco": 4.98,
-   "preco_antigo": 124.5,
-   "desconto": 96,
-   "nota": 4.8,
-   "vendas": 344,
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdvs-ly3l260gjr74e5",
-   "link": "https://s.shopee.com.br/907Pg9m6lJ",
-   "instagram": true,
-   "natal": false,
-   "ig_em": "2026-12-09T12:29-03:00",
-   "ig_id": "17927279766222359",
-   "ig_tipo": "reel"
-  },
   {
    "numero": 12,
    "data": "2026-12-09T12:27-03:00",
@@ -5103,9 +5085,24 @@
    "link": "https://s.shopee.com.br/1qeY42cURG",
    "instagram": false,
    "natal": false
+  },
+  {
+   "numero": 314,
+   "data": "2026-12-21T09:57-03:00",
+   "loja": "Shopee",
+   "titulo": "Mochila de Viagem Masculina e Feminina Impermeável e Reforçada com Compartimento para Notebook",
+   "preco": 79.98,
+   "preco_antigo": 296.22,
+   "desconto": 73,
+   "nota": 4.9,
+   "vendas": 3395,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lt-mqlaz28gmeps37",
+   "link": "https://s.shopee.com.br/W9AWyxvkO",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "21/12/2026 09:08",
+ "atualizado": "21/12/2026 09:57",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
@@ -5369,7 +5366,7 @@
    "ig_id": "18119580617161730"
   }
  },
- "ultima_rodada": "2026-12-21T09:08-03:00",
+ "ultima_rodada": "2026-12-21T09:57-03:00",
  "resumos": {
   "2026-12-09": true,
   "2026-12-10": true,
