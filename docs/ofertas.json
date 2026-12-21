@@ -1,24 +1,6 @@
 {
- "ultimo_numero": 314,
+ "ultimo_numero": 315,
  "ofertas": [
-  {
-   "numero": 12,
-   "data": "2026-12-09T12:27-03:00",
-   "loja": "Shopee",
-   "titulo": "Watersy Garrafa Térmica 17oz/510ml a Vácuo Inox 18/8 Antivazamento Portátil para Café Chá Água",
-   "preco": 22.39,
-   "preco_antigo": 89.56,
-   "desconto": 75,
-   "nota": 4.9,
-   "vendas": 2138,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mvfqhm987uv480",
-   "link": "https://s.shopee.com.br/7AflUnF5OW",
-   "instagram": true,
-   "natal": false,
-   "ig_em": "2026-12-09T12:29-03:00",
-   "ig_id": "17927279766222359",
-   "ig_tipo": "reel"
-  },
   {
    "numero": 13,
    "data": "2026-12-09T12:27-03:00",
@@ -5100,9 +5082,24 @@
    "link": "https://s.shopee.com.br/W9AWyxvkO",
    "instagram": false,
    "natal": false
+  },
+  {
+   "numero": 315,
+   "data": "2026-12-21T11:00-03:00",
+   "loja": "Shopee",
+   "titulo": "Tênis Feminino Esportivo Academia Treino Caminhada Corrida Envio Rápido",
+   "preco": 39.95,
+   "preco_antigo": 110.97,
+   "desconto": 64,
+   "nota": 4.9,
+   "vendas": 4546,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mq94rs8p9d6q4b",
+   "link": "https://s.shopee.com.br/1qeYBlyRpG",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "21/12/2026 09:57",
+ "atualizado": "21/12/2026 11:00",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
