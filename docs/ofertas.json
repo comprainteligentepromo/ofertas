@@ -1,39 +1,6 @@
 {
- "ultimo_numero": 318,
+ "ultimo_numero": 320,
  "ofertas": [
-  {
-   "numero": 16,
-   "data": "2026-12-09T13:46-03:00",
-   "loja": "Shopee",
-   "titulo": "ROMANTIC CROWN Mochila de Viagem Expansível, Bolsa Executiva Notebook Masculina e Feminina Trabalho,Grande,Reforçada",
-   "preco": 99.98,
-   "preco_antigo": 714.14,
-   "desconto": 86,
-   "nota": 5.0,
-   "vendas": 4578,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mu7g0m7pk9vl21",
-   "link": "https://s.shopee.com.br/9AQpxxO7VP",
-   "instagram": true,
-   "natal": false,
-   "ig_em": "2026-12-09T15:21-03:00",
-   "ig_id": "18143189581727135",
-   "ig_tipo": "story"
-  },
-  {
-   "numero": 17,
-   "data": "2026-12-09T13:46-03:00",
-   "loja": "Mercado Livre",
-   "titulo": "Parafusadeira 21V + Esmerilhadeira 780W + 40 Soquetes Black Tools",
-   "preco": 299.9,
-   "preco_antigo": 459.9,
-   "desconto": 35,
-   "nota": null,
-   "vendas": null,
-   "imagem": null,
-   "link": "https://meli.la/2wB9fXX",
-   "instagram": false,
-   "natal": false
-  },
   {
    "numero": 18,
    "data": "2026-12-09T17:20-03:00",
@@ -5094,9 +5061,39 @@
    "link": "https://s.shopee.com.br/7VIv7etJmy",
    "instagram": false,
    "natal": false
+  },
+  {
+   "numero": 319,
+   "data": "2026-12-21T14:41-03:00",
+   "loja": "Shopee",
+   "titulo": "Cozedor De Ovos Portátil Elétrico Cozinha A Vapor 110v/220v",
+   "preco": 29.98,
+   "preco_antigo": 99.93,
+   "desconto": 70,
+   "nota": 4.9,
+   "vendas": 7085,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbxi2wd1amvtfc",
+   "link": "https://s.shopee.com.br/9AR9AR47w8",
+   "instagram": false,
+   "natal": false
+  },
+  {
+   "numero": 320,
+   "data": "2026-12-21T14:41-03:00",
+   "loja": "Shopee",
+   "titulo": "Cozedor de Ovos Elétrico Portátil Cozinha à Vapor 110V/220V Cores disponíveis （Branco Azul Rosa Amarelo）",
+   "preco": 30.98,
+   "preco_antigo": 99.94,
+   "desconto": 69,
+   "nota": 4.9,
+   "vendas": 5117,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfytb2po8gzk07",
+   "link": "https://s.shopee.com.br/1BOrdjcqQP",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "21/12/2026 13:48",
+ "atualizado": "21/12/2026 14:41",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
