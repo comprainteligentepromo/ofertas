@@ -240,3 +240,16 @@ def legenda(tipo: str, itens: list[dict], numeros: list[int]) -> str:
                "#achadinhos #achadinhosshopee #reels #promoção #ofertas #compraInteligente"
                + {"natal": " #presentedenatal #amigosecreto", "tendencias": " #bobbiegoods #canetapuff"}.get(tipo, "")]
     return "\n".join(linhas)
+
+
+def legenda_tiktok(tipo: str, itens: list[dict], numeros: list[int]) -> str:
+    """Legenda para repostar no TikTok: lá o link na legenda não é clicável, então aponta para o perfil."""
+    titulos = {"natal": "Presentes de Natal com desconto 🎄", "ate50": "Achadinhos baratinhos 💸",
+               "tendencias": "Em alta e com desconto 🔥"}
+    l = [titulos.get(tipo, "Achados com desconto 🔥"), ""]
+    for n, o in zip(numeros, itens):
+        l.append(f"#{n} · {o['titulo'][:45]}")
+    l += ["", "Os links estão no perfil (vitrine e canal no Telegram), é só procurar pelo número.",
+          "Links de afiliado. Preço e estoque podem mudar.", "",
+          "#achadinhos #promoção #shopee #ofertas #compraInteligente"]
+    return "\n".join(l)

@@ -377,6 +377,8 @@ def postar_reel(cfg: dict) -> bool:
         for n in numeros:
             vitrine.marcar_instagram(n, media_id, "reel")
         print(f"Instagram: Reel '{tipo}' publicado com as ofertas {numeros}")
+        alerta.enviar_video(RAIZ / rel, "🎬 Reel de hoje para repostar no TikTok. Legenda pronta:\n\n"
+                            + reels.legenda_tiktok(tipo, itens, numeros))
         return True
     except Exception:
         print("[erro] Reel falhou")

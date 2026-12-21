@@ -99,3 +99,20 @@ def resumo_do_dia(cfg: dict) -> None:
     avisar("\n".join(linhas))
     dados.setdefault("resumos", {})[hoje] = True
     vitrine.salvar(dados)
+
+
+def enviar_video(caminho, legenda: str) -> None:
+    """Manda o vídeo no privado do André (para ele repostar no TikTok)."""
+    chat = (os.environ.get("TELEGRAM_ADMIN") or "").strip()
+    token = (os.environ.get("TELEGRAM_TOKEN") or "").strip()
+    if not chat or not token:
+        return
+    try:
+        with open(caminho, "rb") as f:
+            r = requests.post(f"https://api.telegram.org/bot{token}/sendVideo",
+                              data={"chat_id": chat, "caption": legenda[:1000], "supports_streaming": "true"},
+                              files={"video": ("reel.mp4", f, "video/mp4")}, timeout=120)
+        if not r.ok:
+            print(f"[alerta] vídeo não enviado: {r.text[:200]}")
+    except Exception as e:
+        print(f"[alerta] não consegui enviar o vídeo: {e}")
