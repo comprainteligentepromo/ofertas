@@ -29,8 +29,9 @@ def capa(t1: str, t2: str, n: int) -> Image.Image:
 def item_base(o: dict, pos: int, total: int) -> Image.Image:
     img = gradiente(W, H).convert("RGBA")
     d = ImageDraw.Draw(img)
-    d.rounded_rectangle((60, 90, 300, 170), 40, fill=AZUL)
-    d.text((180, 130), f"{pos}/{total}", font=fonte("Bold", 40), fill=AMARELO, anchor="mm")
+    if total > 1:
+        d.rounded_rectangle((60, 90, 300, 170), 40, fill=AZUL)
+        d.text((180, 130), f"{pos}/{total}", font=fonte("Bold", 40), fill=AMARELO, anchor="mm")
     if o.get("selo"):
         ft = fonte("Bold", 38); tw = d.textlength(o["selo"], font=ft)
         d.rounded_rectangle((W - 60 - tw - 60, 90, W - 60, 170), 40, fill=BRANCO)
@@ -89,3 +90,42 @@ if __name__ == "__main__":
     for v in cfg:
         gerar(v["t1"], v["t2"], v["itens"], Path(v["saida"]))
         print("ok", v["saida"])
+
+
+def gerar_um(o: dict, t1: str, t2: str, destino: Path) -> Path:
+    """Vídeo de UM produto (contas novas do TikTok Shop só marcam 1 produto por vídeo), sem música."""
+    import subprocess
+    FPS = reels.FPS
+
+    def capa1():
+        img = gradiente(W, H).convert("RGBA"); reels._logo(img); d = ImageDraw.Draw(img)
+        d.rounded_rectangle((W / 2 - 300, 420, W / 2 + 300, 510), 45, fill=AZUL)
+        d.text((W / 2, 465), "ACHADO DO TIKTOK SHOP", font=fonte("Bold", 36), fill=AMARELO, anchor="mm")
+        d.text((W / 2, 720), t1, font=fonte("ExtraBold", 92), fill=BRANCO, anchor="mm")
+        d.text((W / 2, 850), t2, font=fonte("ExtraBold", 60), fill=AMARELO, anchor="mm")
+        reels._brilho(d, 880, 620, 60); reels._brilho(d, 190, 980, 36)
+        return img.convert("RGB")
+
+    def fim1():
+        img = gradiente(W, H).convert("RGBA"); reels._logo(img, 200); d = ImageDraw.Draw(img)
+        d.rounded_rectangle((90, 600, W - 90, 800), 100, fill=BRANCO)
+        d.text((W / 2, 670), "Toque na sacolinha", font=fonte("ExtraBold", 74), fill=AZUL, anchor="mm")
+        d.text((W / 2, 745), "preço e cupons atualizados lá", font=fonte("SemiBold", 40), fill=AZUL, anchor="mm")
+        d.text((W / 2, 1000), "Siga pra ver um achado", font=fonte("Bold", 52), fill=BRANCO, anchor="mm")
+        d.text((W / 2, 1070), "novo todo dia", font=fonte("Bold", 52), fill=BRANCO, anchor="mm")
+        d.text((W / 2, 1800), "Link de afiliado. Preço e estoque podem mudar.", font=fonte("Medium", 30), fill=(255, 230, 225), anchor="mm")
+        return img.convert("RGB")
+
+    q = [capa1()] * int(1.6 * FPS)
+    base, foto = item_base(o, 1, 1), Image.open(o["foto"]).convert("RGB")
+    n = int(6 * FPS)
+    q += [reels.item_quadro(base, foto, j / n) for j in range(n)]
+    q += [fim1()] * int(2.4 * FPS)
+    p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
+                          "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "24",
+                          "-pix_fmt", "yuv420p", "-movflags", "+faststart", str(destino)], stdin=subprocess.PIPE)
+    for x in q:
+        p.stdin.write(x.tobytes())
+    p.stdin.close()
+    assert p.wait() == 0
+    return destino
