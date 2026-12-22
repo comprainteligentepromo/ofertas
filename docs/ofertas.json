@@ -1,24 +1,6 @@
 {
- "ultimo_numero": 328,
+ "ultimo_numero": 329,
  "ofertas": [
-  {
-   "numero": 26,
-   "data": "2026-12-10T08:08-03:00",
-   "loja": "Shopee",
-   "titulo": "Jogo de Lençol 400 fios Toque Suave e Acetinado Berço Solteiro Casal Queen King 02 e 03 Peças",
-   "preco": 15.89,
-   "preco_antigo": 158.9,
-   "desconto": 90,
-   "nota": 4.8,
-   "vendas": 16637,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m82atd2bm5f53a",
-   "link": "https://s.shopee.com.br/AAJONSM1BQ",
-   "instagram": true,
-   "natal": false,
-   "ig_em": "2026-12-10T08:08-03:00",
-   "ig_id": "18111990083205115",
-   "ig_tipo": "story"
-  },
   {
    "numero": 27,
    "data": "2026-12-10T09:08-03:00",
@@ -5100,9 +5082,24 @@
    "link": "https://s.shopee.com.br/9V40iwjsRW",
    "instagram": false,
    "natal": false
+  },
+  {
+   "numero": 329,
+   "data": "2026-12-22T09:08-03:00",
+   "loja": "Shopee",
+   "titulo": "Pasta Sanfonada Com 12 Divisórias ou Pasta Prancheta Tamanho A4 Escritório Escolar",
+   "preco": 11.89,
+   "preco_antigo": 41.0,
+   "desconto": 71,
+   "nota": 4.9,
+   "vendas": 6280,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m3njv00ndrugd2",
+   "link": "https://s.shopee.com.br/BWLfsn8KF",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "22/12/2026 08:09",
+ "atualizado": "22/12/2026 09:08",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
