@@ -1,24 +1,6 @@
 {
- "ultimo_numero": 331,
+ "ultimo_numero": 332,
  "ofertas": [
-  {
-   "numero": 29,
-   "data": "2026-12-10T10:08-03:00",
-   "loja": "Shopee",
-   "titulo": "1/2/3/4 Suportes Organizadores De Metal Para Banheiro E Cozinha Rack De Parede Prateleira Porta Shampoo",
-   "preco": 10.58,
-   "preco_antigo": 96.18,
-   "desconto": 89,
-   "nota": 4.8,
-   "vendas": 5589,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-mpf8btxmai2u62",
-   "link": "https://s.shopee.com.br/9V3hiS7ru5",
-   "instagram": true,
-   "natal": false,
-   "ig_em": "2026-12-10T10:08-03:00",
-   "ig_id": "17935679199167545",
-   "ig_tipo": "story"
-  },
   {
    "numero": 30,
    "data": "2026-12-10T11:07-03:00",
@@ -5100,9 +5082,24 @@
    "link": "https://s.shopee.com.br/4qIBM86HEU",
    "instagram": false,
    "natal": false
+  },
+  {
+   "numero": 332,
+   "data": "2026-12-22T11:51-03:00",
+   "loja": "Shopee",
+   "titulo": "GOKOCO Escova Secadora 7 Em 1 GD032 Conjunto De Secador De Cabelo Multifuncional De Alta Velocidade  Para Alisar Enrolar",
+   "preco": 589.0,
+   "preco_antigo": 1308.89,
+   "desconto": 55,
+   "nota": 4.9,
+   "vendas": 1920,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-msbaticu1ix02e",
+   "link": "https://s.shopee.com.br/AUwYA4F5ou",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "22/12/2026 11:00",
+ "atualizado": "22/12/2026 11:51",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
@@ -5366,7 +5363,7 @@
    "ig_id": "18119580617161730"
   }
  },
- "ultima_rodada": "2026-12-22T11:00-03:00",
+ "ultima_rodada": "2026-12-22T11:51-03:00",
  "resumos": {
   "2026-12-09": true,
   "2026-12-10": true,
