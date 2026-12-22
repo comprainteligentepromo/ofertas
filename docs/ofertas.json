@@ -1,39 +1,6 @@
 {
- "ultimo_numero": 341,
+ "ultimo_numero": 343,
  "ofertas": [
-  {
-   "numero": 39,
-   "data": "2026-12-10T15:08-03:00",
-   "loja": "Shopee",
-   "titulo": "Garrafa Térmica WATERSY 500ml - 48h Frio! Perfeita para Academia, Futebol e Dia a Dia⚽🏋️",
-   "preco": 27.98,
-   "preco_antigo": 116.58,
-   "desconto": 76,
-   "nota": 5.0,
-   "vendas": 5520,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-msl12l6zbq4k5a",
-   "link": "https://s.shopee.com.br/60Tpc7fmYB",
-   "instagram": true,
-   "natal": true,
-   "ig_em": "2026-12-10T15:08-03:00",
-   "ig_id": "18162484729516325",
-   "ig_tipo": "story"
-  },
-  {
-   "numero": 40,
-   "data": "2026-12-10T15:08-03:00",
-   "loja": "Mercado Livre",
-   "titulo": "Kit 4 Baby Dolls Pijama Feminino Estampado",
-   "preco": 48.01,
-   "preco_antigo": 120.0,
-   "desconto": 60,
-   "nota": null,
-   "vendas": null,
-   "imagem": null,
-   "link": "https://meli.la/2eYZV2p",
-   "instagram": false,
-   "natal": false
-  },
   {
    "numero": 41,
    "data": "2026-12-10T16:08-03:00",
@@ -5094,9 +5061,39 @@
    "link": "https://s.shopee.com.br/8AYdZdDXLC",
    "instagram": false,
    "natal": false
+  },
+  {
+   "numero": 342,
+   "data": "2026-12-22T15:49-03:00",
+   "loja": "Shopee",
+   "titulo": "Kit 6 Ponta Bits Magnéticas K5 Ph2 Philips Alta Dureza e RImpactos Para Chaves Elétricas",
+   "preco": 18.49,
+   "preco_antigo": 97.32,
+   "desconto": 81,
+   "nota": 4.9,
+   "vendas": 9805,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-ml7mqp1vun7q8b",
+   "link": "https://s.shopee.com.br/60U949jTVd",
+   "instagram": false,
+   "natal": false
+  },
+  {
+   "numero": 343,
+   "data": "2026-12-22T15:49-03:00",
+   "loja": "Shopee",
+   "titulo": "40 Peças / 46 Peças Jogo De Chave Catraca Caixa De Ferramentas para Reparo de Carros / Conjuntos de Chaves",
+   "preco": 28.99,
+   "preco_antigo": 87.85,
+   "desconto": 67,
+   "nota": 4.8,
+   "vendas": 14155,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mqt86n8incape7",
+   "link": "https://s.shopee.com.br/5qAirqoN7J",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "22/12/2026 14:43",
+ "atualizado": "22/12/2026 15:49",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
