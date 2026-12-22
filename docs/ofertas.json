@@ -1,21 +1,6 @@
 {
- "ultimo_numero": 343,
+ "ultimo_numero": 344,
  "ofertas": [
-  {
-   "numero": 41,
-   "data": "2026-12-10T16:08-03:00",
-   "loja": "Shopee",
-   "titulo": "Garrafa Térmica Portátil de 350/600/800ml em Aço Inoxidável 304---Miranda",
-   "preco": 27.48,
-   "preco_antigo": 101.78,
-   "desconto": 73,
-   "nota": 4.9,
-   "vendas": 2046,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mm7gd5k50p34b7",
-   "link": "https://s.shopee.com.br/1W1QFqwugd",
-   "instagram": false,
-   "natal": true
-  },
   {
    "numero": 42,
    "data": "2026-12-10T16:08-03:00",
@@ -5094,9 +5079,24 @@
    "link": "https://s.shopee.com.br/5qAirqoN7J",
    "instagram": false,
    "natal": false
+  },
+  {
+   "numero": 344,
+   "data": "2026-12-22T17:42-03:00",
+   "loja": "Shopee",
+   "titulo": "Chaleira Elétrica Inox 1,8 e 2 Litros Desligamento Automático Aquecimento Rápido",
+   "preco": 39.9,
+   "preco_antigo": 120.91,
+   "desconto": 67,
+   "nota": 4.8,
+   "vendas": 8012,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8261k-mltp4id6gky01b",
+   "link": "https://s.shopee.com.br/1W1jpfhUM1",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "22/12/2026 16:49",
+ "atualizado": "22/12/2026 17:42",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
