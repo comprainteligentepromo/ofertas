@@ -1,36 +1,6 @@
 {
- "ultimo_numero": 326,
+ "ultimo_numero": 328,
  "ofertas": [
-  {
-   "numero": 24,
-   "data": "2026-12-09T22:08-03:00",
-   "loja": "Shopee",
-   "titulo": "Kit 100 Forma de airfryer descartavel antiaderente de papel cozinha quadrado fritadeira cozimento",
-   "preco": 16.99,
-   "preco_antigo": 70.79,
-   "desconto": 76,
-   "nota": 4.7,
-   "vendas": 3296,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l5-mvhiu678rkea1f",
-   "link": "https://s.shopee.com.br/4Vf0xngcTE",
-   "instagram": false,
-   "natal": false
-  },
-  {
-   "numero": 25,
-   "data": "2026-12-09T22:08-03:00",
-   "loja": "Mercado Livre",
-   "titulo": "Fone Anker Soundcore P30i",
-   "preco": 189.0,
-   "preco_antigo": 389.0,
-   "desconto": 51,
-   "nota": null,
-   "vendas": null,
-   "imagem": null,
-   "link": "https://meli.la/2kPxjga",
-   "instagram": false,
-   "natal": false
-  },
   {
    "numero": 26,
    "data": "2026-12-10T08:08-03:00",
@@ -5097,9 +5067,39 @@
    "link": "https://s.shopee.com.br/1gL8Qz9ZWK",
    "instagram": false,
    "natal": false
+  },
+  {
+   "numero": 327,
+   "data": "2026-12-22T08:08-03:00",
+   "loja": "Shopee",
+   "titulo": "ESSÊNCIAS 20ML + UMIDIFICADOR | AROMAS PARA CASA | PERFUME AMBIENTE",
+   "preco": 29.99,
+   "preco_antigo": 99.97,
+   "desconto": 70,
+   "nota": 4.8,
+   "vendas": 1760,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mo6vrynq8i6a41",
+   "link": "https://s.shopee.com.br/9fNQvFeQjl",
+   "instagram": false,
+   "natal": false
+  },
+  {
+   "numero": 328,
+   "data": "2026-12-22T08:08-03:00",
+   "loja": "Shopee",
+   "titulo": "BODY SPLASH FEMININO ARABE AYRA 100ML - PRIMACIAL PERFUME FLORAL",
+   "preco": 17.7,
+   "preco_antigo": 40.23,
+   "desconto": 56,
+   "nota": 4.8,
+   "vendas": 12730,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mukoqlfdn280c5",
+   "link": "https://s.shopee.com.br/9V40iwjsRW",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "21/12/2026 22:58",
+ "atualizado": "22/12/2026 08:08",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
