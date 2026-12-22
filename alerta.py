@@ -1,5 +1,6 @@
 """Avisos para o André no Telegram (chat particular com o bot): erros e resumo do dia."""
 import os
+import time
 
 import requests
 
@@ -87,6 +88,15 @@ def resumo_do_dia(cfg: dict) -> None:
     hist_m[hoje] = m
     linhas.insert(1, f"👥 Instagram: {_variacao(m.get('ig_seguidores'), ant.get('ig_seguidores'))} seguidores")
     linhas.insert(2, f"📲 Telegram: {_variacao(m.get('tg_membros'), ant.get('tg_membros'))} membros")
+    tt = tiktok_resumo()
+    if tt and tt.get("perfil"):
+        m["tt_seguidores"] = tt["perfil"].get("follower_count")
+        linhas.insert(3, f"🎵 TikTok: {_variacao(m.get('tt_seguidores'), ant.get('tt_seguidores'))} seguidores")
+        vids = [v for v in tt.get("videos", []) if v.get("criado") and time.time() - v["criado"] < 3 * 86400]
+        if vids:
+            linhas.append("🎬 TikTok, vídeos dos últimos 3 dias:")
+            for v in sorted(vids, key=lambda x: -(x.get("views") or 0))[:6]:
+                linhas.append(f"  • {v['views'] or 0} views · {v['curtidas'] or 0} curtidas · {v['comentarios'] or 0} coment. · {v['titulo'][:40]}")
     alertas = []
     if tg < meta_tg * 0.5:
         alertas.append("poucas ofertas no Telegram")
@@ -116,3 +126,23 @@ def enviar_video(caminho, legenda: str) -> None:
             print(f"[alerta] vídeo não enviado: {r.text[:200]}")
     except Exception as e:
         print(f"[alerta] não consegui enviar o vídeo: {e}")
+
+
+def tiktok_resumo():
+    """Números do TikTok guardados no robô da Cloudflare (se o TikTok estiver conectado)."""
+    token = (os.environ.get("TELEGRAM_TOKEN") or "").strip()
+    if not token:
+        return None
+    import hashlib
+    chave = hashlib.sha256(("tiktok-" + token).encode()).hexdigest()[:40]
+    try:
+        r = requests.get("https://comprainteligente-robo.andrecaetanodeandrade.workers.dev/tiktok/resumo",
+                         params={"chave": chave}, timeout=25)
+        j = r.json()
+        if j.get("erro"):
+            print(f"[tiktok] {j['erro']}")
+            return None
+        return j
+    except Exception as e:
+        print(f"[tiktok] não consegui ler: {e}")
+        return None

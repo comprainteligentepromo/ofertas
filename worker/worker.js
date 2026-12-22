@@ -15,6 +15,7 @@
  */
 
 import * as ml from "./ml.js";
+import * as tt from "./tiktok.js";
 import { bloqueado } from "./filtro.js";
 
 const GRAPH = "https://graph.facebook.com/v22.0";
@@ -58,6 +59,23 @@ export default {
       return new Response(`<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width">` +
         `<body style="font-family:sans-serif;padding:40px;text-align:center"><h2>${msg}</h2></body>`,
         { headers: { "Content-Type": "text/html; charset=utf-8" } });
+    }
+    if (url.pathname === "/tiktok/conectar") {
+      if (!env.TIKTOK_CLIENT_KEY) return new Response("TikTok ainda não configurado", { status: 503 });
+      return Response.redirect(await tt.linkAutorizacao(env), 302);
+    }
+    if (url.pathname === "/tiktok/callback") {
+      let msg;
+      try { await tt.trocarCodigo(env, url.searchParams.get("code"), url.searchParams.get("state")); msg = "✅ TikTok conectado ao Compra Inteligente! Pode fechar esta página."; }
+      catch (e) { msg = "❌ Não deu certo: " + e.message; }
+      return new Response(`<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width">` +
+        `<body style="font-family:sans-serif;padding:40px;text-align:center"><h2>${msg}</h2></body>`,
+        { headers: { "Content-Type": "text/html; charset=utf-8" } });
+    }
+    if (url.pathname === "/tiktok/resumo") {
+      const chave = (await sha256hex("tiktok-" + (env.TELEGRAM_TOKEN || "").trim())).slice(0, 40);
+      if (!env.TELEGRAM_TOKEN || url.searchParams.get("chave") !== chave) return new Response("não autorizado", { status: 401 });
+      try { return Response.json(await tt.resumo(env)); } catch (e) { return Response.json({ erro: e.message }); }
     }
     if (url.pathname.startsWith("/ml/fila")) {
       const chave = (await sha256hex("fila-" + (env.TELEGRAM_TOKEN || "").trim())).slice(0, 40);
