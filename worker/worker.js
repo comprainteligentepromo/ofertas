@@ -112,6 +112,10 @@ export default {
   async scheduled(evt, env, ctx) {
     if (evt.cron === CRON_TELEGRAM) {
       ctx.waitUntil(lerTelegram(env).catch(e => console.log("erro ao ler telegram", e.message)));
+      ctx.waitUntil((async () => {
+        const r = await ml.lerPendentes(env);
+        if (r && env.TELEGRAM_ADMIN) await tg(env, "sendMessage", { chat_id: String(env.TELEGRAM_ADMIN).trim(), text: r, disable_web_page_preview: true });
+      })().catch(e => console.log("pendentes ml", e.message)));
       return;
     }
     if (evt.cron === CRON_BOT) {

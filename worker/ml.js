@@ -341,23 +341,26 @@ export async function removerDaFila(env, ids) {
 }
 
 /** Trata a mensagem do André com links de afiliado. Retorna o texto de resposta. */
-export async function receberLinks(env, texto) {
-  const links = [...new Set(texto.match(/(https?:\/\/)?(meli\.la\/\S+|(www\.)?mercadoli(vre|bre)\.com(\.br)?\/\S+|produto\.mercadolivre\.com\.br\/\S+)/gi) || [])];
+// O plano grátis da Cloudflare permite ~50 consultas por execução e cada link gasta ~3 (redirecionamentos).
+// Por isso leio até 6 links por vez; os outros ficam guardados e eu leio no minuto seguinte.
+const POR_VEZ = 6;
+
+export async function receberLinks(env, texto, jaSaoLinks = null) {
+  const links = jaSaoLinks || [...new Set(texto.match(/(https?:\/\/)?(meli\.la\/\S+|(www\.)?mercadoli(vre|bre)\.com(\.br)?\/\S+|produto\.mercadolivre\.com\.br\/\S+)/gi) || [])];
   if (!links.length) return null;
+  const agora = links.slice(0, POR_VEZ), depois = links.slice(POR_VEZ);
+  if (depois.length) {
+    const pend = (await env.RESP.get("ml_pendentes", "json")) || [];
+    await env.RESP.put("ml_pendentes", JSON.stringify([...new Set([...pend, ...depois])].slice(0, 60)));
+  }
   const ok = [], falhas = [], repetidos = [], bloqueados = [];
   let tamanho = 0;
-  for (const bruto of links.slice(0, 15)) {
+  for (const bruto of agora) {
     const link = bruto.startsWith("http") ? bruto : `https://${bruto}`;
     try {
-      let p = null;
-      try {
-        const id = await idDoLink(link);
-        if (id) p = await item(env, id);
-      } catch (e) { console.log("ml api", e.message); }
-      if (!p) {   // sem API (ou API falhou): lê a página do produto
-        const pg = await lerPagina(link);
-        if (pg.titulo && pg.preco) p = { ...pg, id: pg.id || ("link-" + link.slice(-12)) };
-      }
+      // a API não libera anúncios de outros vendedores (403): vai direto na página do produto
+      const pg = await lerPagina(link);
+      const p = (pg.titulo && pg.preco) ? { ...pg, id: pg.id || ("link-" + link.slice(-12)) } : null;
       if (!p) { falhas.push(link); continue; }
       if (bloqueado(p.titulo)) { bloqueados.push(p.titulo.slice(0, 55)); continue; }
       const r = await adicionarNaFila(env, { ...p, link, loja: "Mercado Livre", adicionado: new Date().toISOString() });
@@ -376,5 +379,14 @@ export async function receberLinks(env, texto) {
   if (bloqueados.length) l.push("", `🚫 Não posso divulgar (produto adulto): ${bloqueados.join("; ")}`);
   if (falhas.length) l.push("", `⚠️ Não consegui ler ${falhas.length} link(s):`, ...falhas,
     "Se for link de afiliado, confira se abre o produto certo e me mande de novo.");
+  if (depois.length) l.push("", `⏳ Recebi mais ${depois.length} link(s): leio no próximo minuto e te aviso aqui.`);
   return l.join("\n");
+}
+
+// chamado a cada minuto: lê os links que ficaram para depois
+export async function lerPendentes(env) {
+  const pend = (await env.RESP.get("ml_pendentes", "json")) || [];
+  if (!pend.length) return null;
+  await env.RESP.put("ml_pendentes", JSON.stringify([]));
+  return receberLinks(env, "", pend);
 }
