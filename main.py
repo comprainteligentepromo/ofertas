@@ -29,6 +29,7 @@ import natal
 import publicar
 import shopee
 import textos
+import filtro
 import vitrine
 
 RAIZ = Path(__file__).resolve().parent
@@ -287,10 +288,13 @@ def postar_carrossel(cfg: dict) -> bool:
     if len(itens) < 3:
         print(f"[carrossel] só achei {len(itens)} produto(s) bons para '{tipo}': fica pra próxima rodada")
         return False
+    ml_itens = mercado_livre_para_reel(2)
+    itens = itens[: max(3, cr.get("itens", 5) - len(ml_itens))]
     try:
         for o in itens:
             o["link"] = shopee.link_com_origem(o, "instagram")
-        numeros = [vitrine.registrar(o) for o in itens]
+        numeros = [o["numero"] for o in ml_itens] + [vitrine.registrar(o) for o in itens]
+        itens = ml_itens + itens
         rels = [f"docs/img/carrossel-{numeros[0]}-capa.jpg"]
         carrossel.capa(tipo, itens).save(RAIZ / rels[0], "JPEG", quality=90)
         for o, n in zip(itens, numeros):
@@ -301,7 +305,8 @@ def postar_carrossel(cfg: dict) -> bool:
         carrossel.final(numeros).save(RAIZ / rel, "JPEG", quality=90)
         rels.append(rel)
         for o in itens:
-            hist[o["id"]] = datetime.now(timezone.utc).isoformat()
+            if o.get("id"):
+                hist[o["id"]] = datetime.now(timezone.utc).isoformat()
         salvar_historico(hist, cfg["dias_sem_repetir"])
         vitrine.enviar_para_github(f"Carrossel {tipo} (ofertas #{numeros[0]}-#{numeros[-1]})")
         time.sleep(10)
@@ -324,6 +329,19 @@ def postar_carrossel(cfg: dict) -> bool:
 cfg_global: dict = {}
 
 
+def mercado_livre_para_reel(maximo: int = 2) -> list[dict]:
+    """Ofertas do Mercado Livre (as da sua fila) postadas hoje ou ontem que ainda não entraram em Reel."""
+    dados = vitrine.carregar()
+    desde = (vitrine.agora() - timedelta(days=1)).date().isoformat()
+    em_reel = {n for r in dados.get("reels", {}).values() for n in r.get("ofertas", [])}
+    cand = [dict(o) for o in reversed(dados["ofertas"])
+            if o.get("loja") == "Mercado Livre" and o["data"][:10] >= desde and o.get("imagem")
+            and o["numero"] not in em_reel and not filtro.bloqueado(o.get("titulo", ""))]
+    for o in cand:
+        o["imagem"] = o["imagem"].replace("-P.webp", "-O.webp").replace("-I.jpg", "-O.jpg")
+    return cand[:maximo]
+
+
 def postar_reel(cfg: dict) -> bool:
     """Publica o Reel do dia, se for a hora. Retorna True se publicou."""
     cr = cfg.get("reels", {})
@@ -343,10 +361,13 @@ def postar_reel(cfg: dict) -> bool:
     if len(itens) < 3:
         print(f"[reel] só achei {len(itens)} produto(s) para '{tipo}': fica pra próxima rodada")
         return False
+    ml_itens = mercado_livre_para_reel(2)
+    itens = itens[: max(3, cr.get("itens", 5) - len(ml_itens))]
     try:
         for o in itens:
             o["link"] = shopee.link_com_origem(o, "instagram")
-        numeros = [vitrine.registrar(o) for o in itens]
+        numeros = [o["numero"] for o in ml_itens] + [vitrine.registrar(o) for o in itens]
+        itens = ml_itens + itens
         # limpa vídeos antigos (o Instagram já guardou a cópia dele)
         pasta = RAIZ / "docs" / "reels"
         pasta.mkdir(parents=True, exist_ok=True)
@@ -356,9 +377,10 @@ def postar_reel(cfg: dict) -> bool:
         selo = natal.selo() if tipo == "natal" else None
         reels.gerar(itens, numeros, tipo, selo, RAIZ / rel)
         capa_rel = f"docs/reels/reel-{numeros[0]}-capa.jpg"
-        reels.capa(tipo, selo, len(itens)).save(RAIZ / capa_rel, "JPEG", quality=90)
+        reels.capa(tipo, selo, len(itens), itens, numeros).save(RAIZ / capa_rel, "JPEG", quality=90)
         for o in itens:
-            hist[o["id"]] = datetime.now(timezone.utc).isoformat()
+            if o.get("id"):
+                hist[o["id"]] = datetime.now(timezone.utc).isoformat()
         salvar_historico(hist, cfg["dias_sem_repetir"])
         vitrine.enviar_para_github(f"Reel {tipo} (ofertas #{numeros[0]}-#{numeros[-1]})")
         # o vídeo vai pelo GitHub Pages (entrega o arquivo como vídeo); espera o site atualizar
@@ -375,8 +397,9 @@ def postar_reel(cfg: dict) -> bool:
         dados = vitrine.carregar()
         dados.setdefault("reels", {})[hoje] = {"tipo": tipo, "ofertas": numeros, "ig_id": media_id}
         vitrine.salvar(dados)
-        for n in numeros:
-            vitrine.marcar_instagram(n, media_id, "reel")
+        for o, n in zip(itens, numeros):
+            if o.get("loja") != "Mercado Livre":      # as do ML já contaram como story
+                vitrine.marcar_instagram(n, media_id, "reel")
         print(f"Instagram: Reel '{tipo}' publicado com as ofertas {numeros}")
         mudo = RAIZ / "reel-tiktok-sem-musica.mp4"   # sem trilha: no TikTok você escolhe um som em alta
         subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(RAIZ / rel), "-c:v", "copy", "-an", str(mudo)], check=False)

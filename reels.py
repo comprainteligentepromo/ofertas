@@ -195,30 +195,114 @@ def trilha(segundos: float, destino: Path, bpm: int = 112) -> None:
         w.writeframes(dados.tobytes())
 
 
-# ------------------------------------------------------------------ vídeo
+# ------------------------------------------------------------------ vídeo (produto desde o 1º quadro)
+GANCHOS = {
+    "natal": ("Presentes de Natal", "que estão bombando"),
+    "tendencias": ("Em alta agora", "achados que todo mundo quer"),
+    "ate50": ("Achadinhos", "baratinhos que valem a pena"),
+}
+
+
+def _quadro_fixo(o: dict, numero: int, pos: int, total: int, tipo: str, selo: str | None) -> Image.Image:
+    """Camada transparente com os textos (por cima da foto)."""
+    topo = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(topo)
+    if pos == 1:   # o 1º produto já traz o tema do Reel: quem vê a capa sabe do que se trata
+        t1, t2 = GANCHOS.get(tipo, GANCHOS["ate50"])
+        d.rounded_rectangle((50, 110, W - 50, 400), 50, fill=(255, 90, 31, 235))
+        d.text((W / 2, 200), t1, font=fonte("ExtraBold", 80), fill=BRANCO, anchor="mm")
+        d.text((W / 2, 300), t2, font=fonte("ExtraBold", 56), fill=AMARELO, anchor="mm")
+    else:
+        d.rounded_rectangle((50, 140, 290, 220), 40, fill=AZUL)
+        d.text((170, 180), f"{pos}/{total}", font=fonte("Bold", 40), fill=AMARELO, anchor="mm")
+    tag = selo if (pos == 1 and selo) else f"OFERTA #{numero}"
+    ft = fonte("Bold", 40); tw = d.textlength(tag, font=ft)
+    yb = 430 if pos == 1 else 140
+    d.rounded_rectangle((W / 2 - tw / 2 - 36, yb, W / 2 + tw / 2 + 36, yb + 80), 40, fill=BRANCO)
+    d.text((W / 2, yb + 40), tag, font=ft, fill=AZUL, anchor="mm")
+    ftit = fonte("Bold", 50)
+    linhas = arte.quebrar(o["titulo"], ftit, W - 200, 2)
+    y0 = 1350
+    d.rounded_rectangle((80, y0 - 30, W - 80, y0 + 40 + 64 * len(linhas)), 40, fill=(27, 27, 58, 215))
+    for i, l in enumerate(linhas):
+        d.text((W / 2, y0 + 10 + 64 * i), l, font=ftit, fill=BRANCO, anchor="ma")
+    d.rounded_rectangle((160, 1530, W - 160, 1640), 55, fill=AMARELO)
+    d.text((W / 2, 1585), f"Link na bio: busque #{numero}", font=fonte("ExtraBold", 46), fill=AZUL, anchor="mm")
+    d.text((W / 2, 1690), "Link de afiliado. Preço e estoque podem mudar.", font=fonte("Medium", 28), fill=(255, 235, 230), anchor="mm")
+    return topo
+
+
+def _foto(o: dict):
+    url = o.get("imagem")
+    f = arte.baixar_imagem(url)
+    if f is None and url and "-O." in url:        # foto grande do Mercado Livre indisponível: usa a padrão
+        f = arte.baixar_imagem(url.replace("-O.", "-P."))
+    return f
+
+
+def _fundo(foto: Image.Image | None) -> Image.Image:
+    if foto is None:
+        return gradiente(W, H)
+    f = ImageOps.fit(foto, (W // 4, H // 4)).filter(ImageFilter.GaussianBlur(6)).resize((W, H))
+    return Image.blend(f, Image.new("RGB", (W, H), (20, 12, 30)), 0.45)
+
+
+def quadro_produto(fundo, foto, topo, t: float) -> Image.Image:
+    q = fundo.copy()
+    if foto is not None:
+        esc = 1.0 + 0.10 * t
+        f = ImageOps.contain(foto, (int(W * esc), int(820 * esc)), Image.LANCZOS)
+        q.paste(f, ((W - f.width) // 2, 520 + (800 - f.height) // 2))
+    q = q.convert("RGBA"); q.alpha_composite(topo)
+    return q.convert("RGB")
+
+
+def capa(tipo: str, selo: str | None, n: int, itens: list[dict] | None = None, numeros: list[int] | None = None) -> Image.Image:
+    """Capa = 1º produto com o tema por cima (não mais uma tela só de texto)."""
+    if not itens:
+        return gradiente(W, H)
+    foto = _foto(itens[0])
+    return quadro_produto(_fundo(foto), foto, _quadro_fixo(itens[0], numeros[0], 1, n, tipo, selo), 0)
+
+
+def fim_curto(numeros: list[int]) -> Image.Image:
+    img = gradiente(W, H).convert("RGBA")
+    _logo(img, 200)
+    d = ImageDraw.Draw(img)
+    d.text((W / 2, 560), "Gostou de algum?", font=fonte("ExtraBold", 96), fill=BRANCO, anchor="mm")
+    d.rounded_rectangle((90, 680, W - 90, 860), 90, fill=BRANCO)
+    d.text((W / 2, 745), "Link na bio", font=fonte("ExtraBold", 78), fill=AZUL, anchor="mm")
+    d.text((W / 2, 815), "busque pelo número", font=fonte("SemiBold", 40), fill=AZUL, anchor="mm")
+    d.text((W / 2, 1000), "  ".join(f"#{n}" for n in numeros), font=fonte("Bold", 54), fill=AMARELO, anchor="mm")
+    d.text((W / 2, 1300), "Siga pra ver achados", font=fonte("Bold", 52), fill=BRANCO, anchor="mm")
+    d.text((W / 2, 1370), "novos todo dia", font=fonte("Bold", 52), fill=BRANCO, anchor="mm")
+    d.text((W / 2, 1800), "Links de afiliado. Preço e estoque podem mudar.", font=fonte("Medium", 30), fill=(255, 230, 225), anchor="mm")
+    return img.convert("RGB")
+
+
 def gerar(itens: list[dict], numeros: list[int], tipo: str, selo: str | None, destino: Path) -> Path:
     destino.parent.mkdir(parents=True, exist_ok=True)
+    t_item, t_fim = 2.8, 2.0
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
-        quadros = []
-        c = capa(tipo, selo, len(itens))
-        quadros += [c] * int(T_CAPA * FPS)
-        for i, (o, n) in enumerate(zip(itens, numeros), 1):
-            base, foto = item_base(o, n, i, len(itens))
-            k = int(T_ITEM * FPS)
-            quadros += [item_quadro(base, foto, j / k) for j in range(k)]
-        quadros += [fim(numeros)] * int(T_FIM * FPS)
-        dur = len(quadros) / FPS
-        trilha(dur, tmp / "trilha.wav")
+        total_q = int((t_item * len(itens) + t_fim) * FPS)
+        trilha(total_q / FPS, tmp / "trilha.wav")
         proc = subprocess.Popen([
             "ffmpeg", "-y", "-loglevel", "error",
             "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
             "-i", str(tmp / "trilha.wav"),
-            "-c:v", "libx264", "-preset", "veryfast", "-crf", "26", "-pix_fmt", "yuv420p",
+            "-c:v", "libx264", "-preset", "veryfast", "-crf", "24", "-pix_fmt", "yuv420p",
             "-profile:v", "high", "-c:a", "aac", "-b:a", "128k", "-ar", "44100",
             "-shortest", "-movflags", "+faststart", str(destino)], stdin=subprocess.PIPE)
-        for q in quadros:
-            proc.stdin.write(q.tobytes())
+        for i, (o, n) in enumerate(zip(itens, numeros), 1):
+            foto = _foto(o)
+            fundo, topo = _fundo(foto), _quadro_fixo(o, n, i, len(itens), tipo, selo)
+            k = int(t_item * FPS)
+            for j in range(k):
+                proc.stdin.write(quadro_produto(fundo, foto, topo, j / k).tobytes())
+        f = fim_curto(numeros).tobytes()
+        for _ in range(int(t_fim * FPS)):
+            proc.stdin.write(f)
         proc.stdin.close()
         if proc.wait() != 0:
             raise RuntimeError("ffmpeg falhou ao montar o Reel")
@@ -231,7 +315,7 @@ def legenda(tipo: str, itens: list[dict], numeros: list[int]) -> str:
     for o, n in zip(itens, numeros):
         linhas.append(f"#{n} · {o['titulo'][:60]}")
     linhas += ["", "💬 Comente QUERO que o link chega no seu direct",
-               "👉 Preço atualizado no link da bio: busque o número",
+               "👉 Ou toque no link da bio e busque o número",
                "🔔 Siga pra ver achados novos todo dia"]
     if tipo == "natal":
         import natal
