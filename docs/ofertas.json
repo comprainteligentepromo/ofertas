@@ -1,21 +1,6 @@
 {
- "ultimo_numero": 372,
+ "ultimo_numero": 373,
  "ofertas": [
-  {
-   "numero": 70,
-   "data": "2026-12-11T18:09-03:00",
-   "loja": "Shopee",
-   "titulo": "Garrafa térmica 550ML/650ML de aço inoxidável de alta qualidade  com alça canudo",
-   "preco": 33.99,
-   "preco_antigo": 99.97,
-   "desconto": 66,
-   "nota": 4.9,
-   "vendas": 2842,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfaf9z0uatxi29",
-   "link": "https://s.shopee.com.br/W8v7pkpcf",
-   "instagram": false,
-   "natal": true
-  },
   {
    "numero": 71,
    "data": "2026-12-11T18:09-03:00",
@@ -5091,9 +5076,24 @@
    "link": "https://s.shopee.com.br/5frKO3Vy3o",
    "instagram": false,
    "natal": false
+  },
+  {
+   "numero": 373,
+   "data": "2026-12-23T18:38-03:00",
+   "loja": "Shopee",
+   "titulo": "Jogo de Lençol Solteiro 2 Pç Casal 3 Pç Queen 3 Pç King 3 Pç 400 fios Ponto Palito Micro Percal",
+   "preco": 26.99,
+   "preco_antigo": 69.21,
+   "desconto": 61,
+   "nota": 4.9,
+   "vendas": 933,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m0-mwzndishl3400a",
+   "link": "https://s.shopee.com.br/5VXuFjBg7z",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "23/12/2026 17:40",
+ "atualizado": "23/12/2026 18:38",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
@@ -5390,7 +5390,7 @@
    "ig_id": "18115049254921451"
   }
  },
- "ultima_rodada": "2026-12-23T17:40-03:00",
+ "ultima_rodada": "2026-12-23T18:38-03:00",
  "resumos": {
   "2026-12-09": true,
   "2026-12-10": true,
