@@ -1,36 +1,6 @@
 {
- "ultimo_numero": 373,
+ "ultimo_numero": 375,
  "ofertas": [
-  {
-   "numero": 71,
-   "data": "2026-12-11T18:09-03:00",
-   "loja": "Shopee",
-   "titulo": "WATERSY Copo Térmico Café Garrafa Térmica de Água Garrafinha Academia 591ml Aço Inoxidável À Prova Vazamento Com Canudo",
-   "preco": 26.99,
-   "preco_antigo": 64.26,
-   "desconto": 58,
-   "nota": 4.9,
-   "vendas": 1790,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820le-muaehoeby8she1",
-   "link": "https://s.shopee.com.br/5LEAsiWh6T",
-   "instagram": false,
-   "natal": true
-  },
-  {
-   "numero": 72,
-   "data": "2026-12-11T19:08-03:00",
-   "loja": "Shopee",
-   "titulo": "Brinquedo de apertar super macio e de recuperação lenta com aroma de manteiga, um presente de Natal que alivia o estress",
-   "preco": 10.0,
-   "preco_antigo": 66.67,
-   "desconto": 85,
-   "nota": 4.8,
-   "vendas": 1692,
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259y-ms3yyf7txj4898",
-   "link": "https://s.shopee.com.br/qllaVrHOs",
-   "instagram": false,
-   "natal": true
-  },
   {
    "numero": 73,
    "data": "2026-12-11T19:09-03:00",
@@ -5091,9 +5061,39 @@
    "link": "https://s.shopee.com.br/5VXuFjBg7z",
    "instagram": false,
    "natal": false
+  },
+  {
+   "numero": 374,
+   "data": "2026-12-23T19:40-03:00",
+   "loja": "Shopee",
+   "titulo": "🔥🔥Kit Canetas 3D Puff Popcorn 12 Cores Efeito Relevo para DIY Artesanato Scrapbook Cartões e Presente Criativo",
+   "preco": 38.9,
+   "preco_antigo": 129.67,
+   "desconto": 70,
+   "nota": 4.7,
+   "vendas": 39,
+   "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwqtgng29ybr09",
+   "link": "https://s.shopee.com.br/AUwaHBa4cl",
+   "instagram": false,
+   "natal": false
+  },
+  {
+   "numero": 375,
+   "data": "2026-12-23T19:40-03:00",
+   "loja": "Shopee",
+   "titulo": "Kit 4 Livros Originais Bobbie Goods | Isso e Aquilo | Dias Quentes | Do dia para a Noite | Dias Frios",
+   "preco": 79.9,
+   "preco_antigo": 99.88,
+   "desconto": 20,
+   "nota": 5.0,
+   "vendas": 25,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdyh-md6byxoo1fcp0b",
+   "link": "https://s.shopee.com.br/115UxjAEur",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "23/12/2026 18:38",
+ "atualizado": "23/12/2026 19:40",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
