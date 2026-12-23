@@ -5074,8 +5074,11 @@
    "vendas": 39,
    "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwqtgng29ybr09",
    "link": "https://s.shopee.com.br/AUwaHBa4cl",
-   "instagram": false,
-   "natal": false
+   "instagram": true,
+   "natal": false,
+   "ig_em": "2026-12-23T19:42-03:00",
+   "ig_id": "17878161168601582",
+   "ig_tipo": "reel"
   },
   {
    "numero": 375,
@@ -5089,11 +5092,14 @@
    "vendas": 25,
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdyh-md6byxoo1fcp0b",
    "link": "https://s.shopee.com.br/115UxjAEur",
-   "instagram": false,
-   "natal": false
+   "instagram": true,
+   "natal": false,
+   "ig_em": "2026-12-23T19:42-03:00",
+   "ig_id": "17878161168601582",
+   "ig_tipo": "reel"
   }
  ],
- "atualizado": "23/12/2026 19:40",
+ "atualizado": "23/12/2026 19:42",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
@@ -5388,9 +5394,19 @@
     352
    ],
    "ig_id": "18115049254921451"
+  },
+  "2026-12-23": {
+   "tipo": "tendencias",
+   "ofertas": [
+    370,
+    368,
+    374,
+    375
+   ],
+   "ig_id": "17878161168601582"
   }
  },
- "ultima_rodada": "2026-12-23T18:38-03:00",
+ "ultima_rodada": "2026-12-23T19:42-03:00",
  "resumos": {
   "2026-12-09": true,
   "2026-12-10": true,
