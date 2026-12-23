@@ -1,39 +1,6 @@
 {
- "ultimo_numero": 366,
+ "ultimo_numero": 368,
  "ofertas": [
-  {
-   "numero": 64,
-   "data": "2026-12-11T13:08-03:00",
-   "loja": "Shopee",
-   "titulo": "Do dia para a noite | Bobbie Goods | Livro De colorir Oficial",
-   "preco": 17.44,
-   "preco_antigo": 24.91,
-   "desconto": 30,
-   "nota": 4.9,
-   "vendas": 429,
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7reqo-m90oglhk4kvdea",
-   "link": "https://s.shopee.com.br/6fjWwJEK9X",
-   "instagram": true,
-   "natal": false,
-   "ig_em": "2026-12-11T13:09-03:00",
-   "ig_id": "18001670177834201",
-   "ig_tipo": "carrossel"
-  },
-  {
-   "numero": 65,
-   "data": "2026-12-11T14:08-03:00",
-   "loja": "Shopee",
-   "titulo": "Brinquedo De Bloco De Construção Educacional Infantil , Marinheiro De Desenho Animado , Montagem De mini Partículas , Pr",
-   "preco": 5.9,
-   "preco_antigo": 24.58,
-   "desconto": 76,
-   "nota": 4.9,
-   "vendas": 2347,
-   "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mpyp1rx9613496",
-   "link": "https://s.shopee.com.br/80EuWkrAS1",
-   "instagram": false,
-   "natal": true
-  },
   {
    "numero": 66,
    "data": "2026-12-11T15:08-03:00",
@@ -5097,9 +5064,39 @@
    "link": "https://meli.la/258iGuo",
    "instagram": false,
    "natal": false
+  },
+  {
+   "numero": 367,
+   "data": "2026-12-23T14:45-03:00",
+   "loja": "Shopee",
+   "titulo": "Luminária De Mesa Recarregáveis Led Com Proteção Os Olhos Usb Iluminaria Abajur Lâmpada De Mesa Para Quarto Dormitório",
+   "preco": 21.9,
+   "preco_antigo": 59.19,
+   "desconto": 63,
+   "nota": 4.9,
+   "vendas": 6418,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rcd1-lrs4fclyezce23",
+   "link": "https://s.shopee.com.br/2gDicY9DB1",
+   "instagram": false,
+   "natal": false
+  },
+  {
+   "numero": 368,
+   "data": "2026-12-23T14:45-03:00",
+   "loja": "Mercado Livre",
+   "titulo": "Jogo De Lençol Queen 3 Peças 400 Fios C/ Elástico Hotel Pink Liso",
+   "preco": 35.9,
+   "preco_antigo": 39.9,
+   "desconto": 10,
+   "nota": null,
+   "vendas": null,
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_808562-MLA115342218281_072026-P.webp",
+   "link": "https://meli.la/1VN7weG",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "23/12/2026 13:48",
+ "atualizado": "23/12/2026 14:45",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
@@ -5396,7 +5393,7 @@
    "ig_id": "18115049254921451"
   }
  },
- "ultima_rodada": "2026-12-23T13:48-03:00",
+ "ultima_rodada": "2026-12-23T14:45-03:00",
  "resumos": {
   "2026-12-09": true,
   "2026-12-10": true,
