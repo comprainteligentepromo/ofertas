@@ -1,24 +1,6 @@
 {
- "ultimo_numero": 354,
+ "ultimo_numero": 355,
  "ofertas": [
-  {
-   "numero": 52,
-   "data": "2026-12-11T09:08-03:00",
-   "loja": "Shopee",
-   "titulo": "Perfume Feminino Sapato Blush abaunilhado 90 ml entrega rapida dia dos namorados",
-   "preco": 99.99,
-   "preco_antigo": 303.0,
-   "desconto": 67,
-   "nota": 4.9,
-   "vendas": 489,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-mozxeayzwg0643",
-   "link": "https://s.shopee.com.br/3LT4ZXJLef",
-   "instagram": true,
-   "natal": true,
-   "ig_em": "2026-12-11T09:08-03:00",
-   "ig_id": "18101604596396370",
-   "ig_tipo": "story"
-  },
   {
    "numero": 53,
    "data": "2026-12-11T09:08-03:00",
@@ -5103,9 +5085,24 @@
    "ig_em": "2026-12-23T09:08-03:00",
    "ig_id": "18026415191731757",
    "ig_tipo": "story"
+  },
+  {
+   "numero": 355,
+   "data": "2026-12-23T10:04-03:00",
+   "loja": "Mercado Livre",
+   "titulo": "Sony PlayStation Store Gift Card R$ 150 (Digital)",
+   "preco": 120,
+   "preco_antigo": null,
+   "desconto": 0,
+   "nota": null,
+   "vendas": null,
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_902418-MLA116666090065_082026-P.webp",
+   "link": "https://meli.la/12Vcs96",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "23/12/2026 09:08",
+ "atualizado": "23/12/2026 10:04",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
@@ -5391,7 +5388,7 @@
    "ig_id": "18115049254921451"
   }
  },
- "ultima_rodada": "2026-12-23T09:08-03:00",
+ "ultima_rodada": "2026-12-23T10:04-03:00",
  "resumos": {
   "2026-12-09": true,
   "2026-12-10": true,
