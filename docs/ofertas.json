@@ -1,24 +1,6 @@
 {
- "ultimo_numero": 368,
+ "ultimo_numero": 369,
  "ofertas": [
-  {
-   "numero": 66,
-   "data": "2026-12-11T15:08-03:00",
-   "loja": "Shopee",
-   "titulo": "Kit 10 Petisqueira Barquinha Canoa Petiscos Churrasco Festa Frios Para Servir Amendoim Caldo Branca",
-   "preco": 19.96,
-   "preco_antigo": 117.41,
-   "desconto": 83,
-   "nota": 4.8,
-   "vendas": 20998,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mg45udk2lyio40",
-   "link": "https://s.shopee.com.br/2VtyqDLeZv",
-   "instagram": true,
-   "natal": true,
-   "ig_em": "2026-12-11T15:08-03:00",
-   "ig_id": "18123478823007575",
-   "ig_tipo": "story"
-  },
   {
    "numero": 67,
    "data": "2026-12-11T16:08-03:00",
@@ -5094,9 +5076,24 @@
    "link": "https://meli.la/1VN7weG",
    "instagram": false,
    "natal": false
+  },
+  {
+   "numero": 369,
+   "data": "2026-12-23T15:49-03:00",
+   "loja": "Shopee",
+   "titulo": "Torneira De Cozinha Gourmet Alça Única Com Extensor De Spray Tubo De Água Flexível Superior Prateado Para Ajuste",
+   "preco": 64.99,
+   "preco_antigo": 191.15,
+   "desconto": 66,
+   "nota": 4.9,
+   "vendas": 8197,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8262u-mjtxop93dsed0a",
+   "link": "https://s.shopee.com.br/AUwa1JSiOm",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "23/12/2026 14:45",
+ "atualizado": "23/12/2026 15:49",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
