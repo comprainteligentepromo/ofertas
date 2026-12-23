@@ -1,24 +1,6 @@
 {
- "ultimo_numero": 356,
+ "ultimo_numero": 357,
  "ofertas": [
-  {
-   "numero": 54,
-   "data": "2026-12-11T10:08-03:00",
-   "loja": "Shopee",
-   "titulo": "【 exquisite Alta Qualidade 】 Snowflake Cartas Vermelhas Meias De Natal Pingentes De Árvore Ornamentos E Presentes",
-   "preco": 6.99,
-   "preco_antigo": 233.0,
-   "desconto": 97,
-   "nota": 5.0,
-   "vendas": 5020,
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rbmj-llesgk37bue543",
-   "link": "https://s.shopee.com.br/6AnHLBv0Ch",
-   "instagram": true,
-   "natal": true,
-   "ig_em": "2026-12-11T10:08-03:00",
-   "ig_id": "17895030207534700",
-   "ig_tipo": "story"
-  },
   {
    "numero": 55,
    "data": "2026-12-11T11:08-03:00",
@@ -5103,9 +5085,24 @@
    "ig_em": "2026-12-23T10:59-03:00",
    "ig_id": "18122067143178622",
    "ig_tipo": "story"
+  },
+  {
+   "numero": 357,
+   "data": "2026-12-23T11:53-03:00",
+   "loja": "Mercado Livre",
+   "titulo": "Parafusadeira Furadeira De Impacto A Bateria 21V 3/8” Bivolt 1400 Rpm Com Acessórios E Maleta TB-21PZW The Black Tools",
+   "preco": 124.9,
+   "preco_antigo": 259.9,
+   "desconto": 52,
+   "nota": null,
+   "vendas": null,
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_660718-MLA99503122958_112025-P.webp",
+   "link": "https://meli.la/2F5pM9P",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "23/12/2026 10:59",
+ "atualizado": "23/12/2026 11:53",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
@@ -5391,7 +5388,7 @@
    "ig_id": "18115049254921451"
   }
  },
- "ultima_rodada": "2026-12-23T10:59-03:00",
+ "ultima_rodada": "2026-12-23T11:53-03:00",
  "resumos": {
   "2026-12-09": true,
   "2026-12-10": true,
