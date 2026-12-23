@@ -1,21 +1,6 @@
 {
- "ultimo_numero": 355,
+ "ultimo_numero": 356,
  "ofertas": [
-  {
-   "numero": 53,
-   "data": "2026-12-11T09:08-03:00",
-   "loja": "Shopee",
-   "titulo": "🔥  Perfume Importado e Árabe Masculino e Feminino de 15 ml - ALTA FIXAÇÃO - Inspirações da Nagoia",
-   "preco": 16.99,
-   "preco_antigo": 44.71,
-   "desconto": 62,
-   "nota": 4.8,
-   "vendas": 1279,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m0-mvp5y2mm3fnmc2",
-   "link": "https://s.shopee.com.br/6L6g937vZ0",
-   "instagram": false,
-   "natal": true
-  },
   {
    "numero": 54,
    "data": "2026-12-11T10:08-03:00",
@@ -5100,9 +5085,24 @@
    "link": "https://meli.la/12Vcs96",
    "instagram": false,
    "natal": false
+  },
+  {
+   "numero": 356,
+   "data": "2026-12-23T10:59-03:00",
+   "loja": "Shopee",
+   "titulo": "Snack Cremoso Nutrisco Para Gatos e Cães Petisco Super Premium Sabores Variados 56g - Bem-me-Pet",
+   "preco": 9.99,
+   "preco_antigo": 34.45,
+   "desconto": 71,
+   "nota": 5.0,
+   "vendas": 4739,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-mmaqdsi36ghwa5",
+   "link": "https://s.shopee.com.br/30qYlaxJDr",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "23/12/2026 10:04",
+ "atualizado": "23/12/2026 10:59",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
