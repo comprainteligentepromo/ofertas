@@ -5095,8 +5095,11 @@
    "vendas": null,
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_893134-MLA115783362979_082026-P.webp",
    "link": "https://meli.la/1gdBK7U",
-   "instagram": false,
-   "natal": false
+   "instagram": true,
+   "natal": false,
+   "ig_em": "2026-12-23T08:08-03:00",
+   "ig_id": "18049671950847777",
+   "ig_tipo": "story"
   }
  ],
  "atualizado": "23/12/2026 08:08",
@@ -5385,7 +5388,7 @@
    "ig_id": "18115049254921451"
   }
  },
- "ultima_rodada": "2026-12-22T22:57-03:00",
+ "ultima_rodada": "2026-12-23T08:08-03:00",
  "resumos": {
   "2026-12-09": true,
   "2026-12-10": true,
