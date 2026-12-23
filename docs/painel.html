@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Painel TikTok · Compra Inteligente</title>
+<link rel="icon" href="logo.png">
+<style>
+  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: #FFF8F0; color: #1B1B3A; margin: 0; }
+  header { background: linear-gradient(135deg, #FF5A1F, #FF2E63); color: #fff; padding: 28px 20px; text-align: center; }
+  header img { width: 72px; height: 72px; border-radius: 50%; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px 20px 48px; line-height: 1.5; }
+  .btn { display: inline-block; background: #000; color: #fff; text-decoration: none; padding: 14px 26px; border-radius: 999px; font-weight: 700; font-size: 17px; }
+  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 20px 0; }
+  .card { background: #fff; border-radius: 16px; padding: 16px; text-align: center; box-shadow: 0 2px 10px rgba(0,0,0,.06); }
+  .card b { display: block; font-size: 28px; color: #FF2E63; }
+  table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 16px; overflow: hidden; }
+  th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid #f1e6dc; font-size: 14px; }
+  th { background: #1B1B3A; color: #fff; }
+  td.n { text-align: right; font-variant-numeric: tabular-nums; }
+  .ok { background: #e7f8ee; color: #136c38; padding: 10px 14px; border-radius: 12px; }
+  small { color: #6b6b80; }
+  footer { text-align: center; font-size: 13px; color: #6b6b80; padding: 20px; }
+  footer a { color: inherit; }
+</style>
+</head>
+<body>
+<header><img src="logo.png" alt="Compra Inteligente"><h1>Painel TikTok</h1><p>Desempenho dos vídeos da Compra Inteligente (@comprainteligentepromo)</p></header>
+<main>
+  <p>Este painel mostra apenas os números públicos da <strong>nossa própria conta</strong> do TikTok: seguidores, curtidas e o desempenho dos vídeos recentes. Acesso somente leitura: nada é publicado, alterado ou apagado.</p>
+  <div id="estado"><p>Carregando…</p></div>
+  <div id="dados"></div>
+</main>
+<footer><a href="index.html">Vitrine</a> · <a href="privacidade.html">Política de privacidade</a> · <a href="termos.html">Termos de uso</a></footer>
+<script>
+const ROBO = "https://comprainteligente-robo.andrecaetanodeandrade.workers.dev";
+const fmt = n => (n ?? 0).toLocaleString("pt-BR");
+(async () => {
+  const est = document.getElementById("estado"), dad = document.getElementById("dados");
+  let j = { conectado: false };
+  try { j = await (await fetch(ROBO + "/tiktok/painel")).json(); } catch (e) {}
+  const btn = `<p><a class="btn" href="${ROBO}/tiktok/conectar">Conectar com TikTok</a></p><small>Você será levado ao TikTok para autorizar o acesso de leitura aos números da conta (permissões user.info.basic, user.info.stats e video.list).</small>`;
+  if (!j.conectado) { est.innerHTML = btn; dad.innerHTML = ""; return; }
+  est.innerHTML = (new URLSearchParams(location.search).get("conectado") ? `<p class="ok">✅ TikTok conectado com sucesso.</p>` : "") +
+    `<p>Conta conectada: <strong>${j.perfil?.display_name || ""}</strong> · <a href="${ROBO}/tiktok/conectar">reconectar</a></p>`;
+  const p = j.perfil || {};
+  let h = `<div class="cards"><div class="card"><b>${fmt(p.follower_count)}</b>seguidores</div>
+    <div class="card"><b>${fmt(p.likes_count)}</b>curtidas</div><div class="card"><b>${fmt(p.video_count)}</b>vídeos</div></div>
+    <h2>Vídeos recentes</h2><table><tr><th>Vídeo</th><th>Data</th><th>Views</th><th>Curtidas</th><th>Coment.</th><th>Compart.</th></tr>`;
+  for (const v of j.videos || []) {
+    const d = v.criado ? new Date(v.criado * 1000).toLocaleDateString("pt-BR") : "";
+    h += `<tr><td>${(v.titulo || "(sem título)").replace(/</g, "&lt;")}</td><td>${d}</td><td class="n">${fmt(v.views)}</td><td class="n">${fmt(v.curtidas)}</td><td class="n">${fmt(v.comentarios)}</td><td class="n">${fmt(v.compart)}</td></tr>`;
+  }
+  dad.innerHTML = h + "</table>";
+})();
+</script>
+</body>
+</html>

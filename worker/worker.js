@@ -66,11 +66,19 @@ export default {
     }
     if (url.pathname === "/tiktok/callback") {
       let msg;
-      try { await tt.trocarCodigo(env, url.searchParams.get("code"), url.searchParams.get("state")); msg = "✅ TikTok conectado ao Compra Inteligente! Pode fechar esta página."; }
+      try { await tt.trocarCodigo(env, url.searchParams.get("code"), url.searchParams.get("state"));
+        return Response.redirect("https://comprainteligentepromo.github.io/ofertas/painel.html?conectado=1", 302); }
       catch (e) { msg = "❌ Não deu certo: " + e.message; }
       return new Response(`<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width">` +
         `<body style="font-family:sans-serif;padding:40px;text-align:center"><h2>${msg}</h2></body>`,
         { headers: { "Content-Type": "text/html; charset=utf-8" } });
+    }
+    if (url.pathname === "/tiktok/painel") {   // números públicos da NOSSA conta, para a página do painel
+      const cors = { "Access-Control-Allow-Origin": "https://comprainteligentepromo.github.io" };
+      try {
+        const r = await tt.resumo(env);
+        return Response.json({ conectado: true, perfil: r.perfil, videos: r.videos.slice(0, 10) }, { headers: cors });
+      } catch (e) { return Response.json({ conectado: false, motivo: e.message }, { headers: cors }); }
     }
     if (url.pathname === "/tiktok/resumo") {
       const chave = (await sha256hex("tiktok-" + (env.TELEGRAM_TOKEN || "").trim())).slice(0, 40);
