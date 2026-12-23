@@ -1,24 +1,6 @@
 {
- "ultimo_numero": 352,
+ "ultimo_numero": 353,
  "ofertas": [
-  {
-   "numero": 50,
-   "data": "2026-12-10T19:09-03:00",
-   "loja": "Shopee",
-   "titulo": "Fones de Ouvido Bluetooth 5.4 X55 com Visor LED, Hi-Fi Estéreo, Cancelamento de Ruído, Design à Prova d’Água para Graves",
-   "preco": 28.99,
-   "preco_antigo": 111.5,
-   "desconto": 74,
-   "nota": 4.7,
-   "vendas": 3754,
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a9-mu36trol6akg59",
-   "link": "https://s.shopee.com.br/1W1Q7bwTVE",
-   "instagram": true,
-   "natal": false,
-   "ig_em": "2026-12-10T19:11-03:00",
-   "ig_id": "18132472501859618",
-   "ig_tipo": "reel"
-  },
   {
    "numero": 51,
    "data": "2026-12-10T20:08-03:00",
@@ -5100,9 +5082,24 @@
    "ig_em": "2026-12-22T19:43-03:00",
    "ig_id": "18115049254921451",
    "ig_tipo": "reel"
+  },
+  {
+   "numero": 353,
+   "data": "2026-12-23T08:08-03:00",
+   "loja": "Mercado Livre",
+   "titulo": "Lava Roupas Líquido Omo Lavanderia Profissional Lavagem 7 L",
+   "preco": 73.29,
+   "preco_antigo": 80.9,
+   "desconto": 9,
+   "nota": null,
+   "vendas": null,
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_893134-MLA115783362979_082026-P.webp",
+   "link": "https://meli.la/1gdBK7U",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "22/12/2026 22:57",
+ "atualizado": "23/12/2026 08:08",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
