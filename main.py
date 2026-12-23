@@ -285,16 +285,18 @@ def postar_carrossel(cfg: dict) -> bool:
     tipo = carrossel.tipo_de_hoje(cfg)
     hist = carregar_historico()
     itens = carrossel.buscar_itens(tipo, cfg, hist)
+    for outro in ("ate50", "tendencias"):          # tema do dia fraco: tenta outro em vez de pular o dia
+        if len(itens) >= 3 or outro == tipo:
+            continue
+        print(f"[carrossel] poucos itens em '{tipo}', tentando '{outro}'")
+        tipo, itens = outro, carrossel.buscar_itens(outro, cfg, hist)
     if len(itens) < 3:
         print(f"[carrossel] só achei {len(itens)} produto(s) bons para '{tipo}': fica pra próxima rodada")
         return False
-    ml_itens = mercado_livre_para_reel(2)
-    itens = itens[: max(3, cr.get("itens", 5) - len(ml_itens))]
     try:
         for o in itens:
             o["link"] = shopee.link_com_origem(o, "instagram")
-        numeros = [o["numero"] for o in ml_itens] + [vitrine.registrar(o) for o in itens]
-        itens = ml_itens + itens
+        numeros = [vitrine.registrar(o) for o in itens]
         rels = [f"docs/img/carrossel-{numeros[0]}-capa.jpg"]
         carrossel.capa(tipo, itens).save(RAIZ / rels[0], "JPEG", quality=90)
         for o, n in zip(itens, numeros):
@@ -358,7 +360,12 @@ def postar_reel(cfg: dict) -> bool:
     tipo = "natal" if natal.ativo(cfg) else carrossel.tipo_de_hoje(cfg)
     hist = carregar_historico()
     itens = carrossel.buscar_itens(tipo, cfg, hist)[: cr.get("itens", 5)]
-    if len(itens) < 3:
+    for outro in ("ate50", "tendencias"):
+        if len(itens) + len(mercado_livre_para_reel(2)) >= 3 or outro == tipo:
+            continue
+        print(f"[reel] poucos itens em '{tipo}', tentando '{outro}'")
+        tipo, itens = outro, carrossel.buscar_itens(outro, cfg, hist)[: cr.get("itens", 5)]
+    if len(itens) + len(mercado_livre_para_reel(2)) < 3:
         print(f"[reel] só achei {len(itens)} produto(s) para '{tipo}': fica pra próxima rodada")
         return False
     ml_itens = mercado_livre_para_reel(2)
