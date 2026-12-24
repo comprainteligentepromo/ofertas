@@ -1,24 +1,6 @@
 {
- "ultimo_numero": 392,
+ "ultimo_numero": 393,
  "ofertas": [
-  {
-   "numero": 90,
-   "data": "2026-12-12T14:08-03:00",
-   "loja": "Shopee",
-   "titulo": "Caixa de som Bluetooth portátil com iluminação RGB potência de compatível com TWS entrada para  essencial para festas",
-   "preco": 47.3,
-   "preco_antigo": 215.0,
-   "desconto": 78,
-   "nota": 4.8,
-   "vendas": 1944,
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8262p-mlyzkp7kya6a80",
-   "link": "https://s.shopee.com.br/30qHQlPMWL",
-   "instagram": true,
-   "natal": false,
-   "ig_em": "2026-12-12T16:08-03:00",
-   "ig_id": "18318586555303443",
-   "ig_tipo": "story"
-  },
   {
    "numero": 91,
    "data": "2026-12-12T15:02-03:00",
@@ -5085,9 +5067,24 @@
    "link": "https://meli.la/1wj2VgF",
    "instagram": false,
    "natal": false
+  },
+  {
+   "numero": 393,
+   "data": "2026-12-24T15:45-03:00",
+   "loja": "Shopee",
+   "titulo": "FADVAN 8D W Cílios Dupla Camada 4D Extensões De Forma Ventilador De Volume Macio 8D Pré-Fabricados",
+   "preco": 22.99,
+   "preco_antigo": 62.14,
+   "desconto": 63,
+   "nota": 4.8,
+   "vendas": 4606,
+   "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwi6foqo47pre8",
+   "link": "https://s.shopee.com.br/9KkeDnveot",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "24/12/2026 14:41",
+ "atualizado": "24/12/2026 15:45",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
