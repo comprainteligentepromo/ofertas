@@ -1,42 +1,6 @@
 {
- "ultimo_numero": 377,
+ "ultimo_numero": 379,
  "ofertas": [
-  {
-   "numero": 75,
-   "data": "2026-12-11T19:09-03:00",
-   "loja": "Shopee",
-   "titulo": "Strobo Pisca Pisca Cordão Natal 500 Leds 50m Prova D'Água Bivolt  100 Flash  Decoração Enfeite Natal LuvinCo",
-   "preco": 129.99,
-   "preco_antigo": 684.16,
-   "desconto": 81,
-   "nota": 4.9,
-   "vendas": 1236,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mu2deg1ohybl3b",
-   "link": "https://s.shopee.com.br/2VtzZdsbDs",
-   "instagram": true,
-   "natal": false,
-   "ig_em": "2026-12-11T19:10-03:00",
-   "ig_id": "17907635928609135",
-   "ig_tipo": "reel"
-  },
-  {
-   "numero": 76,
-   "data": "2026-12-11T19:09-03:00",
-   "loja": "Shopee",
-   "titulo": "Caderno Adesivos 3d com 20 Cenários para Montar e Decorar.",
-   "preco": 18.89,
-   "preco_antigo": 89.95,
-   "desconto": 79,
-   "nota": 4.9,
-   "vendas": 112,
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8257v-mv8zzp3k7bwi28",
-   "link": "https://s.shopee.com.br/30qGAYqDNh",
-   "instagram": true,
-   "natal": false,
-   "ig_em": "2026-12-11T19:10-03:00",
-   "ig_id": "17907635928609135",
-   "ig_tipo": "reel"
-  },
   {
    "numero": 77,
    "data": "2026-12-11T19:09-03:00",
@@ -5100,9 +5064,39 @@
    "link": "https://meli.la/2u41HBr",
    "instagram": false,
    "natal": false
+  },
+  {
+   "numero": 378,
+   "data": "2026-12-24T09:08-03:00",
+   "loja": "Shopee",
+   "titulo": "ROMANTIC CROWN Mochila Viagem Feminina Masculina Multifuncional Reforçada Impermeável Expansível, Notebook Antifurto USB",
+   "preco": 109.99,
+   "preco_antigo": 297.27,
+   "desconto": 63,
+   "nota": 5.0,
+   "vendas": 6097,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mt38wyvxh81x6a",
+   "link": "https://s.shopee.com.br/70Mj0CSwDB",
+   "instagram": false,
+   "natal": false
+  },
+  {
+   "numero": 379,
+   "data": "2026-12-24T09:08-03:00",
+   "loja": "Mercado Livre",
+   "titulo": "Sony PlayStation Store Gift Card R$ 150 (Digital)",
+   "preco": 120,
+   "preco_antigo": null,
+   "desconto": 0,
+   "nota": null,
+   "vendas": null,
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_902418-MLA116666090065_082026-P.webp",
+   "link": "https://meli.la/12Vcs96",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "24/12/2026 08:08",
+ "atualizado": "24/12/2026 09:08",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
