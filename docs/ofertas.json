@@ -1,39 +1,6 @@
 {
- "ultimo_numero": 390,
+ "ultimo_numero": 392,
  "ofertas": [
-  {
-   "numero": 88,
-   "data": "2026-12-12T13:08-03:00",
-   "loja": "Shopee",
-   "titulo": "Celular Infantil Telefone de Brinquedo Educativo Recarregável Interativo Musical para Bebês | Presente de Natal",
-   "preco": 41.0,
-   "preco_antigo": 100.0,
-   "desconto": 59,
-   "nota": 4.9,
-   "vendas": 3446,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mw8agimmntoh1d",
-   "link": "https://s.shopee.com.br/5VXcLEqqd3",
-   "instagram": false,
-   "natal": true
-  },
-  {
-   "numero": 89,
-   "data": "2026-12-12T14:08-03:00",
-   "loja": "Shopee",
-   "titulo": "Lixador de Pé Elétrico - Esfoliador Tira Calos Pedicure Portátil",
-   "preco": 15.99,
-   "preco_antigo": 79.95,
-   "desconto": 80,
-   "nota": 4.8,
-   "vendas": 11756,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lr68nerol2joe0",
-   "link": "https://s.shopee.com.br/2qWrESLWph",
-   "instagram": true,
-   "natal": false,
-   "ig_em": "2026-12-12T14:08-03:00",
-   "ig_id": "18125273974953322",
-   "ig_tipo": "story"
-  },
   {
    "numero": 90,
    "data": "2026-12-12T14:08-03:00",
@@ -5088,9 +5055,39 @@
    "ig_em": "2026-12-24T12:50-03:00",
    "ig_id": "17996205126081122",
    "ig_tipo": "carrossel"
+  },
+  {
+   "numero": 391,
+   "data": "2026-12-24T14:41-03:00",
+   "loja": "Shopee",
+   "titulo": "smartwatch GPS BETTDOW Com Aplicativos AI Integrados , Resistência À Água De 3 ATM E display AMOLED",
+   "preco": 319.0,
+   "preco_antigo": 778.05,
+   "desconto": 59,
+   "nota": 4.9,
+   "vendas": 982,
+   "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mo6pfixw88aw29",
+   "link": "https://s.shopee.com.br/9V44Lhzm9A",
+   "instagram": false,
+   "natal": false
+  },
+  {
+   "numero": 392,
+   "data": "2026-12-24T14:41-03:00",
+   "loja": "Mercado Livre",
+   "titulo": "Celular Samsung Galaxy A17 Com Ia, 256gb, 8gb Ram, Câm De 50mp, Tela De 6.7 , Nfc, Ip54 - Azul",
+   "preco": 1277,
+   "preco_antigo": 2099,
+   "desconto": 39,
+   "nota": null,
+   "vendas": null,
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_889169-MLA96868779849_102025-P.webp",
+   "link": "https://meli.la/1wj2VgF",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "24/12/2026 13:47",
+ "atualizado": "24/12/2026 14:41",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
@@ -5408,7 +5405,7 @@
    "ig_id": "17878161168601582"
   }
  },
- "ultima_rodada": "2026-12-24T13:47-03:00",
+ "ultima_rodada": "2026-12-24T14:41-03:00",
  "resumos": {
   "2026-12-09": true,
   "2026-12-10": true,
