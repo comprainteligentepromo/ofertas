@@ -1,39 +1,6 @@
 {
- "ultimo_numero": 420,
+ "ultimo_numero": 422,
  "ofertas": [
-  {
-   "numero": 118,
-   "data": "2026-12-13T17:08-03:00",
-   "loja": "Shopee",
-   "titulo": "Kit Skincare Limpeza E Hidratação Rosa Mosqueta Completo Presente Especial Na Caixa Mdf Flork",
-   "preco": 98.54,
-   "preco_antigo": 169.9,
-   "desconto": 42,
-   "nota": 5.0,
-   "vendas": 323,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mqxic8ez4yrrdf",
-   "link": "https://s.shopee.com.br/3B9hUwH8DL",
-   "instagram": false,
-   "natal": true
-  },
-  {
-   "numero": 119,
-   "data": "2026-12-13T19:05-03:00",
-   "loja": "Shopee",
-   "titulo": "Pijama Natalino Infantil Menino Manga Curta Estampa Divertida Natal Roupa Criança Verão Presente de Natal Conforto L21",
-   "preco": 19.99,
-   "preco_antigo": 49.97,
-   "desconto": 60,
-   "nota": 4.9,
-   "vendas": 1581,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lo-mty0rtzxv9qb12",
-   "link": "https://s.shopee.com.br/3qPQLburhl",
-   "instagram": true,
-   "natal": true,
-   "ig_em": "2026-12-13T20:08-03:00",
-   "ig_id": "18129395884933217",
-   "ig_tipo": "story"
-  },
   {
    "numero": 120,
    "data": "2026-12-13T19:05-03:00",
@@ -5085,9 +5052,39 @@
    "link": "https://s.shopee.com.br/gShcXEhqS",
    "instagram": false,
    "natal": false
+  },
+  {
+   "numero": 421,
+   "data": "2026-12-25T19:40-03:00",
+   "loja": "Shopee",
+   "titulo": "Canetinhas Colorir Bobbie Bob Touch Varias Cores Ponta Dupla Colorir Marcador Marca Texto Livro Livrinho Colorir",
+   "preco": 11.9,
+   "preco_antigo": 28.33,
+   "desconto": 58,
+   "nota": 4.8,
+   "vendas": 221,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mv6hnbpqy0ao48",
+   "link": "https://s.shopee.com.br/W9HYZDQMU",
+   "instagram": false,
+   "natal": false
+  },
+  {
+   "numero": 422,
+   "data": "2026-12-25T19:40-03:00",
+   "loja": "Shopee",
+   "titulo": "Do dia para a noite | Bobbie Goods | Livro De colorir Oficial",
+   "preco": 17.5,
+   "preco_antigo": 33.02,
+   "desconto": 47,
+   "nota": 4.9,
+   "vendas": 1046,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zve-mmlsgh8wnfup13",
+   "link": "https://s.shopee.com.br/4B2ZvIzKOu",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "25/12/2026 18:36",
+ "atualizado": "25/12/2026 19:40",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
