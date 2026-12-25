@@ -1,36 +1,6 @@
 {
- "ultimo_numero": 418,
+ "ultimo_numero": 420,
  "ofertas": [
-  {
-   "numero": 116,
-   "data": "2026-12-13T16:08-03:00",
-   "loja": "Shopee",
-   "titulo": "KIT 10-30 Relógio De Led M4 Atacado Revenda Festa Lembrancinha Presente À Prova D'água",
-   "preco": 41.9,
-   "preco_antigo": 89.15,
-   "desconto": 53,
-   "nota": 4.9,
-   "vendas": 431,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-ma30h4y1s9bt78",
-   "link": "https://s.shopee.com.br/9KkMhYW2iU",
-   "instagram": false,
-   "natal": true
-  },
-  {
-   "numero": 117,
-   "data": "2026-12-13T17:08-03:00",
-   "loja": "Shopee",
-   "titulo": "Kit Hidratantes Labiais WNPL Sabor Frutas - Lip Balm Reparador Lábios Secos - Presente Perfeito",
-   "preco": 18.0,
-   "preco_antigo": 32.73,
-   "desconto": 45,
-   "nota": 4.9,
-   "vendas": 103,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mo1mcc2qkjya0e",
-   "link": "https://s.shopee.com.br/8VBFm7ccKb",
-   "instagram": false,
-   "natal": true
-  },
   {
    "numero": 118,
    "data": "2026-12-13T17:08-03:00",
@@ -5082,9 +5052,39 @@
    "link": "https://s.shopee.com.br/20y598MEev",
    "instagram": false,
    "natal": false
+  },
+  {
+   "numero": 419,
+   "data": "2026-12-25T17:38-03:00",
+   "loja": "Shopee",
+   "titulo": "Kit 6 Forma de Silicone para Fritadeira Air Fryer com Alça Antiaderente Cozinha",
+   "preco": 12.49,
+   "preco_antigo": 69.39,
+   "desconto": 82,
+   "nota": 4.6,
+   "vendas": 8192,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk35l9kuakg158",
+   "link": "https://s.shopee.com.br/2Lavbb41wY",
+   "instagram": false,
+   "natal": false
+  },
+  {
+   "numero": 420,
+   "data": "2026-12-25T17:38-03:00",
+   "loja": "Shopee",
+   "titulo": "Kit 100 Forma de airfryer descartavel antiaderente de papel cozinha quadrado fritadeira cozimento",
+   "preco": 16.98,
+   "preco_antigo": 70.75,
+   "desconto": 76,
+   "nota": 4.7,
+   "vendas": 2316,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l5-mvhiu678rkea1f",
+   "link": "https://s.shopee.com.br/gShcXEhqS",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "25/12/2026 16:42",
+ "atualizado": "25/12/2026 17:38",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
