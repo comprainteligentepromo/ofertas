@@ -1,42 +1,6 @@
 {
- "ultimo_numero": 400,
+ "ultimo_numero": 402,
  "ofertas": [
-  {
-   "numero": 98,
-   "data": "2026-12-12T19:09-03:00",
-   "loja": "Shopee",
-   "titulo": "Carrinho de Passeio Infantil Quadriciclo Musical com Empurrador Farol Brinquedo Andador Buggy UTV",
-   "preco": 359.87,
-   "preco_antigo": 999.64,
-   "desconto": 64,
-   "nota": 4.8,
-   "vendas": 827,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2s5htox16fpfd",
-   "link": "https://s.shopee.com.br/8fUeVs0MRp",
-   "instagram": true,
-   "natal": false,
-   "ig_em": "2026-12-12T19:11-03:00",
-   "ig_id": "17918714496282069",
-   "ig_tipo": "reel"
-  },
-  {
-   "numero": 99,
-   "data": "2026-12-12T19:09-03:00",
-   "loja": "Shopee",
-   "titulo": "Colar Relicário Mini com 2 Fotos Banhado a Prata 925 + Caixa Presente Romântico Aniversário Amigo Secreto Presente Natal",
-   "preco": 47.8,
-   "preco_antigo": 79.67,
-   "desconto": 40,
-   "nota": 4.9,
-   "vendas": 156,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztx-mktvk1hvc16of2",
-   "link": "https://s.shopee.com.br/3LT7hAriJm",
-   "instagram": true,
-   "natal": false,
-   "ig_em": "2026-12-12T19:11-03:00",
-   "ig_id": "17918714496282069",
-   "ig_tipo": "reel"
-  },
   {
    "numero": 100,
    "data": "2026-12-12T19:09-03:00",
@@ -5097,9 +5061,39 @@
    "ig_em": "2026-12-25T08:08-03:00",
    "ig_id": "18142964197652882",
    "ig_tipo": "story"
+  },
+  {
+   "numero": 401,
+   "data": "2026-12-25T09:08-03:00",
+   "loja": "Shopee",
+   "titulo": "Livro para Colorir Volume 2 Natal 100 Folhas de 180 Gramatura Cozy Christimas ComfyDays",
+   "preco": 33.9,
+   "preco_antigo": 89.21,
+   "desconto": 62,
+   "nota": 4.9,
+   "vendas": 716,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2ay4qr1ixc683",
+   "link": "https://s.shopee.com.br/4LLzQEBv0Q",
+   "instagram": false,
+   "natal": false
+  },
+  {
+   "numero": 402,
+   "data": "2026-12-25T09:08-03:00",
+   "loja": "Mercado Livre",
+   "titulo": "Creatina Monohidratada 1kg 100% Pura - Dark Lab",
+   "preco": 78.9,
+   "preco_antigo": 159.9,
+   "desconto": 51,
+   "nota": null,
+   "vendas": null,
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_603981-MLA115262802698_082026-P.webp",
+   "link": "https://meli.la/1G2N4Ns",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "25/12/2026 08:08",
+ "atualizado": "25/12/2026 09:08",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
