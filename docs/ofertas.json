@@ -4804,8 +4804,11 @@
    "vendas": 2604,
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820md-mwransakomiob7",
    "link": "https://s.shopee.com.br/2gDlYMILzP",
-   "instagram": false,
-   "natal": false
+   "instagram": true,
+   "natal": false,
+   "ig_em": "2026-12-25T20:35-03:00",
+   "ig_id": "17972156871210199",
+   "ig_tipo": "story"
   },
   {
    "numero": 406,
@@ -5090,7 +5093,7 @@
    "ig_tipo": "reel"
   }
  ],
- "atualizado": "25/12/2026 19:42",
+ "atualizado": "25/12/2026 20:35",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
@@ -5440,7 +5443,7 @@
    "ig_id": "18135544951869757"
   }
  },
- "ultima_rodada": "2026-12-25T19:42-03:00",
+ "ultima_rodada": "2026-12-25T20:35-03:00",
  "resumos": {
   "2026-12-09": true,
   "2026-12-10": true,
