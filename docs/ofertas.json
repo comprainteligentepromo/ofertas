@@ -1,24 +1,6 @@
 {
- "ultimo_numero": 399,
+ "ultimo_numero": 400,
  "ofertas": [
-  {
-   "numero": 97,
-   "data": "2026-12-12T19:09-03:00",
-   "loja": "Shopee",
-   "titulo": "Colar Relicário Coração com Foto Banhado a Prata + Caixa Presente Romântico Amigo Secreto Presente Natal",
-   "preco": 45.8,
-   "preco_antigo": 80.35,
-   "desconto": 43,
-   "nota": 4.9,
-   "vendas": 101,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81zue-mktvk1hmy1356f",
-   "link": "https://s.shopee.com.br/8AYNux2CAQ",
-   "instagram": true,
-   "natal": false,
-   "ig_em": "2026-12-12T19:11-03:00",
-   "ig_id": "17918714496282069",
-   "ig_tipo": "reel"
-  },
   {
    "numero": 98,
    "data": "2026-12-12T19:09-03:00",
@@ -5097,9 +5079,24 @@
    "ig_em": "2026-12-24T19:47-03:00",
    "ig_id": "18121122992609059",
    "ig_tipo": "reel"
+  },
+  {
+   "numero": 400,
+   "data": "2026-12-25T08:08-03:00",
+   "loja": "Mercado Livre",
+   "titulo": "Filamento PLA Voolt3D High Speed Premium de 1.75mm e 1kg Verde Velvet",
+   "preco": 78.99,
+   "preco_antigo": 119.9,
+   "desconto": 34,
+   "nota": null,
+   "vendas": null,
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_647571-MLA116549201715_082026-P.webp",
+   "link": "https://meli.la/27MPJGS",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "24/12/2026 22:58",
+ "atualizado": "25/12/2026 08:08",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
