@@ -1,21 +1,6 @@
 {
- "ultimo_numero": 414,
+ "ultimo_numero": 415,
  "ofertas": [
-  {
-   "numero": 112,
-   "data": "2026-12-13T13:07-03:00",
-   "loja": "Shopee",
-   "titulo": "Watersy Garrafa Térmica Portátil 532ml Aço Inox Sem BPA Presente para Viagem Trabalho",
-   "preco": 28.89,
-   "preco_antigo": 65.66,
-   "desconto": 56,
-   "nota": 5.0,
-   "vendas": 2971,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mvbay00lsiyq90",
-   "link": "https://s.shopee.com.br/1qeLZNwmz6",
-   "instagram": false,
-   "natal": true
-  },
   {
    "numero": 113,
    "data": "2026-12-13T13:08-03:00",
@@ -5082,9 +5067,24 @@
    "ig_em": "2026-12-25T12:44-03:00",
    "ig_id": "17896675146456429",
    "ig_tipo": "carrossel"
+  },
+  {
+   "numero": 415,
+   "data": "2026-12-25T13:43-03:00",
+   "loja": "Shopee",
+   "titulo": "ROMANTIC CROWN Copo Térmico Inox Portátil 1200ml/600ml com Tampa e Canudo Garrafa Térmica Inoxidável",
+   "preco": 39.99,
+   "preco_antigo": 79.98,
+   "desconto": 50,
+   "nota": 5.0,
+   "vendas": 2295,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi59t0ifxfk25c",
+   "link": "https://s.shopee.com.br/9pgwHCozhV",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "25/12/2026 12:44",
+ "atualizado": "25/12/2026 13:43",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
