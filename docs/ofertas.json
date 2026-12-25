@@ -1,39 +1,6 @@
 {
- "ultimo_numero": 415,
+ "ultimo_numero": 417,
  "ofertas": [
-  {
-   "numero": 113,
-   "data": "2026-12-13T13:08-03:00",
-   "loja": "Shopee",
-   "titulo": "Diversos modelos de bolsas térmicas, lancheiras, porta-garrafas, portáteis, ideais para o trabalho e para a academia.",
-   "preco": 20.99,
-   "preco_antigo": 49.98,
-   "desconto": 58,
-   "nota": 4.8,
-   "vendas": 2335,
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-824hs-mdvqwtu13abm6f",
-   "link": "https://s.shopee.com.br/gSOBF5hPE",
-   "instagram": false,
-   "natal": true
-  },
-  {
-   "numero": 114,
-   "data": "2026-12-13T14:08-03:00",
-   "loja": "Shopee",
-   "titulo": "Mangueira Fita LED Neon Flex 1m a 10metros Branco Quente / Branco Frio110v/220V",
-   "preco": 36.75,
-   "preco_antigo": 204.17,
-   "desconto": 82,
-   "nota": 4.8,
-   "vendas": 2868,
-   "imagem": "https://cf.shopee.com.br/file/br-11134201-820m2-mr8plomk3n5zca",
-   "link": "https://s.shopee.com.br/2Vu2QjsAjR",
-   "instagram": true,
-   "natal": false,
-   "ig_em": "2026-12-13T14:08-03:00",
-   "ig_id": "17933487957180359",
-   "ig_tipo": "story"
-  },
   {
    "numero": 115,
    "data": "2026-12-13T15:05-03:00",
@@ -5085,9 +5052,39 @@
    "link": "https://s.shopee.com.br/9pgwHCozhV",
    "instagram": false,
    "natal": false
+  },
+  {
+   "numero": 416,
+   "data": "2026-12-25T14:38-03:00",
+   "loja": "Shopee",
+   "titulo": "ORIGINAL - Caixa de som com Bluetooth, Led modelo Alexa DE UM APARELHO SUPER BASS",
+   "preco": 46.99,
+   "preco_antigo": 195.79,
+   "desconto": 76,
+   "nota": 4.7,
+   "vendas": 639,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mga94n5gip6s74",
+   "link": "https://s.shopee.com.br/20y50bGQ2D",
+   "instagram": false,
+   "natal": false
+  },
+  {
+   "numero": 417,
+   "data": "2026-12-25T14:38-03:00",
+   "loja": "Shopee",
+   "titulo": "Caixa de som Bluetooth Portátil Com Led RGB Portátil FM USB TWS 30W Para Praia, Festa ou Viagem",
+   "preco": 115.96,
+   "preco_antigo": 297.33,
+   "desconto": 61,
+   "nota": 4.8,
+   "vendas": 3224,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lqo1mmf95gcjc2",
+   "link": "https://s.shopee.com.br/3qPjBy9N4p",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "25/12/2026 13:43",
+ "atualizado": "25/12/2026 14:38",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
@@ -5427,7 +5424,7 @@
    "ig_id": "18121122992609059"
   }
  },
- "ultima_rodada": "2026-12-25T13:43-03:00",
+ "ultima_rodada": "2026-12-25T14:38-03:00",
  "resumos": {
   "2026-12-09": true,
   "2026-12-10": true,
