@@ -1,39 +1,6 @@
 {
- "ultimo_numero": 428,
+ "ultimo_numero": 430,
  "ofertas": [
-  {
-   "numero": 126,
-   "data": "2026-12-13T20:08-03:00",
-   "loja": "Shopee",
-   "titulo": "10/20 Kit Carteira Pequena Ideal Para Lembrancinha Presente Mimo Couro Sintético Masculino Feminino",
-   "preco": 19.99,
-   "preco_antigo": 39.98,
-   "desconto": 50,
-   "nota": 4.7,
-   "vendas": 448,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mj9u7yibq96pd8",
-   "link": "https://s.shopee.com.br/9AQwli7pk8",
-   "instagram": false,
-   "natal": true
-  },
-  {
-   "numero": 127,
-   "data": "2026-12-13T20:09-03:00",
-   "loja": "Shopee",
-   "titulo": "Cordão de Luzes LED Solar 10m/20m para Uso Externo, 8 Funções, Prova d'Água, Decoração de Natal",
-   "preco": 49.99,
-   "preco_antigo": 166.63,
-   "desconto": 70,
-   "nota": 4.8,
-   "vendas": 6362,
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82589-mgew8ukw0b2kba",
-   "link": "https://s.shopee.com.br/A003hDUqxZ",
-   "instagram": true,
-   "natal": true,
-   "ig_em": "2026-12-13T20:10-03:00",
-   "ig_id": "18144777115542404",
-   "ig_tipo": "story"
-  },
   {
    "numero": 128,
    "data": "2026-12-14T08:08-03:00",
@@ -5088,9 +5055,39 @@
    "link": "https://meli.la/2HEsPXh",
    "instagram": false,
    "natal": false
+  },
+  {
+   "numero": 429,
+   "data": "2026-12-26T11:08-03:00",
+   "loja": "Shopee",
+   "titulo": "Smartwatch MINI 38MM PRO Com monitor De Frequência Cardíaca Do Computador São Paulo pronta entrega",
+   "preco": 55.98,
+   "preco_antigo": 199.93,
+   "desconto": 72,
+   "nota": 4.8,
+   "vendas": 1758,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mg4sqr0e5nggcd",
+   "link": "https://s.shopee.com.br/7pvtJmm8S1",
+   "instagram": false,
+   "natal": false
+  },
+  {
+   "numero": 430,
+   "data": "2026-12-26T11:08-03:00",
+   "loja": "Mercado Livre",
+   "titulo": "Samsung Galaxy Buds Core branco",
+   "preco": 212,
+   "preco_antigo": 299.9,
+   "desconto": 29,
+   "nota": null,
+   "vendas": null,
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_967872-MLA87279987383_072025-P.webp",
+   "link": "https://meli.la/19bUbRh",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "26/12/2026 10:08",
+ "atualizado": "26/12/2026 11:08",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
