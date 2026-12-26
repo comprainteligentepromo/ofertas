@@ -1,42 +1,6 @@
 {
- "ultimo_numero": 426,
+ "ultimo_numero": 428,
  "ofertas": [
-  {
-   "numero": 124,
-   "data": "2026-12-13T19:06-03:00",
-   "loja": "Shopee",
-   "titulo": "Colar Personalizado Com Foto Casal Pet com Frase Aço Inoxidável a Laser  + caixa de Presente Amigo Secreto Present Natal",
-   "preco": 44.9,
-   "preco_antigo": 80.18,
-   "desconto": 44,
-   "nota": 4.9,
-   "vendas": 131,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m3-mu16d7qkjsoz41",
-   "link": "https://s.shopee.com.br/4Vf78tCyah",
-   "instagram": true,
-   "natal": false,
-   "ig_em": "2026-12-13T19:07-03:00",
-   "ig_id": "18027635777941408",
-   "ig_tipo": "reel"
-  },
-  {
-   "numero": 125,
-   "data": "2026-12-13T19:06-03:00",
-   "loja": "Shopee",
-   "titulo": "Blocos de montar infantil Brinquedo educativo Mini brinquedos Brinquedo",
-   "preco": 3.98,
-   "preco_antigo": 13.27,
-   "desconto": 70,
-   "nota": 4.9,
-   "vendas": 1203,
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7ra1s-m4rmynogvubl03",
-   "link": "https://s.shopee.com.br/2BHAJ6OvPP",
-   "instagram": true,
-   "natal": false,
-   "ig_em": "2026-12-13T19:07-03:00",
-   "ig_id": "18027635777941408",
-   "ig_tipo": "reel"
-  },
   {
    "numero": 126,
    "data": "2026-12-13T20:08-03:00",
@@ -5091,9 +5055,39 @@
    "link": "https://meli.la/2pDo3rs",
    "instagram": false,
    "natal": false
+  },
+  {
+   "numero": 427,
+   "data": "2026-12-26T10:08-03:00",
+   "loja": "Shopee",
+   "titulo": "Elástico Extensor de Exercícios Pull Reducer Multi Função Academia Em Casa Uso Profissional",
+   "preco": 15.88,
+   "preco_antigo": 69.04,
+   "desconto": 77,
+   "nota": 4.8,
+   "vendas": 598,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-823q1-mp87z59k99fx55",
+   "link": "https://s.shopee.com.br/70MmG7dufo",
+   "instagram": false,
+   "natal": false
+  },
+  {
+   "numero": 428,
+   "data": "2026-12-26T10:08-03:00",
+   "loja": "Mercado Livre",
+   "titulo": "Smartphone Moto g06 4G Tela 6,9 256GB Câmera 50MP Motorola",
+   "preco": 1198,
+   "preco_antigo": 1699,
+   "desconto": 29,
+   "nota": null,
+   "vendas": null,
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_980483-MLA91807112934_092025-P.webp",
+   "link": "https://meli.la/2HEsPXh",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "26/12/2026 09:08",
+ "atualizado": "26/12/2026 10:08",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
