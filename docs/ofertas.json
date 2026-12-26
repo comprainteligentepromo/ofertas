@@ -4831,8 +4831,11 @@
    "vendas": null,
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_730568-MLA99983575997_112025-P.webp",
    "link": "https://meli.la/2pDo3rs",
-   "instagram": false,
-   "natal": false
+   "instagram": true,
+   "natal": false,
+   "ig_em": "2026-12-26T16:09-03:00",
+   "ig_id": "17953245687071769",
+   "ig_tipo": "story"
   },
   {
    "numero": 427,
@@ -5090,7 +5093,7 @@
    "natal": false
   }
  ],
- "atualizado": "26/12/2026 16:08",
+ "atualizado": "26/12/2026 16:09",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
@@ -5451,7 +5454,7 @@
    "ig_id": "18135544951869757"
   }
  },
- "ultima_rodada": "2026-12-26T15:09-03:00",
+ "ultima_rodada": "2026-12-26T16:09-03:00",
  "resumos": {
   "2026-12-09": true,
   "2026-12-10": true,
