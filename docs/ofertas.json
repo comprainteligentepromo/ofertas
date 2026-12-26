@@ -1,24 +1,6 @@
 {
- "ultimo_numero": 437,
+ "ultimo_numero": 438,
  "ofertas": [
-  {
-   "numero": 135,
-   "data": "2026-12-14T13:09-03:00",
-   "loja": "Shopee",
-   "titulo": "Balão Metalizado Papai Noel 149 cm Decoração de Natal Grande.",
-   "preco": 32.94,
-   "preco_antigo": 59.89,
-   "desconto": 45,
-   "nota": 4.9,
-   "vendas": 295,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820le-muwun6ckzzsx29",
-   "link": "https://s.shopee.com.br/BW9BIEkjd",
-   "instagram": true,
-   "natal": false,
-   "ig_em": "2026-12-14T13:09-03:00",
-   "ig_id": "18138332404742872",
-   "ig_tipo": "carrossel"
-  },
   {
    "numero": 136,
    "data": "2026-12-14T13:09-03:00",
@@ -5088,9 +5070,24 @@
    "ig_em": "2026-12-26T12:10-03:00",
    "ig_id": "18107394692413796",
    "ig_tipo": "carrossel"
+  },
+  {
+   "numero": 438,
+   "data": "2026-12-26T13:08-03:00",
+   "loja": "Mercado Livre",
+   "titulo": "Chinelo Unissex Top Havaianas Liso",
+   "preco": 34.9,
+   "preco_antigo": 69.99,
+   "desconto": 50,
+   "nota": null,
+   "vendas": null,
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_740930-MLA100107121067_122025-P.webp",
+   "link": "https://meli.la/1gJnDSf",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "26/12/2026 12:10",
+ "atualizado": "26/12/2026 13:08",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
