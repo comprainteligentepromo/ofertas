@@ -1,24 +1,6 @@
 {
- "ultimo_numero": 438,
+ "ultimo_numero": 439,
  "ofertas": [
-  {
-   "numero": 136,
-   "data": "2026-12-14T13:09-03:00",
-   "loja": "Shopee",
-   "titulo": "Fone de Ouvido Bluetooth 5.0 Sem Fio Headset Bateria de Longa Duração Fone Corrida Academia",
-   "preco": 45.9,
-   "preco_antigo": 71.72,
-   "desconto": 36,
-   "nota": 4.9,
-   "vendas": 834,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m2-mvnm9py4mbk200",
-   "link": "https://s.shopee.com.br/3g5xtQwDh8",
-   "instagram": true,
-   "natal": false,
-   "ig_em": "2026-12-14T13:09-03:00",
-   "ig_id": "18138332404742872",
-   "ig_tipo": "carrossel"
-  },
   {
    "numero": 137,
    "data": "2026-12-14T14:09-03:00",
@@ -5088,9 +5070,24 @@
    "link": "https://meli.la/1gJnDSf",
    "instagram": false,
    "natal": false
+  },
+  {
+   "numero": 439,
+   "data": "2026-12-26T14:08-03:00",
+   "loja": "Shopee",
+   "titulo": "Caderno Montar Cenário 3D Adesivos Miniatura 45p Kawaii Diy Papelaria Criativa Material Book Colagem Fofa",
+   "preco": 18.99,
+   "preco_antigo": 90.43,
+   "desconto": 79,
+   "nota": 4.9,
+   "vendas": 451,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ae-mx2oo8q0ywbj88",
+   "link": "https://s.shopee.com.br/1qegN6P7jd",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "26/12/2026 13:08",
+ "atualizado": "26/12/2026 14:08",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
