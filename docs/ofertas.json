@@ -1,42 +1,6 @@
 {
- "ultimo_numero": 424,
+ "ultimo_numero": 426,
  "ofertas": [
-  {
-   "numero": 122,
-   "data": "2026-12-13T19:06-03:00",
-   "loja": "Shopee",
-   "titulo": "Fone De Ouvido Bluetooth Orelha Gatinho Infantil Led Sem Fio",
-   "preco": 24.73,
-   "preco_antigo": 95.12,
-   "desconto": 74,
-   "nota": 4.9,
-   "vendas": 7118,
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-820nh-mnq01ce18zr689",
-   "link": "https://s.shopee.com.br/1Li5N4OghI",
-   "instagram": true,
-   "natal": false,
-   "ig_em": "2026-12-13T19:07-03:00",
-   "ig_id": "18027635777941408",
-   "ig_tipo": "reel"
-  },
-  {
-   "numero": 123,
-   "data": "2026-12-13T19:06-03:00",
-   "loja": "Shopee",
-   "titulo": "1/2/5 Pcs Colorido Fio Fada 2M Com Luzes Led Fada Para Decoração De Casa e Natal Festa",
-   "preco": 8.99,
-   "preco_antigo": 26.44,
-   "desconto": 66,
-   "nota": 4.6,
-   "vendas": 8896,
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8257v-mwiae3ykz1u9e8",
-   "link": "https://s.shopee.com.br/8fUg6XxFfZ",
-   "instagram": true,
-   "natal": false,
-   "ig_em": "2026-12-13T19:07-03:00",
-   "ig_id": "18027635777941408",
-   "ig_tipo": "reel"
-  },
   {
    "numero": 124,
    "data": "2026-12-13T19:06-03:00",
@@ -5094,9 +5058,39 @@
    "link": "https://meli.la/1wj2VgF",
    "instagram": false,
    "natal": false
+  },
+  {
+   "numero": 425,
+   "data": "2026-12-26T09:08-03:00",
+   "loja": "Shopee",
+   "titulo": "Kit 4 Capas de Almofada 40x40 Suede Luxo Decorativa para Sofá Sala Quarto Macia com Zíper",
+   "preco": 34.99,
+   "preco_antigo": 79.52,
+   "desconto": 56,
+   "nota": 4.9,
+   "vendas": 2660,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mmm1sfjpscna7b",
+   "link": "https://s.shopee.com.br/7AgCOIFRSy",
+   "instagram": false,
+   "natal": false
+  },
+  {
+   "numero": 426,
+   "data": "2026-12-26T09:08-03:00",
+   "loja": "Mercado Livre",
+   "titulo": "Fone De Ouvido Soundcore by Anker P20i Graves Poderosos e Impactantes Bluetooth 5.3 30H de Reprodução Resistência à Água 2 Mics IA para Chamadas Claras Personalização de Som via App Cor Preto",
+   "preco": 149,
+   "preco_antigo": 299,
+   "desconto": 50,
+   "nota": null,
+   "vendas": null,
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_730568-MLA99983575997_112025-P.webp",
+   "link": "https://meli.la/2pDo3rs",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "26/12/2026 08:08",
+ "atualizado": "26/12/2026 09:08",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
