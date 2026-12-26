@@ -1,21 +1,6 @@
 {
- "ultimo_numero": 440,
+ "ultimo_numero": 441,
  "ofertas": [
-  {
-   "numero": 138,
-   "data": "2026-12-14T14:09-03:00",
-   "loja": "Mercado Livre",
-   "titulo": "Câmera Intelbras ip mibo Im5sc Com Wi-fi Full Hd Branca",
-   "preco": 187.42,
-   "preco_antigo": 314.9,
-   "desconto": 40,
-   "nota": null,
-   "vendas": null,
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_956317-MLA99482016644_112025-P.webp",
-   "link": "https://meli.la/2AkVSLF",
-   "instagram": false,
-   "natal": false
-  },
   {
    "numero": 139,
    "data": "2026-12-14T15:08-03:00",
@@ -5088,9 +5073,24 @@
    "ig_em": "2026-12-26T15:09-03:00",
    "ig_id": "18143194669728063",
    "ig_tipo": "story"
+  },
+  {
+   "numero": 441,
+   "data": "2026-12-26T16:08-03:00",
+   "loja": "Shopee",
+   "titulo": "Quadro Decorativo Religioso Leão de Judá Salmos 91 Bíblia Fé Sala Quarto",
+   "preco": 19.98,
+   "preco_antigo": 33.3,
+   "desconto": 40,
+   "nota": 4.8,
+   "vendas": 211,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mab4ptmqq0fq0a",
+   "link": "https://s.shopee.com.br/2VuNIbVQaH",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "26/12/2026 15:09",
+ "atualizado": "26/12/2026 16:08",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
