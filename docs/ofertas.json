@@ -1,42 +1,6 @@
 {
- "ultimo_numero": 461,
+ "ultimo_numero": 463,
  "ofertas": [
-  {
-   "numero": 159,
-   "data": "2026-12-15T13:08-03:00",
-   "loja": "Shopee",
-   "titulo": "Relógio Feminino Cobra Elegante Com Pedras Pulseira Elástica Prata Rose e Our Strass Presente Natal Amigo Secreto",
-   "preco": 27.4,
-   "preco_antigo": 46.44,
-   "desconto": 41,
-   "nota": 4.9,
-   "vendas": 170,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ly-mwa133vmwtmrd1",
-   "link": "https://s.shopee.com.br/BWAm8u4Pc",
-   "instagram": true,
-   "natal": true,
-   "ig_em": "2026-12-15T13:09-03:00",
-   "ig_id": "18103683050678639",
-   "ig_tipo": "story"
-  },
-  {
-   "numero": 161,
-   "data": "2026-12-15T14:26-03:00",
-   "loja": "Shopee",
-   "titulo": "3M Bivolt 110V–220V Cortina de Luz Natal Estrela 5 Pontas, Pisca-pisca LED, Quintal KL-511",
-   "preco": 32.99,
-   "preco_antigo": 99.97,
-   "desconto": 67,
-   "nota": 4.9,
-   "vendas": 6796,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-msnpda76ji100f",
-   "link": "https://s.shopee.com.br/A006ZXCr7E",
-   "instagram": true,
-   "natal": true,
-   "ig_em": "2026-12-15T15:20-03:00",
-   "ig_id": "17893407054478779",
-   "ig_tipo": "story"
-  },
   {
    "numero": 162,
    "data": "2026-12-15T14:26-03:00",
@@ -5085,9 +5049,39 @@
    "link": "https://s.shopee.com.br/40jCePEwRz",
    "instagram": false,
    "natal": false
+  },
+  {
+   "numero": 462,
+   "data": "2026-12-27T16:37-03:00",
+   "loja": "Shopee",
+   "titulo": "Jogo de Lençol 400 fios Toque Suave e Acetinado Berço Solteiro Casal Queen King 02 e 03 Peças",
+   "preco": 15.89,
+   "preco_antigo": 158.9,
+   "desconto": 90,
+   "nota": 4.8,
+   "vendas": 16759,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m82atd2bm5f53a",
+   "link": "https://s.shopee.com.br/5qAqtbzkRv",
+   "instagram": false,
+   "natal": false
+  },
+  {
+   "numero": 463,
+   "data": "2026-12-27T16:37-03:00",
+   "loja": "Shopee",
+   "titulo": "Remédio Carrapato Pulgas Para Cachorro Que Dura 6 Meses 4 comprimidos - envio imediato",
+   "preco": 15.9,
+   "preco_antigo": 53.0,
+   "desconto": 70,
+   "nota": 4.8,
+   "vendas": 6138,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-mwpno6mj3mkje4",
+   "link": "https://s.shopee.com.br/3g6MJdCOdm",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "27/12/2026 15:42",
+ "atualizado": "27/12/2026 16:37",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
@@ -5468,7 +5462,7 @@
    "ig_id": "18120568772464393"
   }
  },
- "ultima_rodada": "2026-12-27T15:42-03:00",
+ "ultima_rodada": "2026-12-27T16:37-03:00",
  "resumos": {
   "2026-12-09": true,
   "2026-12-10": true,
