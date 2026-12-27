@@ -1,24 +1,6 @@
 {
- "ultimo_numero": 463,
+ "ultimo_numero": 464,
  "ofertas": [
-  {
-   "numero": 162,
-   "data": "2026-12-15T14:26-03:00",
-   "loja": "Shopee",
-   "titulo": "Canetas 3D Puff Popcorn Kit com 6 Cores para Arte em Relevo Efeito 3D DIY Cartões Scrapbook e Artesanato",
-   "preco": 34.99,
-   "preco_antigo": 71.41,
-   "desconto": 51,
-   "nota": 4.6,
-   "vendas": 23,
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a1-mrilmkddnithc7",
-   "link": "https://s.shopee.com.br/2gDVq6LxmU",
-   "instagram": true,
-   "natal": false,
-   "ig_em": "2026-12-15T14:27-03:00",
-   "ig_id": "18136447888741343",
-   "ig_tipo": "carrossel"
-  },
   {
    "numero": 163,
    "data": "2026-12-15T14:26-03:00",
@@ -5079,9 +5061,24 @@
    "link": "https://s.shopee.com.br/3g6MJdCOdm",
    "instagram": false,
    "natal": false
+  },
+  {
+   "numero": 464,
+   "data": "2026-12-27T17:38-03:00",
+   "loja": "Shopee",
+   "titulo": "Abajur Recarregável Touch Luminária Retrátil em Aço com Luz de Led Branco Quente Ajustável-USB",
+   "preco": 32.98,
+   "preco_antigo": 99.94,
+   "desconto": 67,
+   "nota": 4.8,
+   "vendas": 2326,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbpku4t6ql3t16",
+   "link": "https://s.shopee.com.br/7AgEYDvhfk",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "27/12/2026 16:37",
+ "atualizado": "27/12/2026 17:38",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
