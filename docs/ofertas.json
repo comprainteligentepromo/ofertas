@@ -1,39 +1,6 @@
 {
- "ultimo_numero": 457,
+ "ultimo_numero": 459,
  "ofertas": [
-  {
-   "numero": 155,
-   "data": "2026-12-15T10:08-03:00",
-   "loja": "Shopee",
-   "titulo": "Kit 3 Luminaria de emergencia 30 leds 2W Branco Frio",
-   "preco": 41.9,
-   "preco_antigo": 130.94,
-   "desconto": 68,
-   "nota": 4.8,
-   "vendas": 3052,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mf-mu3sumfeuio007",
-   "link": "https://s.shopee.com.br/2BHExQ6i6v",
-   "instagram": true,
-   "natal": true,
-   "ig_em": "2026-12-15T10:08-03:00",
-   "ig_id": "18020792348992914",
-   "ig_tipo": "story"
-  },
-  {
-   "numero": 156,
-   "data": "2026-12-15T11:08-03:00",
-   "loja": "Mercado Livre",
-   "titulo": "Calça Jeans Feminina Wide Leg Reta Cintura Alta",
-   "preco": 49.99,
-   "preco_antigo": null,
-   "desconto": 0,
-   "nota": null,
-   "vendas": null,
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_652768-MLB121375026293_112026-P.webp",
-   "link": "https://meli.la/1RsSwh9",
-   "instagram": false,
-   "natal": false
-  },
   {
    "numero": 157,
    "data": "2026-12-15T11:53-03:00",
@@ -5085,9 +5052,39 @@
    "link": "https://s.shopee.com.br/6q3Nt3l8Cg",
    "instagram": false,
    "natal": false
+  },
+  {
+   "numero": 458,
+   "data": "2026-12-27T14:31-03:00",
+   "loja": "Shopee",
+   "titulo": "Expositor de Perfumes Cosméticos 3 Andares Multiuso Organizador Prateleira Diamante Acrílico Porta Maquiagem Beleza",
+   "preco": 29.99,
+   "preco_antigo": 69.74,
+   "desconto": 57,
+   "nota": 5.0,
+   "vendas": 1623,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1qfaspn0ejuf9",
+   "link": "https://s.shopee.com.br/1D3oEaYaI",
+   "instagram": false,
+   "natal": false
+  },
+  {
+   "numero": 459,
+   "data": "2026-12-27T14:31-03:00",
+   "loja": "Shopee",
+   "titulo": "ANA1108 Conjunto com 13 unidades Pincéis De Maquiagem Contorno Kabuki Profissional",
+   "preco": 11.98,
+   "preco_antigo": 29.22,
+   "desconto": 59,
+   "nota": 4.7,
+   "vendas": 10514,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lk-mmvxxzgnjh1g4c",
+   "link": "https://s.shopee.com.br/3VmvyfRZ0B",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "27/12/2026 13:37",
+ "atualizado": "27/12/2026 14:31",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
@@ -5468,7 +5465,7 @@
    "ig_id": "18120568772464393"
   }
  },
- "ultima_rodada": "2026-12-27T13:37-03:00",
+ "ultima_rodada": "2026-12-27T14:31-03:00",
  "resumos": {
   "2026-12-09": true,
   "2026-12-10": true,
