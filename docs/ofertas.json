@@ -1,36 +1,6 @@
 {
- "ultimo_numero": 446,
+ "ultimo_numero": 448,
  "ofertas": [
-  {
-   "numero": 144,
-   "data": "2026-12-14T18:08-03:00",
-   "loja": "Shopee",
-   "titulo": "Caneta de Sobrancelha Fio a Fio 4 Pontas maquiagem À Prova D'Água Preenche Falhas Natural Maquiagem",
-   "preco": 17.98,
-   "preco_antigo": 89.9,
-   "desconto": 80,
-   "nota": 4.7,
-   "vendas": 10594,
-   "imagem": "https://cf.shopee.com.br/file/br-11134211-820l8-ms8njpxdznrb76",
-   "link": "https://s.shopee.com.br/2LacZ4qNoK",
-   "instagram": false,
-   "natal": false
-  },
-  {
-   "numero": 145,
-   "data": "2026-12-14T19:14-03:00",
-   "loja": "Shopee",
-   "titulo": "Maleta Maquiagem Luxuosa Dourado Prata Multicores Kit Completo Sombras Blush Batom Presente Feminino",
-   "preco": 197.74,
-   "preco_antigo": 637.87,
-   "desconto": 69,
-   "nota": 4.9,
-   "vendas": 206,
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b7-mrv39tofzapy46",
-   "link": "https://s.shopee.com.br/2BHAmAaZoq",
-   "instagram": false,
-   "natal": true
-  },
   {
    "numero": 146,
    "data": "2026-12-14T19:14-03:00",
@@ -5091,9 +5061,39 @@
    "ig_em": "2026-12-26T19:11-03:00",
    "ig_id": "18120568772464393",
    "ig_tipo": "reel"
+  },
+  {
+   "numero": 447,
+   "data": "2026-12-27T09:08-03:00",
+   "loja": "Shopee",
+   "titulo": "ROMANTIC CROWN Bolsa Feminina Mão Transversal Ombro Trançada Couro PU Vegan, Clutch Noite Balada Casamento Alça Ajustáve",
+   "preco": 69.99,
+   "preco_antigo": 699.9,
+   "desconto": 90,
+   "nota": 5.0,
+   "vendas": 3023,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lz-mwaxz4a3vx1da5",
+   "link": "https://s.shopee.com.br/1gLHR5RcCE",
+   "instagram": false,
+   "natal": false
+  },
+  {
+   "numero": 448,
+   "data": "2026-12-27T09:08-03:00",
+   "loja": "Shopee",
+   "titulo": "ROMANTIC CROWN Bolsa Feminina Pequena de Ombro Impermeável, Mini Tiracolo de Couro para Trabalho e Festa",
+   "preco": 69.99,
+   "preco_antigo": 699.9,
+   "desconto": 90,
+   "nota": 5.0,
+   "vendas": 4583,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lk-mwaxz4a3uigxd5",
+   "link": "https://s.shopee.com.br/5Av9bWIgsp",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "27/12/2026 08:08",
+ "atualizado": "27/12/2026 09:08",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
