@@ -1,24 +1,6 @@
 {
- "ultimo_numero": 464,
+ "ultimo_numero": 465,
  "ofertas": [
-  {
-   "numero": 163,
-   "data": "2026-12-15T14:26-03:00",
-   "loja": "Shopee",
-   "titulo": "Livro de Colorir Food Coloring Foods Snacks 50 Folhas Desenho Pintura Bobbie Goods Caderno Desenho",
-   "preco": 24.9,
-   "preco_antigo": 80.32,
-   "desconto": 69,
-   "nota": 4.9,
-   "vendas": 25,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lzpjpsafsc9x6d",
-   "link": "https://s.shopee.com.br/8AYSOD11d4",
-   "instagram": true,
-   "natal": false,
-   "ig_em": "2026-12-15T14:27-03:00",
-   "ig_id": "18136447888741343",
-   "ig_tipo": "carrossel"
-  },
   {
    "numero": 164,
    "data": "2026-12-15T14:26-03:00",
@@ -5079,9 +5061,24 @@
    "link": "https://s.shopee.com.br/7AgEYDvhfk",
    "instagram": false,
    "natal": false
+  },
+  {
+   "numero": 465,
+   "data": "2026-12-27T19:37-03:00",
+   "loja": "Shopee",
+   "titulo": "Dias frios Fall-Winter | Bobbie Goods | Livro De colorir Oficial",
+   "preco": 19.9,
+   "preco_antigo": 29.7,
+   "desconto": 33,
+   "nota": 5.0,
+   "vendas": 223,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zv0-mmlsh1auoi6dca",
+   "link": "https://s.shopee.com.br/20y8WvLLzQ",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "27/12/2026 18:33",
+ "atualizado": "27/12/2026 19:37",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
