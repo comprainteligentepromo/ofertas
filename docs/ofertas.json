@@ -1,21 +1,6 @@
 {
- "ultimo_numero": 484,
+ "ultimo_numero": 485,
  "ofertas": [
-  {
-   "numero": 183,
-   "data": "2026-12-16T11:51-03:00",
-   "loja": "Shopee",
-   "titulo": "Sapateira Organizadora com 9 Prateleiras para Organizar Sapatos Calçados Chinelos Roupas Objetos 24 Pares - Black",
-   "preco": 57.99,
-   "preco_antigo": 199.97,
-   "desconto": 71,
-   "nota": 4.8,
-   "vendas": 6441,
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7ratk-ma318jb4a6ng62",
-   "link": "https://s.shopee.com.br/9V3rOrhsKR",
-   "instagram": false,
-   "natal": false
-  },
   {
    "numero": 184,
    "data": "2026-12-16T12:41-03:00",
@@ -5076,9 +5061,24 @@
    "link": "https://s.shopee.com.br/3BA7NwSvRM",
    "instagram": false,
    "natal": false
+  },
+  {
+   "numero": 485,
+   "data": "2026-12-28T18:39-03:00",
+   "loja": "Shopee",
+   "titulo": "Batedor Misturador Mixer Elétrico para Bebidas Leite Café Clara de Ovo 2 em 1",
+   "preco": 18.69,
+   "preco_antigo": 89.0,
+   "desconto": 79,
+   "nota": 4.8,
+   "vendas": 11000,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd48-lupf3z3a40mxf1",
+   "link": "https://s.shopee.com.br/7VJ6bvmeLO",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "28/12/2026 17:41",
+ "atualizado": "28/12/2026 18:39",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
@@ -5479,7 +5479,7 @@
    "ig_id": "18084107138572633"
   }
  },
- "ultima_rodada": "2026-12-28T17:41-03:00",
+ "ultima_rodada": "2026-12-28T18:39-03:00",
  "resumos": {
   "2026-12-09": true,
   "2026-12-10": true,
