@@ -1,24 +1,6 @@
 {
- "ultimo_numero": 465,
+ "ultimo_numero": 466,
  "ofertas": [
-  {
-   "numero": 164,
-   "data": "2026-12-15T14:26-03:00",
-   "loja": "Shopee",
-   "titulo": "Porta Caneta Jaqueta Puff Miniatura | Decoração Geek e Presente Criativo",
-   "preco": 34.9,
-   "preco_antigo": null,
-   "desconto": 0,
-   "nota": 4.8,
-   "vendas": 29,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-mnpxl3czuqde66",
-   "link": "https://s.shopee.com.br/7fcBnI7KLk",
-   "instagram": true,
-   "natal": false,
-   "ig_em": "2026-12-15T14:27-03:00",
-   "ig_id": "18136447888741343",
-   "ig_tipo": "carrossel"
-  },
   {
    "numero": 165,
    "data": "2026-12-15T14:26-03:00",
@@ -5085,9 +5067,24 @@
    "ig_em": "2026-12-27T19:39-03:00",
    "ig_id": "18084107138572633",
    "ig_tipo": "reel"
+  },
+  {
+   "numero": 466,
+   "data": "2026-12-27T23:03-03:00",
+   "loja": "Shopee",
+   "titulo": "Fones de Ouvido Bluetooth 5.4 X55 com Visor LED, Hi-Fi Estéreo, Cancelamento de Ruído, Design à Prova d’Água para Graves",
+   "preco": 32.99,
+   "preco_antigo": 109.97,
+   "desconto": 70,
+   "nota": 4.7,
+   "vendas": 2467,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a9-mu36trol6akg59",
+   "link": "https://s.shopee.com.br/1W1sA6rKK8",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "27/12/2026 21:57",
+ "atualizado": "27/12/2026 23:03",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
@@ -5477,7 +5474,7 @@
    "ig_id": "18084107138572633"
   }
  },
- "ultima_rodada": "2026-12-27T21:57-03:00",
+ "ultima_rodada": "2026-12-27T23:03-03:00",
  "resumos": {
   "2026-12-09": true,
   "2026-12-10": true,
@@ -5496,7 +5493,8 @@
   "2026-12-23": true,
   "2026-12-24": true,
   "2026-12-25": true,
-  "2026-12-26": true
+  "2026-12-26": true,
+  "2026-12-27": true
  },
  "metricas": {
   "2026-12-11": {
@@ -5577,6 +5575,11 @@
   "2026-12-26": {
    "ig_seguidores": 33,
    "ig_posts": 53,
+   "tg_membros": 2
+  },
+  "2026-12-27": {
+   "ig_seguidores": 34,
+   "ig_posts": 55,
    "tg_membros": 2
   }
  }
