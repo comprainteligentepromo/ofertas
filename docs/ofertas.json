@@ -1,21 +1,6 @@
 {
- "ultimo_numero": 470,
+ "ultimo_numero": 471,
  "ofertas": [
-  {
-   "numero": 169,
-   "data": "2026-12-15T18:08-03:00",
-   "loja": "Shopee",
-   "titulo": " Kit de Extensão de Cílios DIY Fluffy D Curly - Conjunto de 200 Peças de 8-16mm",
-   "preco": 14.06,
-   "preco_antigo": 61.13,
-   "desconto": 77,
-   "nota": 4.8,
-   "vendas": 2045,
-   "imagem": "https://cf.shopee.com.br/file/br-11134201-820la-muogrxygmz9c6a",
-   "link": "https://s.shopee.com.br/6AnOFkb1jh",
-   "instagram": false,
-   "natal": true
-  },
   {
    "numero": 170,
    "data": "2026-12-15T18:08-03:00",
@@ -5076,9 +5061,24 @@
    "link": "https://s.shopee.com.br/7KzfpkW6uU",
    "instagram": false,
    "natal": false
+  },
+  {
+   "numero": 471,
+   "data": "2026-12-28T11:04-03:00",
+   "loja": "Shopee",
+   "titulo": "Kit 3/6/12 Marca-Texto Giz 5 Cores Empilhável com Tampa 3D Fofa Material Escolar",
+   "preco": 10.99,
+   "preco_antigo": 29.7,
+   "desconto": 63,
+   "nota": 4.9,
+   "vendas": 938,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lo-mrs17ql93j0l33",
+   "link": "https://s.shopee.com.br/2qXGY6Yyxy",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "28/12/2026 09:57",
+ "atualizado": "28/12/2026 11:04",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
