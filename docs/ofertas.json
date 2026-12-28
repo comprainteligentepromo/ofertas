@@ -1,42 +1,6 @@
 {
- "ultimo_numero": 466,
+ "ultimo_numero": 468,
  "ofertas": [
-  {
-   "numero": 165,
-   "data": "2026-12-15T14:26-03:00",
-   "loja": "Shopee",
-   "titulo": "Livro de Colorir Comfy Days Cute Shop 70 Folhas 120g Caderno Desenho Coloring Book Bobbie Goods",
-   "preco": 26.9,
-   "preco_antigo": 79.12,
-   "desconto": 66,
-   "nota": 4.9,
-   "vendas": 22,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m0uq5lwxbiwn1a",
-   "link": "https://s.shopee.com.br/115Hr2WMZl",
-   "instagram": true,
-   "natal": false,
-   "ig_em": "2026-12-15T14:27-03:00",
-   "ig_id": "18136447888741343",
-   "ig_tipo": "carrossel"
-  },
-  {
-   "numero": 166,
-   "data": "2026-12-15T14:26-03:00",
-   "loja": "Shopee",
-   "titulo": "Livro De Colorir Stitch Capa Dura Azul E Rosa 50 Páginas Bobbie Goods 50 Desenhos",
-   "preco": 9.99,
-   "preco_antigo": 30.27,
-   "desconto": 67,
-   "nota": 4.6,
-   "vendas": 74,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9zvgmczuu6130",
-   "link": "https://s.shopee.com.br/4fyaDmIP9s",
-   "instagram": true,
-   "natal": false,
-   "ig_em": "2026-12-15T14:27-03:00",
-   "ig_id": "18136447888741343",
-   "ig_tipo": "carrossel"
-  },
   {
    "numero": 167,
    "data": "2026-12-15T16:08-03:00",
@@ -5082,9 +5046,39 @@
    "link": "https://s.shopee.com.br/1W1sA6rKK8",
    "instagram": false,
    "natal": false
+  },
+  {
+   "numero": 467,
+   "data": "2026-12-28T08:08-03:00",
+   "loja": "Shopee",
+   "titulo": "Cabo Carregador USB Typo C 1 Metro Para Android Galaxy Xiomi Moto G Carregamento Turbo Reforçado",
+   "preco": 10.0,
+   "preco_antigo": 25.0,
+   "desconto": 60,
+   "nota": 4.8,
+   "vendas": 1396,
+   "imagem": "https://cf.shopee.com.br/file/br-11134201-820lh-mqy2kshjlo1x20",
+   "link": "https://s.shopee.com.br/gSlm2OXW8",
+   "instagram": false,
+   "natal": false
+  },
+  {
+   "numero": 468,
+   "data": "2026-12-28T08:08-03:00",
+   "loja": "Shopee",
+   "titulo": "2026 Smartwatch 6 Em 1 Tela AMOLED 2.02\" HD GPS NFC Monitor Saúde 120 Modos Esportivos 45mm/49mm Para Android IOS",
+   "preco": 59.98,
+   "preco_antigo": 166.61,
+   "desconto": 64,
+   "nota": 4.7,
+   "vendas": 595,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lp-mq4lwphung8w0b",
+   "link": "https://s.shopee.com.br/6fjyv45gbR",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "27/12/2026 23:03",
+ "atualizado": "28/12/2026 08:08",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
