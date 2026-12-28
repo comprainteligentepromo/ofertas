@@ -1,42 +1,6 @@
 {
- "ultimo_numero": 482,
+ "ultimo_numero": 484,
  "ofertas": [
-  {
-   "numero": 181,
-   "data": "2026-12-16T10:56-03:00",
-   "loja": "Shopee",
-   "titulo": "Elásticos de Cabelo Pequenos para Penteados Infantil Feminino Preto e Colorido",
-   "preco": 4.99,
-   "preco_antigo": 19.96,
-   "desconto": 75,
-   "nota": 4.9,
-   "vendas": 2495,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820le-mvhupfpup7gg74",
-   "link": "https://s.shopee.com.br/8poAXuLHB0",
-   "instagram": true,
-   "natal": false,
-   "ig_em": "2026-12-16T10:57-03:00",
-   "ig_id": "18055798463623664",
-   "ig_tipo": "story"
-  },
-  {
-   "numero": 182,
-   "data": "2026-12-16T11:51-03:00",
-   "loja": "Shopee",
-   "titulo": "Caixa Saco Organizador Cobertor Casaco Guarda Roupa Ecológico Anti-Poeira Umidade Insetos Multiuso",
-   "preco": 15.99,
-   "preco_antigo": 59.22,
-   "desconto": 73,
-   "nota": 4.9,
-   "vendas": 4974,
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd3t-m7np9ti1i0ar99",
-   "link": "https://s.shopee.com.br/8VBJxkYacI",
-   "instagram": true,
-   "natal": false,
-   "ig_em": "2026-12-16T17:41-03:00",
-   "ig_id": "18082868906750334",
-   "ig_tipo": "story"
-  },
   {
    "numero": 183,
    "data": "2026-12-16T11:51-03:00",
@@ -5079,9 +5043,39 @@
    "link": "https://s.shopee.com.br/5qAsMvZi0V",
    "instagram": false,
    "natal": false
+  },
+  {
+   "numero": 483,
+   "data": "2026-12-28T17:40-03:00",
+   "loja": "Shopee",
+   "titulo": "Isso e aquilo | Bobbie Goods | Livro De colorir Oficial",
+   "preco": 19.9,
+   "preco_antigo": 29.7,
+   "desconto": 33,
+   "nota": 5.0,
+   "vendas": 154,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zux-mmlshld1vksie0",
+   "link": "https://s.shopee.com.br/1LiTCZVqiL",
+   "instagram": false,
+   "natal": false
+  },
+  {
+   "numero": 484,
+   "data": "2026-12-28T17:40-03:00",
+   "loja": "Shopee",
+   "titulo": "Um dia de verão | Livro de colorir oficial Bobbie Goods",
+   "preco": 27.9,
+   "preco_antigo": 39.86,
+   "desconto": 30,
+   "nota": 5.0,
+   "vendas": 136,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82580-mslh9glj8ykhe1",
+   "link": "https://s.shopee.com.br/3BA7NwSvRM",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "28/12/2026 16:48",
+ "atualizado": "28/12/2026 17:40",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
