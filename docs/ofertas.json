@@ -1,24 +1,6 @@
 {
- "ultimo_numero": 469,
+ "ultimo_numero": 470,
  "ofertas": [
-  {
-   "numero": 168,
-   "data": "2026-12-15T17:08-03:00",
-   "loja": "Shopee",
-   "titulo": "Rastreador AirTag Smart Tag Localizador GPS para Mala-Automóveis-Pet-Criança Sem Limite de Distância",
-   "preco": 17.89,
-   "preco_antigo": 89.45,
-   "desconto": 80,
-   "nota": 4.7,
-   "vendas": 14531,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mavc0e502q6145",
-   "link": "https://s.shopee.com.br/8fUjADC3kL",
-   "instagram": true,
-   "natal": false,
-   "ig_em": "2026-12-15T17:08-03:00",
-   "ig_id": "17912590404332865",
-   "ig_tipo": "story"
-  },
   {
    "numero": 169,
    "data": "2026-12-15T18:08-03:00",
@@ -5079,9 +5061,24 @@
    "ig_em": "2026-12-28T09:08-03:00",
    "ig_id": "18410074183207601",
    "ig_tipo": "story"
+  },
+  {
+   "numero": 470,
+   "data": "2026-12-28T09:57-03:00",
+   "loja": "Shopee",
+   "titulo": "Carregador rápido de 120W 67W com 6A USB C cabo 1M para Mi Turbo Charge Turbo Power Cabo USB + Cabo Tipo C",
+   "preco": 19.9,
+   "preco_antigo": 49.75,
+   "desconto": 60,
+   "nota": 4.6,
+   "vendas": 4889,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwm-mcqg8gq4duyo5b",
+   "link": "https://s.shopee.com.br/7KzfpkW6uU",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "28/12/2026 09:08",
+ "atualizado": "28/12/2026 09:57",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
@@ -5471,7 +5468,7 @@
    "ig_id": "18084107138572633"
   }
  },
- "ultima_rodada": "2026-12-28T09:08-03:00",
+ "ultima_rodada": "2026-12-28T09:57-03:00",
  "resumos": {
   "2026-12-09": true,
   "2026-12-10": true,
