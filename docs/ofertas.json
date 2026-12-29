@@ -1,21 +1,6 @@
 {
- "ultimo_numero": 505,
+ "ultimo_numero": 506,
  "ofertas": [
-  {
-   "numero": 206,
-   "data": "2026-12-17T09:08-03:00",
-   "loja": "Shopee",
-   "titulo": "Caneca Personalizada Flork  Meme Café Presente- Amigo secreto- Vários modelos",
-   "preco": 25.94,
-   "preco_antigo": 39.91,
-   "desconto": 35,
-   "nota": 5.0,
-   "vendas": 248,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lzoouli596pt09",
-   "link": "https://s.shopee.com.br/40iwGTWkQ4",
-   "instagram": false,
-   "natal": true
-  },
   {
    "numero": 207,
    "data": "2026-12-17T10:57-03:00",
@@ -5082,9 +5067,24 @@
    "link": "https://s.shopee.com.br/8fV5Kphowi",
    "instagram": false,
    "natal": false
+  },
+  {
+   "numero": 506,
+   "data": "2026-12-29T15:51-03:00",
+   "loja": "Mercado Livre",
+   "titulo": "Ventilador De Mesa 30cm Super Power 60w Preto 127v 6 Pás",
+   "preco": 155.9,
+   "preco_antigo": null,
+   "desconto": 0,
+   "nota": null,
+   "vendas": null,
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_620576-MLA99958768953_112025-P.webp",
+   "link": "https://meli.la/1nttUPW",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "29/12/2026 14:44",
+ "atualizado": "29/12/2026 15:51",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
