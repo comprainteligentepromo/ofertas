@@ -262,8 +262,12 @@ export async function sugestoesDoDia(env, quantidade = 10) {
   info.resultados = todos.length;
   info.comDesconto = todos.filter(o => o.desconto > 0).length;
   info.maior = Math.max(0, ...todos.map(o => o.desconto));
+  // não repetir na lista o que já foi sugerido nos últimos 7 dias
+  const sugeridos = (await env.RESP.get("ml_sugeridos", "json")) || {};
+  const corte = Date.now() - 7 * 86400000;
+  for (const k of Object.keys(sugeridos)) if (sugeridos[k] < corte) delete sugeridos[k];
   const vistos = new Set();
-  const unicos = todos.filter(o => { const k = o.titulo.slice(0, 30).toLowerCase(); if (vistos.has(k)) return false; vistos.add(k); return true; });
+  const unicos = todos.filter(o => !sugeridos[o.id]).filter(o => { const k = o.titulo.slice(0, 30).toLowerCase(); if (vistos.has(k)) return false; vistos.add(k); return true; });
   const pontos = o => o.desconto + (o.desconto >= 30 ? 20 : 0) + (o.frete_gratis ? 5 : 0);
   // 1) promoções de 20%+ (30%+ primeiro), no máximo 2 por categoria para variar
   const porCat = {};
@@ -280,6 +284,8 @@ export async function sugestoesDoDia(env, quantidade = 10) {
     termos = (t || []).map(x => x.keyword).filter(k => k && !bloqueado(k) && !/minhas compras|meus pedidos|mercado pago/i.test(k)).slice(0, 8);
   } catch (e) { contar(info, "em alta", false, e.message); }
   for (const o of [...promo, ...alta]) o.categoria = CATEGORIAS[o.cat] || "";
+  for (const o of [...promo, ...alta]) sugeridos[o.id] = Date.now();
+  await env.RESP.put("ml_sugeridos", JSON.stringify(sugeridos));
   return { promo, alta, termos, info };
 }
 
