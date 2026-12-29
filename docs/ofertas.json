@@ -1,39 +1,6 @@
 {
- "ultimo_numero": 508,
+ "ultimo_numero": 510,
  "ofertas": [
-  {
-   "numero": 209,
-   "data": "2026-12-17T11:48-03:00",
-   "loja": "Shopee",
-   "titulo": "Kit  10 Petisqueira saladeira plastico canoa barca petisco churrasco festa barquinha frios",
-   "preco": 20.48,
-   "preco_antigo": 75.85,
-   "desconto": 73,
-   "nota": 4.8,
-   "vendas": 3584,
-   "imagem": "https://cf.shopee.com.br/file/br-11134201-820lv-msn0j5ezp8ucdd",
-   "link": "https://s.shopee.com.br/9pgjODGILS",
-   "instagram": false,
-   "natal": true
-  },
-  {
-   "numero": 210,
-   "data": "2026-12-17T12:40-03:00",
-   "loja": "Shopee",
-   "titulo": "Espremedor Elétrico de Frutas Automático | Laranja, Limão e Outras Frutas | Suco Natural Rápido | Design Premium",
-   "preco": 48.99,
-   "preco_antigo": 306.19,
-   "desconto": 84,
-   "nota": 4.7,
-   "vendas": 5223,
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8260c-mlw5gdmlji8493",
-   "link": "https://s.shopee.com.br/AUwQEzQ5BF",
-   "instagram": true,
-   "natal": false,
-   "ig_em": "2026-12-17T13:41-03:00",
-   "ig_id": "18149305699592428",
-   "ig_tipo": "story"
-  },
   {
    "numero": 211,
    "data": "2026-12-17T12:40-03:00",
@@ -5082,9 +5049,39 @@
    "link": "https://meli.la/2PJTrLD",
    "instagram": false,
    "natal": false
+  },
+  {
+   "numero": 509,
+   "data": "2026-12-29T17:44-03:00",
+   "loja": "Shopee",
+   "titulo": "Kit 5 Faixas Elásticas Exercícios Academia Treine Em Casa",
+   "preco": 11.99,
+   "preco_antigo": 29.97,
+   "desconto": 60,
+   "nota": 4.8,
+   "vendas": 1171,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbpatvgibm8p9d",
+   "link": "https://s.shopee.com.br/50bnAQuKNH",
+   "instagram": false,
+   "natal": false
+  },
+  {
+   "numero": 510,
+   "data": "2026-12-29T17:44-03:00",
+   "loja": "Mercado Livre",
+   "titulo": "Bebê Reborn Bonecas Realista De Silicone Menina 48 Cm",
+   "preco": 153.9,
+   "preco_antigo": 359.8,
+   "desconto": 57,
+   "nota": null,
+   "vendas": null,
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_794094-MLA106544309108_022026-P.webp",
+   "link": "https://meli.la/24cqLDJ",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "29/12/2026 16:51",
+ "atualizado": "29/12/2026 17:44",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
