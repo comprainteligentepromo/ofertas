@@ -1,42 +1,6 @@
 {
- "ultimo_numero": 510,
+ "ultimo_numero": 512,
  "ofertas": [
-  {
-   "numero": 211,
-   "data": "2026-12-17T12:40-03:00",
-   "loja": "Shopee",
-   "titulo": "Dias quentes | Bobbie Goods | Livro De colorir Oficial",
-   "preco": 19.99,
-   "preco_antigo": 24.99,
-   "desconto": 20,
-   "nota": 4.9,
-   "vendas": 80,
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rfi5-m964xvz1hzmqb0",
-   "link": "https://s.shopee.com.br/9KkSqsC7K2",
-   "instagram": true,
-   "natal": false,
-   "ig_em": "2026-12-17T12:41-03:00",
-   "ig_id": "18114490664577658",
-   "ig_tipo": "carrossel"
-  },
-  {
-   "numero": 212,
-   "data": "2026-12-17T12:40-03:00",
-   "loja": "Shopee",
-   "titulo": "Dias frios Fall-Winter | Bobbie Goods | Livro De colorir Oficial",
-   "preco": 19.99,
-   "preco_antigo": 24.99,
-   "desconto": 20,
-   "nota": 4.9,
-   "vendas": 32,
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7raut-mau56p0f7qzmcd",
-   "link": "https://s.shopee.com.br/3qPWIlWzFH",
-   "instagram": true,
-   "natal": false,
-   "ig_em": "2026-12-17T12:41-03:00",
-   "ig_id": "18114490664577658",
-   "ig_tipo": "carrossel"
-  },
   {
    "numero": 213,
    "data": "2026-12-17T12:40-03:00",
@@ -5082,9 +5046,39 @@
    "link": "https://meli.la/24cqLDJ",
    "instagram": false,
    "natal": false
+  },
+  {
+   "numero": 511,
+   "data": "2026-12-29T18:40-03:00",
+   "loja": "Shopee",
+   "titulo": "Fone de Ouvido Sem Fio PODSPRO 6 Estereo Com Cancelamento De Ruído Bluetooth Pop-Up para iOS E Android",
+   "preco": 39.98,
+   "preco_antigo": 99.95,
+   "desconto": 60,
+   "nota": 4.8,
+   "vendas": 3822,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82608-mmfzk1001czo45",
+   "link": "https://s.shopee.com.br/2Lb23Pzrkg",
+   "instagram": false,
+   "natal": false
+  },
+  {
+   "numero": 512,
+   "data": "2026-12-29T18:40-03:00",
+   "loja": "Mercado Livre",
+   "titulo": "Samsung Galaxy Buds Core branco",
+   "preco": 204,
+   "preco_antigo": 255,
+   "desconto": 20,
+   "nota": null,
+   "vendas": null,
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_967872-MLA87279987383_072025-P.webp",
+   "link": "https://meli.la/19bUbRh",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "29/12/2026 17:44",
+ "atualizado": "29/12/2026 18:40",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
@@ -5507,7 +5501,7 @@
    "ig_id": "18106167890540749"
   }
  },
- "ultima_rodada": "2026-12-29T17:44-03:00",
+ "ultima_rodada": "2026-12-29T18:40-03:00",
  "resumos": {
   "2026-12-09": true,
   "2026-12-10": true,
