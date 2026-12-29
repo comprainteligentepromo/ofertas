@@ -1,24 +1,6 @@
 {
- "ultimo_numero": 504,
+ "ultimo_numero": 505,
  "ofertas": [
-  {
-   "numero": 204,
-   "data": "2026-12-17T08:08-03:00",
-   "loja": "Shopee",
-   "titulo": "Kit  Quebra Cabeças Educativos Infantil 3d Diy Feito À Mão Presente",
-   "preco": 12.5,
-   "preco_antigo": 54.35,
-   "desconto": 77,
-   "nota": 4.9,
-   "vendas": 2807,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9g2lajue7g963",
-   "link": "https://s.shopee.com.br/1qeRcMyT8s",
-   "instagram": true,
-   "natal": false,
-   "ig_em": "2026-12-17T08:08-03:00",
-   "ig_id": "18173843980444941",
-   "ig_tipo": "story"
-  },
   {
    "numero": 206,
    "data": "2026-12-17T09:08-03:00",
@@ -5085,9 +5067,24 @@
    "link": "https://meli.la/1kpc5DL",
    "instagram": false,
    "natal": false
+  },
+  {
+   "numero": 505,
+   "data": "2026-12-29T14:44-03:00",
+   "loja": "Shopee",
+   "titulo": "Caneta 10 Cores Patinha de Gato Rosa  | Canetinha Colorida 10 em 1 para Anotações Fofas e Material Escolar",
+   "preco": 13.97,
+   "preco_antigo": 35.82,
+   "desconto": 61,
+   "nota": 4.9,
+   "vendas": 297,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-820lm-mnfdm67xji8640",
+   "link": "https://s.shopee.com.br/8fV5Kphowi",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "29/12/2026 13:50",
+ "atualizado": "29/12/2026 14:44",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
@@ -5510,7 +5507,7 @@
    "ig_id": "18106167890540749"
   }
  },
- "ultima_rodada": "2026-12-29T13:50-03:00",
+ "ultima_rodada": "2026-12-29T14:44-03:00",
  "resumos": {
   "2026-12-09": true,
   "2026-12-10": true,
