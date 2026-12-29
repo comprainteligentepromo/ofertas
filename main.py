@@ -108,7 +108,7 @@ def postar_ofertas(cfg: dict) -> None:
                     cand += shopee.buscar(p)
                 except Exception as e:
                     print(f"[aviso] Shopee falhou em '{p}': {e}")
-            return [o for o in shopee.filtrar(cand, sc) if o["id"] not in hist]
+            return [o for o in shopee.filtrar(cand, sc) if not filtro.ja_visto(o, hist)]
 
         # Natal primeiro (na campanha), depois tendência, depois achadinhos variados
         de_natal = []
@@ -156,7 +156,7 @@ def postar_ofertas(cfg: dict) -> None:
         try:
             if cfg["telegram"]["ativo"]:
                 publicar.telegram(tg, o.get("imagem"))
-            hist[o["id"]] = datetime.now(timezone.utc).isoformat()
+            hist[o["id"]] = hist[filtro.chave_titulo(o.get("titulo", ""))] = datetime.now(timezone.utc).isoformat()
             registrar(o)
             n = vitrine.registrar(o)
             print(f"Publicado: #{n} {o['loja']} | {o['titulo'][:60]}")
@@ -308,7 +308,7 @@ def postar_carrossel(cfg: dict) -> bool:
         rels.append(rel)
         for o in itens:
             if o.get("id"):
-                hist[o["id"]] = datetime.now(timezone.utc).isoformat()
+                hist[o["id"]] = hist[filtro.chave_titulo(o.get("titulo", ""))] = datetime.now(timezone.utc).isoformat()
         salvar_historico(hist, cfg["dias_sem_repetir"])
         vitrine.enviar_para_github(f"Carrossel {tipo} (ofertas #{numeros[0]}-#{numeros[-1]})")
         time.sleep(10)
@@ -387,7 +387,7 @@ def postar_reel(cfg: dict) -> bool:
         reels.capa(tipo, selo, len(itens), itens, numeros).save(RAIZ / capa_rel, "JPEG", quality=90)
         for o in itens:
             if o.get("id"):
-                hist[o["id"]] = datetime.now(timezone.utc).isoformat()
+                hist[o["id"]] = hist[filtro.chave_titulo(o.get("titulo", ""))] = datetime.now(timezone.utc).isoformat()
         salvar_historico(hist, cfg["dias_sem_repetir"])
         vitrine.enviar_para_github(f"Reel {tipo} (ofertas #{numeros[0]}-#{numeros[-1]})")
         # o vídeo vai pelo GitHub Pages (entrega o arquivo como vídeo); espera o site atualizar

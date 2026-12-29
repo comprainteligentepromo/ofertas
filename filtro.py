@@ -38,3 +38,13 @@ def limpar(ofertas: list[dict], onde: str = "") -> list[dict]:
         else:
             boas.append(o)
     return boas
+
+
+def chave_titulo(titulo: str) -> str:
+    """Identifica o mesmo produto vendido em anúncios diferentes (ids diferentes, título quase igual)."""
+    palavras = re.findall(r"[a-z0-9]+", normalizar(titulo))
+    return "t:" + " ".join(palavras[:6])
+
+
+def ja_visto(o: dict, hist: dict) -> bool:
+    return o.get("id") in hist or chave_titulo(o.get("titulo", "")) in hist

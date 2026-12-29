@@ -4,6 +4,7 @@
 Os produtos entram na vitrine com número, como as outras ofertas.
 """
 import json
+import filtro
 import math
 import random
 from pathlib import Path
@@ -133,7 +134,7 @@ def buscar_itens(tipo: str, cfg: dict, hist: dict) -> list[dict]:
               dict(sc, desconto_minimo=10, vendas_minimas=50, comissao_minima=0.02),
               dict(sc, desconto_minimo=0, nota_minima=4.5, vendas_minimas=20, comissao_minima=0)]
     for filtros in niveis:
-        por_termo = [[o for o in shopee.filtrar(res, filtros) if o["id"] not in hist and o.get("imagem")] for res in brutos]
+        por_termo = [[o for o in shopee.filtrar(res, filtros) if not filtro.ja_visto(o, hist) and o.get("imagem")] for res in brutos]
         if sum(len(l) for l in por_termo) >= 3:
             break
     # variedade: pega a melhor de cada busca, depois a 2ª de cada, e assim por diante
