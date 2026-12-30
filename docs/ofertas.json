@@ -1,21 +1,6 @@
 {
- "ultimo_numero": 515,
+ "ultimo_numero": 516,
  "ofertas": [
-  {
-   "numero": 216,
-   "data": "2026-12-17T14:35-03:00",
-   "loja": "Shopee",
-   "titulo": "Borrifador Spray de Azeite 220ml em Vidro Óleo Vinagre Shoyu Pulverizador Air Fryer Cozinha Moderna",
-   "preco": 13.99,
-   "preco_antigo": 42.39,
-   "desconto": 67,
-   "nota": 4.9,
-   "vendas": 2346,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-muf11hlp6c5eb6",
-   "link": "https://s.shopee.com.br/9AR2mOsQCA",
-   "instagram": false,
-   "natal": false
-  },
   {
    "numero": 217,
    "data": "2026-12-17T15:44-03:00",
@@ -5082,9 +5067,24 @@
    "ig_em": "2026-12-30T08:08-03:00",
    "ig_id": "17923481928561425",
    "ig_tipo": "story"
+  },
+  {
+   "numero": 516,
+   "data": "2026-12-30T09:08-03:00",
+   "loja": "Shopee",
+   "titulo": "Salva Celular Cordão Proteção para Celular com Brilho Resistente Contra Roubo 65MM / 55MM / 20MM",
+   "preco": 13.89,
+   "preco_antigo": 34.73,
+   "desconto": 60,
+   "nota": 4.8,
+   "vendas": 4867,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7reo5-m86ywxn26zp2c9",
+   "link": "https://s.shopee.com.br/115fQYPv3T",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "30/12/2026 08:08",
+ "atualizado": "30/12/2026 09:08",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
