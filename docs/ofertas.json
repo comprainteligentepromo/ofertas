@@ -4984,8 +4984,11 @@
    "vendas": 2148,
    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi3umum6ax35df",
    "link": "https://s.shopee.com.br/80FQSrOZIG",
-   "instagram": false,
-   "natal": false
+   "instagram": true,
+   "natal": false,
+   "ig_em": "2026-12-30T20:38-03:00",
+   "ig_id": "17877460878648631",
+   "ig_tipo": "story"
   },
   {
    "numero": 533,
@@ -5072,7 +5075,7 @@
    "natal": false
   }
  ],
- "atualizado": "30/12/2026 20:37",
+ "atualizado": "30/12/2026 20:38",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
@@ -5526,7 +5529,7 @@
    "ig_id": "18104983385658532"
   }
  },
- "ultima_rodada": "2026-12-30T19:44-03:00",
+ "ultima_rodada": "2026-12-30T20:38-03:00",
  "resumos": {
   "2026-12-09": true,
   "2026-12-10": true,
