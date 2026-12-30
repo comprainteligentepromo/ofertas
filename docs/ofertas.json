@@ -1,21 +1,6 @@
 {
- "ultimo_numero": 514,
+ "ultimo_numero": 515,
  "ofertas": [
-  {
-   "numero": 215,
-   "data": "2026-12-17T14:35-03:00",
-   "loja": "Shopee",
-   "titulo": "Kit Linha Coreana Hidrabene K-Sérum Harmonizador Facial + Sérum GHK-Cu + Sérum PDRN Skincare",
-   "preco": 199.9,
-   "preco_antigo": 605.76,
-   "desconto": 67,
-   "nota": 4.9,
-   "vendas": 1538,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mtza8ww705q921",
-   "link": "https://s.shopee.com.br/1BOlFhIPON",
-   "instagram": false,
-   "natal": false
-  },
   {
    "numero": 216,
    "data": "2026-12-17T14:35-03:00",
@@ -5079,9 +5064,24 @@
    "ig_em": "2026-12-29T19:39-03:00",
    "ig_id": "17934533985181781",
    "ig_tipo": "reel"
+  },
+  {
+   "numero": 515,
+   "data": "2026-12-30T08:08-03:00",
+   "loja": "Mercado Livre",
+   "titulo": "Chinelo Unissex Top Havaianas Liso",
+   "preco": 39.99,
+   "preco_antigo": 69.99,
+   "desconto": 43,
+   "nota": null,
+   "vendas": null,
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_740930-MLA100107121067_122025-P.webp",
+   "link": "https://meli.la/1frP4vD",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "29/12/2026 22:57",
+ "atualizado": "30/12/2026 08:08",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
