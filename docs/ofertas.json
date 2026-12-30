@@ -1,24 +1,6 @@
 {
- "ultimo_numero": 518,
+ "ultimo_numero": 519,
  "ofertas": [
-  {
-   "numero": 219,
-   "data": "2026-12-17T17:38-03:00",
-   "loja": "Shopee",
-   "titulo": "ANA 1108 KIT 3 Pcs Porta Perfume Recarregavel Portatil Spray 5ml",
-   "preco": 12.99,
-   "preco_antigo": 49.96,
-   "desconto": 74,
-   "nota": 4.8,
-   "vendas": 4802,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-mmvxxzgnnoqsff",
-   "link": "https://s.shopee.com.br/LpeSnZPHi",
-   "instagram": true,
-   "natal": false,
-   "ig_em": "2026-12-17T21:52-03:00",
-   "ig_id": "17966467983064202",
-   "ig_tipo": "story"
-  },
   {
    "numero": 220,
    "data": "2026-12-17T18:39-03:00",
@@ -5079,9 +5061,24 @@
    "link": "https://s.shopee.com.br/1LiVsCfaDd",
    "instagram": false,
    "natal": false
+  },
+  {
+   "numero": 519,
+   "data": "2026-12-30T10:58-03:00",
+   "loja": "Shopee",
+   "titulo": "Oferta! Kit Espelhos Acrílico formato Hexágono - Achadinhos da Shopee",
+   "preco": 13.8,
+   "preco_antigo": 53.08,
+   "desconto": 74,
+   "nota": 4.8,
+   "vendas": 329,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mj8qs2wz3cauff",
+   "link": "https://s.shopee.com.br/2Lb38ZTitD",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "30/12/2026 09:52",
+ "atualizado": "30/12/2026 10:58",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
