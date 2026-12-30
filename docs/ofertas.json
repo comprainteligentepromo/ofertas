@@ -1,42 +1,6 @@
 {
- "ultimo_numero": 535,
+ "ultimo_numero": 537,
  "ofertas": [
-  {
-   "numero": 236,
-   "data": "2026-12-18T12:39-03:00",
-   "loja": "Shopee",
-   "titulo": "Estatuetas Miniaturas Papai Noel Boneco De Neve Micro Paisagem Ornamentos Para",
-   "preco": 3.5,
-   "preco_antigo": 15.22,
-   "desconto": 77,
-   "nota": 4.9,
-   "vendas": 4526,
-   "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-msz2uwt1lhc698",
-   "link": "https://s.shopee.com.br/1gL3JYUxTE",
-   "instagram": true,
-   "natal": false,
-   "ig_em": "2026-12-18T12:40-03:00",
-   "ig_id": "18187167904431219",
-   "ig_tipo": "carrossel"
-  },
-  {
-   "numero": 237,
-   "data": "2026-12-18T12:39-03:00",
-   "loja": "Shopee",
-   "titulo": "ROMANTIC CROWN Copo Térmico Inox Portátil 1200ml/600ml com Tampa e Canudo Garrafa Térmica Inoxidável",
-   "preco": 34.99,
-   "preco_antigo": 69.98,
-   "desconto": 50,
-   "nota": 5.0,
-   "vendas": 9527,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mtgcw2meqoeac6",
-   "link": "https://s.shopee.com.br/5qAcHDFRLI",
-   "instagram": true,
-   "natal": false,
-   "ig_em": "2026-12-18T12:40-03:00",
-   "ig_id": "18187167904431219",
-   "ig_tipo": "carrossel"
-  },
   {
    "numero": 238,
    "data": "2026-12-18T12:39-03:00",
@@ -5076,9 +5040,39 @@
    "ig_em": "2026-12-30T19:44-03:00",
    "ig_id": "18104983385658532",
    "ig_tipo": "reel"
+  },
+  {
+   "numero": 536,
+   "data": "2026-12-30T20:37-03:00",
+   "loja": "Shopee",
+   "titulo": "Carregador Portátil Para Celular iPhone Android 10000 20000 mAh 4 Cabos Power Bank Turbo Rápido",
+   "preco": 69.9,
+   "preco_antigo": 148.72,
+   "desconto": 53,
+   "nota": 4.9,
+   "vendas": 358,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-mt195y1gb5dw46",
+   "link": "https://s.shopee.com.br/qmFzZKyfX",
+   "instagram": false,
+   "natal": false
+  },
+  {
+   "numero": 537,
+   "data": "2026-12-30T20:37-03:00",
+   "loja": "Shopee",
+   "titulo": "Carregador Turbo 2 Saídas Fonte 50W 2 Entradas USB e USB-C com Cabo Lightning Ultra Rápido",
+   "preco": 28.9,
+   "preco_antigo": 60.21,
+   "desconto": 52,
+   "nota": 4.9,
+   "vendas": 2930,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mnz3i6a2bwn4e3",
+   "link": "https://s.shopee.com.br/5VY5Y97byZ",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "30/12/2026 19:44",
+ "atualizado": "30/12/2026 20:37",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
