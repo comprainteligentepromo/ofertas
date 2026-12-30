@@ -1,24 +1,6 @@
 {
- "ultimo_numero": 530,
+ "ultimo_numero": 531,
  "ofertas": [
-  {
-   "numero": 231,
-   "data": "2026-12-18T09:50-03:00",
-   "loja": "Shopee",
-   "titulo": "Batedor Misturador Mixer Elétrico para Bebidas Leite Café Clara de Ovo 2 em 1 taobiju",
-   "preco": 16.95,
-   "preco_antigo": 67.8,
-   "desconto": 75,
-   "nota": 4.8,
-   "vendas": 10571,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-me30svo6rzsz62",
-   "link": "https://s.shopee.com.br/W95jqqaji",
-   "instagram": true,
-   "natal": false,
-   "ig_em": "2026-12-18T10:52-03:00",
-   "ig_id": "17964087186014643",
-   "ig_tipo": "story"
-  },
   {
    "numero": 232,
    "data": "2026-12-18T09:50-03:00",
@@ -5079,9 +5061,24 @@
    "link": "https://s.shopee.com.br/6VQcY47TIR",
    "instagram": false,
    "natal": false
+  },
+  {
+   "numero": 531,
+   "data": "2026-12-30T18:40-03:00",
+   "loja": "Shopee",
+   "titulo": "Kit 12/24/36 Forminhas Silicone Cupcake Empadinha Air Fryer",
+   "preco": 9.99,
+   "preco_antigo": 24.97,
+   "desconto": 60,
+   "nota": 4.9,
+   "vendas": 704,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-822zd-moeo4sxj318tb2",
+   "link": "https://s.shopee.com.br/60UM0zete8",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "30/12/2026 17:44",
+ "atualizado": "30/12/2026 18:40",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
@@ -5524,7 +5521,7 @@
    "ig_id": "17934533985181781"
   }
  },
- "ultima_rodada": "2026-12-30T17:44-03:00",
+ "ultima_rodada": "2026-12-30T18:40-03:00",
  "resumos": {
   "2026-12-09": true,
   "2026-12-10": true,
