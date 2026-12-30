@@ -1,24 +1,6 @@
 {
- "ultimo_numero": 529,
+ "ultimo_numero": 530,
  "ofertas": [
-  {
-   "numero": 230,
-   "data": "2026-12-18T09:08-03:00",
-   "loja": "Shopee",
-   "titulo": "Kit com 6/12/24 Caneta Gel Pompom Fofa com Ponta Finíssima 0,04mm Tinta Preta - Diversos Estilos",
-   "preco": 19.99,
-   "preco_antigo": 60.58,
-   "desconto": 67,
-   "nota": 4.9,
-   "vendas": 224,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgauqbbn394w2b",
-   "link": "https://s.shopee.com.br/907doX5Pfd",
-   "instagram": true,
-   "natal": false,
-   "ig_em": "2026-12-18T09:08-03:00",
-   "ig_id": "18119743079034395",
-   "ig_tipo": "story"
-  },
   {
    "numero": 231,
    "data": "2026-12-18T09:50-03:00",
@@ -5079,9 +5061,24 @@
    "link": "https://s.shopee.com.br/30qkFkBbkZ",
    "instagram": false,
    "natal": false
+  },
+  {
+   "numero": 530,
+   "data": "2026-12-30T17:44-03:00",
+   "loja": "Shopee",
+   "titulo": "T900 Ultra Smartwatch 9 Ultra Relógio Inteligente Estoque em São Paulo disponível para pronta entrega",
+   "preco": 59.0,
+   "preco_antigo": 151.28,
+   "desconto": 61,
+   "nota": 4.7,
+   "vendas": 1051,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-ly8tugdd1f6tb8",
+   "link": "https://s.shopee.com.br/6VQcY47TIR",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "30/12/2026 16:50",
+ "atualizado": "30/12/2026 17:44",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
