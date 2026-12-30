@@ -1,39 +1,6 @@
 {
- "ultimo_numero": 527,
+ "ultimo_numero": 529,
  "ofertas": [
-  {
-   "numero": 228,
-   "data": "2026-12-17T20:33-03:00",
-   "loja": "Shopee",
-   "titulo": "Kit Família Natal Pijama Feminino Masculino Infantil Estampa Natalina Sweet Christmas Cookies",
-   "preco": 49.5,
-   "preco_antigo": 99.0,
-   "desconto": 50,
-   "nota": 4.6,
-   "vendas": 247,
-   "imagem": "https://cf.shopee.com.br/file/br-11134201-820mb-mssesnhnbjt18d",
-   "link": "https://s.shopee.com.br/5qAbCrj3Ly",
-   "instagram": false,
-   "natal": true
-  },
-  {
-   "numero": 229,
-   "data": "2026-12-18T08:08-03:00",
-   "loja": "Shopee",
-   "titulo": "Kit 2 Pares de Sandálias Masculinas de Couro com Sola Alta 37 ao 44 | Presente de Natal",
-   "preco": 99.98,
-   "preco_antigo": 199.96,
-   "desconto": 50,
-   "nota": 4.7,
-   "vendas": 665,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mf-mwr0nlbh4iki3a",
-   "link": "https://s.shopee.com.br/60U2Av9vQj",
-   "instagram": true,
-   "natal": true,
-   "ig_em": "2026-12-18T08:08-03:00",
-   "ig_id": "18131551657938931",
-   "ig_tipo": "story"
-  },
   {
    "numero": 230,
    "data": "2026-12-18T09:08-03:00",
@@ -5079,9 +5046,39 @@
    "link": "https://s.shopee.com.br/BWYk6vbMX",
    "instagram": false,
    "natal": false
+  },
+  {
+   "numero": 528,
+   "data": "2026-12-30T15:49-03:00",
+   "loja": "Shopee",
+   "titulo": "Caneta de Sobrancelha Fio a Fio 4 maquiagem Pontas À Prova D'Água Preenche Falhas Natural Maquiagem",
+   "preco": 17.98,
+   "preco_antigo": 89.9,
+   "desconto": 80,
+   "nota": 4.7,
+   "vendas": 11559,
+   "imagem": "https://cf.shopee.com.br/file/br-11134211-820l8-ms8njpxdznrb76",
+   "link": "https://s.shopee.com.br/4B2hdt2lbI",
+   "instagram": false,
+   "natal": false
+  },
+  {
+   "numero": 529,
+   "data": "2026-12-30T15:49-03:00",
+   "loja": "Shopee",
+   "titulo": "Kit 3 Luminaria de emergencia 30 leds 2W Branco Frio",
+   "preco": 41.9,
+   "preco_antigo": 130.94,
+   "desconto": 68,
+   "nota": 4.8,
+   "vendas": 1261,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mf-mu3sumfeuio007",
+   "link": "https://s.shopee.com.br/30qkFkBbkZ",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "30/12/2026 14:43",
+ "atualizado": "30/12/2026 15:49",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
