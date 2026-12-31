@@ -1,42 +1,6 @@
 {
- "ultimo_numero": 551,
+ "ultimo_numero": 553,
  "ofertas": [
-  {
-   "numero": 252,
-   "data": "2026-12-18T19:35-03:00",
-   "loja": "Shopee",
-   "titulo": "Tapete Infantil de Água Inflável para Bebê Sensorial Coordenação Motora Brinquedo Educativo",
-   "preco": 22.9,
-   "preco_antigo": 49.78,
-   "desconto": 54,
-   "nota": 4.9,
-   "vendas": 2517,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l6-mmq5jxduwbggec",
-   "link": "https://s.shopee.com.br/6VQJWzk0Kp",
-   "instagram": true,
-   "natal": false,
-   "ig_em": "2026-12-18T19:37-03:00",
-   "ig_id": "18115281533190033",
-   "ig_tipo": "reel"
-  },
-  {
-   "numero": 253,
-   "data": "2026-12-18T19:35-03:00",
-   "loja": "Shopee",
-   "titulo": "Pijama de Natal Infantil Menina Capivara Pijama Natalino Curto Algodão Roupa de Dormir Verão Pijama Bebê Fresquinho L21",
-   "preco": 29.9,
-   "preco_antigo": 49.83,
-   "desconto": 40,
-   "nota": 4.9,
-   "vendas": 194,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mtxxet3zdq0w7b",
-   "link": "https://s.shopee.com.br/2LakZKznXD",
-   "instagram": true,
-   "natal": false,
-   "ig_em": "2026-12-18T19:37-03:00",
-   "ig_id": "18115281533190033",
-   "ig_tipo": "reel"
-  },
   {
    "numero": 254,
    "data": "2026-12-18T19:35-03:00",
@@ -5076,9 +5040,39 @@
    "ig_em": "2026-12-31T12:49-03:00",
    "ig_id": "18162280027516115",
    "ig_tipo": "carrossel"
+  },
+  {
+   "numero": 552,
+   "data": "2026-12-31T13:48-03:00",
+   "loja": "Shopee",
+   "titulo": "Tênis Feminino Meia Calce Fácil Slip On Leve Flexível Confortável Caminhada Academia Casual",
+   "preco": 24.9,
+   "preco_antigo": 118.57,
+   "desconto": 79,
+   "nota": 4.6,
+   "vendas": 2249,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lyp5enbirpg574",
+   "link": "https://s.shopee.com.br/4qIPtj5RAY",
+   "instagram": false,
+   "natal": false
+  },
+  {
+   "numero": 553,
+   "data": "2026-12-31T13:48-03:00",
+   "loja": "Shopee",
+   "titulo": "Tênis Feminino Academia Esportivo Corrida e Caminhada Leve Macio Sapato Fitness Confortável",
+   "preco": 43.9,
+   "preco_antigo": 99.77,
+   "desconto": 56,
+   "nota": 4.7,
+   "vendas": 2415,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820le-mpwabid27s3n3f",
+   "link": "https://s.shopee.com.br/2gDvJkI5Ln",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "31/12/2026 12:49",
+ "atualizado": "31/12/2026 13:48",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
