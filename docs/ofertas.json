@@ -1,24 +1,6 @@
 {
- "ultimo_numero": 537,
+ "ultimo_numero": 538,
  "ofertas": [
-  {
-   "numero": 238,
-   "data": "2026-12-18T12:39-03:00",
-   "loja": "Shopee",
-   "titulo": "Kit Prato Fundo com Borda Branco Refeição Churrasco Festa Pratos Plastico",
-   "preco": 14.98,
-   "preco_antigo": 49.93,
-   "desconto": 70,
-   "nota": 4.7,
-   "vendas": 2048,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfn4l354w3yff6",
-   "link": "https://s.shopee.com.br/60U2TWEo1I",
-   "instagram": true,
-   "natal": false,
-   "ig_em": "2026-12-18T12:40-03:00",
-   "ig_id": "18187167904431219",
-   "ig_tipo": "carrossel"
-  },
   {
    "numero": 239,
    "data": "2026-12-18T12:39-03:00",
@@ -5073,9 +5055,24 @@
    "link": "https://s.shopee.com.br/5VY5Y97byZ",
    "instagram": false,
    "natal": false
+  },
+  {
+   "numero": 538,
+   "data": "2026-12-30T21:50-03:00",
+   "loja": "Shopee",
+   "titulo": "Garrafa Modus Térmica 1000ml Aço Inoxidável Com Alça Paracord Garrafa Térmica Café",
+   "preco": 59.99,
+   "preco_antigo": 206.86,
+   "desconto": 71,
+   "nota": 5.0,
+   "vendas": 2315,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6ryvmadhah3fb",
+   "link": "https://s.shopee.com.br/6AnmQOkUvN",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "30/12/2026 20:38",
+ "atualizado": "30/12/2026 21:50",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
@@ -5529,7 +5526,7 @@
    "ig_id": "18104983385658532"
   }
  },
- "ultima_rodada": "2026-12-30T20:38-03:00",
+ "ultima_rodada": "2026-12-30T21:50-03:00",
  "resumos": {
   "2026-12-09": true,
   "2026-12-10": true,
