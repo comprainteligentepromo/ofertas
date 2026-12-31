@@ -1,36 +1,6 @@
 {
- "ultimo_numero": 543,
+ "ultimo_numero": 545,
  "ofertas": [
-  {
-   "numero": 244,
-   "data": "2026-12-18T15:46-03:00",
-   "loja": "Shopee",
-   "titulo": "Fone De Ouvido Inpods 13 Bluetooth Sem Fio Com Microfone Fones esportivos Adequado Branco",
-   "preco": 19.98,
-   "preco_antigo": 68.9,
-   "desconto": 71,
-   "nota": 4.7,
-   "vendas": 2311,
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825bb-mt7fxycgurra13",
-   "link": "https://s.shopee.com.br/6AnSsfn0Rx",
-   "instagram": false,
-   "natal": true
-  },
-  {
-   "numero": 245,
-   "data": "2026-12-18T15:46-03:00",
-   "loja": "Shopee",
-   "titulo": "Fone Pro Sem Fio Som HiFi 8D Pop-Up Automático Toque Inteligente Bateria 5–7h Bluetooth Universal",
-   "preco": 20.99,
-   "preco_antigo": 69.97,
-   "desconto": 70,
-   "nota": 4.8,
-   "vendas": 2168,
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8261z-ml25b72c1ds21d",
-   "link": "https://s.shopee.com.br/2qX0uY460T",
-   "instagram": false,
-   "natal": true
-  },
   {
    "numero": 246,
    "data": "2026-12-18T16:44-03:00",
@@ -5079,9 +5049,39 @@
    "ig_em": "2026-12-31T10:58-03:00",
    "ig_id": "18433938628155928",
    "ig_tipo": "story"
+  },
+  {
+   "numero": 544,
+   "data": "2026-12-31T11:52-03:00",
+   "loja": "Shopee",
+   "titulo": "Fone De Ouvido Sem Fio M10 TWS Bluetooth 5.3 display Led Touch",
+   "preco": 19.99,
+   "preco_antigo": 68.93,
+   "desconto": 71,
+   "nota": 4.7,
+   "vendas": 2834,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258z-mr0fi8bhfthid6",
+   "link": "https://s.shopee.com.br/6AnnMBgGGf",
+   "instagram": false,
+   "natal": false
+  },
+  {
+   "numero": 545,
+   "data": "2026-12-31T11:52-03:00",
+   "loja": "Shopee",
+   "titulo": "Fone de Ouvido Sem Fio Bluetooth Pro 5 Com Cancelamento De Ruído Pop-Up para iOS -GPS",
+   "preco": 39.99,
+   "preco_antigo": 99.97,
+   "desconto": 60,
+   "nota": 4.7,
+   "vendas": 4675,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259z-mt7y5h6w2gi20b",
+   "link": "https://s.shopee.com.br/gSqo55fRj",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "31/12/2026 10:58",
+ "atualizado": "31/12/2026 11:52",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
@@ -5535,7 +5535,7 @@
    "ig_id": "18104983385658532"
   }
  },
- "ultima_rodada": "2026-12-31T10:58-03:00",
+ "ultima_rodada": "2026-12-31T11:52-03:00",
  "resumos": {
   "2026-12-09": true,
   "2026-12-10": true,
