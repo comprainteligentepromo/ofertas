@@ -1,24 +1,6 @@
 {
- "ultimo_numero": 538,
+ "ultimo_numero": 539,
  "ofertas": [
-  {
-   "numero": 239,
-   "data": "2026-12-18T12:39-03:00",
-   "loja": "Shopee",
-   "titulo": "Perfume Importado Nyc Scents Brao Hero  30ml - Masculino Nyc No008 Dourado Amadeirado",
-   "preco": 29.68,
-   "preco_antigo": 61.83,
-   "desconto": 52,
-   "nota": 4.9,
-   "vendas": 948,
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-824j2-mpnzljnm1e6nd3",
-   "link": "https://s.shopee.com.br/AKd1dTyJEI",
-   "instagram": true,
-   "natal": false,
-   "ig_em": "2026-12-18T12:40-03:00",
-   "ig_id": "18187167904431219",
-   "ig_tipo": "carrossel"
-  },
   {
    "numero": 240,
    "data": "2026-12-18T13:38-03:00",
@@ -5073,9 +5055,24 @@
    "ig_em": "2026-12-30T22:56-03:00",
    "ig_id": "18666211693004558",
    "ig_tipo": "story"
+  },
+  {
+   "numero": 539,
+   "data": "2026-12-31T08:08-03:00",
+   "loja": "Shopee",
+   "titulo": "Bluetooth Sem fio Fone de ouvido Ergonômico TWS Suporte Orelha Pendurada Anti-queda",
+   "preco": 23.49,
+   "preco_antigo": 81.0,
+   "desconto": 71,
+   "nota": 4.7,
+   "vendas": 6805,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdx3-mch5g12mgnkkac",
+   "link": "https://s.shopee.com.br/1W1xYEQfgg",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "30/12/2026 22:56",
+ "atualizado": "31/12/2026 08:08",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
