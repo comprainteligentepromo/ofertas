@@ -1,24 +1,6 @@
 {
- "ultimo_numero": 554,
+ "ultimo_numero": 555,
  "ofertas": [
-  {
-   "numero": 255,
-   "data": "2026-12-19T08:08-03:00",
-   "loja": "Shopee",
-   "titulo": "Elástico Extensor de Exercícios Pull Reducer Multi Função Academia Em Casa Uso Profissional",
-   "preco": 16.8,
-   "preco_antigo": 70.0,
-   "desconto": 76,
-   "nota": 4.8,
-   "vendas": 409,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ll-mmadm611qi9sa1",
-   "link": "https://s.shopee.com.br/AUwT84xUjT",
-   "instagram": true,
-   "natal": false,
-   "ig_em": "2026-12-19T09:08-03:00",
-   "ig_id": "17907665169432127",
-   "ig_tipo": "story"
-  },
   {
    "numero": 256,
    "data": "2026-12-19T08:08-03:00",
@@ -5073,9 +5055,24 @@
    "link": "https://s.shopee.com.br/7pw1bHqVFi",
    "instagram": false,
    "natal": false
+  },
+  {
+   "numero": 555,
+   "data": "2026-12-31T16:44-03:00",
+   "loja": "Shopee",
+   "titulo": "WATERSY Copo Térmico Café Garrafa Térmica de Água Garrafinha Academia 591ml Aço Inoxidável À Prova Vazamento Com Canudo",
+   "preco": 26.99,
+   "preco_antigo": 64.26,
+   "desconto": 58,
+   "nota": 4.9,
+   "vendas": 954,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820le-muaehoeby8she1",
+   "link": "https://s.shopee.com.br/8KsIGCPDQU",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "31/12/2026 15:46",
+ "atualizado": "31/12/2026 16:44",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
@@ -5539,7 +5536,7 @@
    "ig_id": "18104983385658532"
   }
  },
- "ultima_rodada": "2026-12-31T15:46-03:00",
+ "ultima_rodada": "2026-12-31T16:44-03:00",
  "resumos": {
   "2026-12-09": true,
   "2026-12-10": true,
