@@ -1,24 +1,6 @@
 {
- "ultimo_numero": 563,
+ "ultimo_numero": 564,
  "ofertas": [
-  {
-   "numero": 264,
-   "data": "2026-12-19T12:09-03:00",
-   "loja": "Shopee",
-   "titulo": "Kit 6/12 Canetas Puff Coloridas, Marcadores 3D Para Cartões Desenhos E Artesanato Criativo",
-   "preco": 35.0,
-   "preco_antigo": 59.32,
-   "desconto": 41,
-   "nota": 4.6,
-   "vendas": 20,
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825bd-muwxhyhqbrwpec",
-   "link": "https://s.shopee.com.br/7VIrp5vJQ9",
-   "instagram": true,
-   "natal": false,
-   "ig_em": "2026-12-19T12:10-03:00",
-   "ig_id": "18122761055015848",
-   "ig_tipo": "carrossel"
-  },
   {
    "numero": 265,
    "data": "2026-12-19T12:09-03:00",
@@ -5076,9 +5058,24 @@
    "ig_em": "2026-12-31T19:41-03:00",
    "ig_id": "18154975726569609",
    "ig_tipo": "reel"
+  },
+  {
+   "numero": 564,
+   "data": "2027-01-01T08:08-03:00",
+   "loja": "Shopee",
+   "titulo": "T900 Ultra Smartwatch Relógio Inteligente Prova Bluetooth Monitoramento De Saúde Exercício Contagem NFC",
+   "preco": 39.9,
+   "preco_antigo": 147.78,
+   "desconto": 73,
+   "nota": 4.7,
+   "vendas": 1533,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfffhm1n60p1be",
+   "link": "https://s.shopee.com.br/50brJY9O4K",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "31/12/2026 23:01",
+ "atualizado": "01/01/2027 08:08",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
