@@ -4912,8 +4912,11 @@
    "vendas": 1962,
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd3t-m7np9ti1i0ar99",
    "link": "https://s.shopee.com.br/BWbrqIfzR",
-   "instagram": false,
-   "natal": false
+   "instagram": true,
+   "natal": false,
+   "ig_em": "2027-01-01T15:46-03:00",
+   "ig_id": "18137810272747833",
+   "ig_tipo": "story"
   },
   {
    "numero": 573,
@@ -5552,7 +5555,7 @@
    "ig_id": "18154975726569609"
   }
  },
- "ultima_rodada": "2027-01-01T14:37-03:00",
+ "ultima_rodada": "2027-01-01T15:46-03:00",
  "resumos": {
   "2026-12-09": true,
   "2026-12-10": true,
