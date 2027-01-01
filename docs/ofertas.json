@@ -1,24 +1,6 @@
 {
- "ultimo_numero": 567,
+ "ultimo_numero": 568,
  "ofertas": [
-  {
-   "numero": 268,
-   "data": "2026-12-19T13:08-03:00",
-   "loja": "Shopee",
-   "titulo": "2026 T800 Ultra 3 MAX Mais Recente Smartwatch Relógio Inteligente NFC Série 10 2.19Polegadas Sem Fio",
-   "preco": 39.9,
-   "preco_antigo": 147.78,
-   "desconto": 73,
-   "nota": 4.7,
-   "vendas": 2225,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhq4f2lhz40397",
-   "link": "https://s.shopee.com.br/6VQKhKc2x1",
-   "instagram": true,
-   "natal": true,
-   "ig_em": "2026-12-19T14:08-03:00",
-   "ig_id": "18162098230518797",
-   "ig_tipo": "story"
-  },
   {
    "numero": 269,
    "data": "2026-12-19T13:08-03:00",
@@ -5070,9 +5052,24 @@
    "link": "https://s.shopee.com.br/1BP8rdUDtY",
    "instagram": false,
    "natal": false
+  },
+  {
+   "numero": 568,
+   "data": "2027-01-01T10:55-03:00",
+   "loja": "Shopee",
+   "titulo": "Kit  Quebra Cabeças Educativos Infantil 3d Diy Feito À Mão Presente",
+   "preco": 12.5,
+   "preco_antigo": 54.35,
+   "desconto": 77,
+   "nota": 4.9,
+   "vendas": 3730,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9g2lajue7g963",
+   "link": "https://s.shopee.com.br/3qPu6tYXgt",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "01/01/2027 09:52",
+ "atualizado": "01/01/2027 10:55",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
