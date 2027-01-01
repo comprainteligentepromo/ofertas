@@ -1,24 +1,6 @@
 {
- "ultimo_numero": 577,
+ "ultimo_numero": 578,
  "ofertas": [
-  {
-   "numero": 278,
-   "data": "2026-12-19T19:08-03:00",
-   "loja": "Shopee",
-   "titulo": "Kit 100-1000 Palitos Com Algodão De Limpeza Alinhamento Henna Micropigmentação Unha Boca",
-   "preco": 9.99,
-   "preco_antigo": 30.27,
-   "desconto": 67,
-   "nota": 4.9,
-   "vendas": 1668,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-ms1xq8knhw5j7a",
-   "link": "https://s.shopee.com.br/4B2QJncV3A",
-   "instagram": true,
-   "natal": false,
-   "ig_em": "2026-12-19T19:10-03:00",
-   "ig_id": "17935483938433648",
-   "ig_tipo": "reel"
-  },
   {
    "numero": 279,
    "data": "2026-12-19T19:08-03:00",
@@ -5073,9 +5055,24 @@
    "ig_em": "2027-01-01T12:49-03:00",
    "ig_id": "18116178164572515",
    "ig_tipo": "carrossel"
+  },
+  {
+   "numero": 578,
+   "data": "2027-01-01T13:45-03:00",
+   "loja": "Shopee",
+   "titulo": "GOKOCO Escova Secadora 5 Em 1 Conjunto De Secador De Cabelo Multifuncional De Alta Velocidade Dupla voltagem 110V-240V",
+   "preco": 459.0,
+   "preco_antigo": 997.83,
+   "desconto": 54,
+   "nota": 4.9,
+   "vendas": 2564,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ln-msbapxbqpouead",
+   "link": "https://s.shopee.com.br/4LMAtUmIWx",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "01/01/2027 12:49",
+ "atualizado": "01/01/2027 13:45",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
