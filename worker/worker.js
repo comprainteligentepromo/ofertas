@@ -153,6 +153,7 @@ export default {
     }
     ctx.waitUntil(varrerPostsRecentes(env).catch(e => console.log("erro varredura", e.message)));
     ctx.waitUntil((async () => {
+      await dm.varrerConversas(ctxDirect(env)).catch(e => console.log("varrer conversas", e.message));
       const r = await dm.configurarIceBreakers(ctxDirect(env));
       if (r && env.TELEGRAM_ADMIN) await tg(env, "sendMessage", { chat_id: String(env.TELEGRAM_ADMIN).trim(), text: r });
     })().catch(e => console.log("ice breakers", e.message)));

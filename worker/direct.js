@@ -131,3 +131,28 @@ export async function configurarIceBreakers(ctx) {
   return (ok ? "✅ Perguntas prontas do direct do Instagram configuradas." : "⚠️ Não consegui configurar as perguntas prontas do direct:\n") +
     (ok ? "" : tentativas.join("\n"));
 }
+
+// Reserva: a cada 10 minutos lê as conversas recentes (caso o aviso da Meta não chegue,
+// por exemplo com o app em modo de desenvolvimento) e responde o que ficou sem resposta.
+export async function varrerConversas(ctx) {
+  const { env, api } = ctx;
+  let conversas = [];
+  const campos = { platform: "instagram", fields: "messages.limit(2){id,from,message,created_time}", limit: 10 };
+  try { conversas = (await api(env, "GET", `${env.IG_USER_ID}/conversations`, campos)).data || []; }
+  catch (e) {
+    try {
+      const contas = (await api(env, "GET", "me/accounts", { fields: "id,instagram_business_account" })).data || [];
+      const pg = contas.find(p => p.instagram_business_account && String(p.instagram_business_account.id) === String(env.IG_USER_ID));
+      if (!pg) throw e;
+      conversas = (await api(env, "GET", `${pg.id}/conversations`, campos)).data || [];
+    } catch (e2) { console.log("conversas", e2.message.slice(0, 200)); return; }
+  }
+  const limite = Date.now() - 3 * 3600 * 1000;
+  for (const c of conversas) {
+    const ultima = ((c.messages && c.messages.data) || [])[0];
+    if (!ultima || !ultima.from || String(ultima.from.id) === String(env.IG_USER_ID)) continue;
+    if (Date.parse(ultima.created_time) < limite) continue;
+    await tratarMensagem({ sender: { id: ultima.from.id }, recipient: { id: env.IG_USER_ID },
+      message: { mid: ultima.id, text: ultima.message || "" } }, ctx);
+  }
+}
