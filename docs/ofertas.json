@@ -1,24 +1,6 @@
 {
- "ultimo_numero": 588,
+ "ultimo_numero": 589,
  "ofertas": [
-  {
-   "numero": 289,
-   "data": "2026-12-20T12:38-03:00",
-   "loja": "Shopee",
-   "titulo": "Fones de ouvido sem fio Bluetooth compactos Xiaomi Redmi Airdots com Estojo Recarregável",
-   "preco": 21.47,
-   "preco_antigo": 55.05,
-   "desconto": 61,
-   "nota": 4.8,
-   "vendas": 5243,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mltkawis4qo439",
-   "link": "https://s.shopee.com.br/5AuyfkNeyQ",
-   "instagram": true,
-   "natal": false,
-   "ig_em": "2026-12-20T12:39-03:00",
-   "ig_id": "18094153955318364",
-   "ig_tipo": "carrossel"
-  },
   {
    "numero": 290,
    "data": "2026-12-20T12:38-03:00",
@@ -5070,9 +5052,24 @@
    "ig_em": "2027-01-01T19:42-03:00",
    "ig_id": "18140949022673058",
    "ig_tipo": "reel"
+  },
+  {
+   "numero": 589,
+   "data": "2027-01-01T20:34-03:00",
+   "loja": "Shopee",
+   "titulo": "KIT Capivara Pintura De Diamante 5d COM QUADRADO Diamond Painting 18x18 CM DIY FOFA PAPELARIA, Fanwix",
+   "preco": 10.0,
+   "preco_antigo": 40.0,
+   "desconto": 75,
+   "nota": 4.9,
+   "vendas": 254,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfl4efp0270n32",
+   "link": "https://s.shopee.com.br/6VQfvYvqkN",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "01/01/2027 19:42",
+ "atualizado": "01/01/2027 20:34",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
