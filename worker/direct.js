@@ -103,6 +103,7 @@ export async function tratarMensagem(ev, ctx) {
   if (!resposta) return;
   const txt = resposta.slice(0, 990);
   await env.RESP.put(`dm_bot:${de}`, await ctx.hash(txt), { expirationTtl: 86400 });
+  await env.RESP.put(`dm_resp:${de}`, String(Date.now()), { expirationTtl: 86400 });
   await ctx.api(env, "POST", `${env.IG_USER_ID}/messages`, null, { recipient: { id: de }, message: { text: txt } });
 }
 
@@ -152,6 +153,8 @@ export async function varrerConversas(ctx) {
     const ultima = ((c.messages && c.messages.data) || [])[0];
     if (!ultima || !ultima.from || String(ultima.from.id) === String(env.IG_USER_ID)) continue;
     if (Date.parse(ultima.created_time) < limite) continue;
+    const resp = Number(await env.RESP.get(`dm_resp:${ultima.from.id}`) || 0);
+    if (resp > Date.parse(ultima.created_time)) continue;          // já respondida pelo aviso instantâneo
     await tratarMensagem({ sender: { id: ultima.from.id }, recipient: { id: env.IG_USER_ID },
       message: { mid: ultima.id, text: ultima.message || "" } }, ctx);
   }
