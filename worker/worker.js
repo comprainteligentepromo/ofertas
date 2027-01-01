@@ -16,6 +16,7 @@
 
 import * as ml from "./ml.js";
 import * as tt from "./tiktok.js";
+import * as dm from "./direct.js";
 import { bloqueado } from "./filtro.js";
 
 const GRAPH = "https://graph.facebook.com/v22.0";
@@ -151,6 +152,10 @@ export default {
       return;
     }
     ctx.waitUntil(varrerPostsRecentes(env).catch(e => console.log("erro varredura", e.message)));
+    ctx.waitUntil((async () => {
+      const r = await dm.configurarIceBreakers(ctxDirect(env));
+      if (r && env.TELEGRAM_ADMIN) await tg(env, "sendMessage", { chat_id: String(env.TELEGRAM_ADMIN).trim(), text: r });
+    })().catch(e => console.log("ice breakers", e.message)));
   },
 };
 
@@ -282,6 +287,9 @@ async function acordarBot(env) {
 async function processarWebhook(corpo, env) {
   const dados = await carregarDados();
   for (const entry of corpo.entry || []) {
+    for (const ev of entry.messaging || []) {
+      try { await dm.tratarMensagem(ev, ctxDirect(env)); } catch (e) { console.log("direct", e.message); }
+    }
     for (const ch of entry.changes || []) {
       if (ch.field !== "comments" || !ch.value) continue;
       const v = ch.value;
@@ -289,6 +297,12 @@ async function processarWebhook(corpo, env) {
       await tratarComentario({ id: v.id, text: v.text || "", mediaId: v.media && v.media.id }, env, dados);
     }
   }
+}
+
+function ctxDirect(env) {
+  return { env, api, bloqueado, limparBusca, textoQuero, textoBusca,
+    dados: () => carregarDados(), buscar: termo => buscarShopee(termo, env, "direct"),
+    hash: async t => (await sha256hex(t)).slice(0, 16) };
 }
 
 async function varrerPostsRecentes(env) {
