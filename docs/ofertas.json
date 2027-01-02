@@ -1,21 +1,6 @@
 {
- "ultimo_numero": 592,
+ "ultimo_numero": 593,
  "ofertas": [
-  {
-   "numero": 293,
-   "data": "2026-12-20T14:51-03:00",
-   "loja": "Shopee",
-   "titulo": "Cortina de Luz LED Natal Pisca Pisca Cascata 5m 148 LEDs Decoração Natalina para Janela Porta Parede",
-   "preco": 69.99,
-   "preco_antigo": 148.91,
-   "desconto": 53,
-   "nota": 4.8,
-   "vendas": 7082,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-mtp0rmc3egw2f1",
-   "link": "https://s.shopee.com.br/5frFPl57Jk",
-   "instagram": false,
-   "natal": true
-  },
   {
    "numero": 294,
    "data": "2026-12-20T15:46-03:00",
@@ -5070,9 +5055,24 @@
    "link": "https://s.shopee.com.br/1gLR4XfIgv",
    "instagram": false,
    "natal": false
+  },
+  {
+   "numero": 593,
+   "data": "2027-01-02T11:08-03:00",
+   "loja": "Shopee",
+   "titulo": "Tênis Meia Adulto Unissex – Ideal para Caminhada e Dia a Dia – 34 ao 43",
+   "preco": 29.9,
+   "preco_antigo": 69.53,
+   "desconto": 57,
+   "nota": 4.8,
+   "vendas": 1907,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mddthnih4dmpa3",
+   "link": "https://s.shopee.com.br/9ARS4Rwv69",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "02/01/2027 10:08",
+ "atualizado": "02/01/2027 11:08",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
