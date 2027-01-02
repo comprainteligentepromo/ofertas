@@ -1,24 +1,6 @@
 {
- "ultimo_numero": 589,
+ "ultimo_numero": 590,
  "ofertas": [
-  {
-   "numero": 290,
-   "data": "2026-12-20T12:38-03:00",
-   "loja": "Shopee",
-   "titulo": "Cascata De LED 400 Leds 10m 8 Funções Com Macho E Fêmea Pisca Pisca Natalino Para Telhado Varanda 110v 220v",
-   "preco": 53.15,
-   "preco_antigo": 151.86,
-   "desconto": 65,
-   "nota": 4.9,
-   "vendas": 2846,
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82599-mtq5h9f3hts555",
-   "link": "https://s.shopee.com.br/1LiG6hcK26",
-   "instagram": true,
-   "natal": false,
-   "ig_em": "2026-12-20T12:39-03:00",
-   "ig_id": "18094153955318364",
-   "ig_tipo": "carrossel"
-  },
   {
    "numero": 291,
    "data": "2026-12-20T13:56-03:00",
@@ -5073,9 +5055,24 @@
    "ig_em": "2027-01-01T20:35-03:00",
    "ig_id": "18128167283598818",
    "ig_tipo": "story"
+  },
+  {
+   "numero": 590,
+   "data": "2027-01-02T08:08-03:00",
+   "loja": "Shopee",
+   "titulo": "Sapatilha Nautica Sola Anti Derrapante Meia Neoprene Tenis Hibrido Meia Praia Canoagem Pesca Rio Jet",
+   "preco": 35.16,
+   "preco_antigo": 79.91,
+   "desconto": 56,
+   "nota": 4.9,
+   "vendas": 3049,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-mtz77x28chkzfc",
+   "link": "https://s.shopee.com.br/50bsuRJ2OT",
+   "instagram": false,
+   "natal": false
   }
  ],
- "atualizado": "01/01/2027 22:54",
+ "atualizado": "02/01/2027 08:08",
  "carrosseis": {
   "2026-12-08": {
    "tipo": "ate50",
